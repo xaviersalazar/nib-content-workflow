@@ -3204,9 +3204,9 @@
     "relatedFactIds": [
       "orcas-menopause",
       "whales-largest-animal-ever",
-      "sharks-older-than-dinosaurs",
+      "jellyfish-long-tentacles",
       "dolphins-signature-whistle",
-      "jellyfish-long-tentacles"
+      "sharks-older-than-dinosaurs"
     ],
     "themes": [
       "record-extremes",
@@ -3531,7 +3531,7 @@
       "heart-one-way-valves",
       "skeletal-system-206-bones",
       "giraffes-tallest-land-animal",
-      "whales-largest-animal-ever",
+      "mammalian-dive-reflex-cold-water-slows-heart",
       "heart-center-of-network",
       "skin-largest-organ"
     ],
@@ -3593,8 +3593,8 @@
       "skin-melanin-protects-dna",
       "heart-one-way-valves",
       "skeletal-system-206-bones",
-      "lungs-oxygen-enters-blood",
-      "taste-buds-on-fish-fins"
+      "taste-buds-on-fish-fins",
+      "lungs-oxygen-enters-blood"
     ],
     "themes": [
       "human-body-quirks",
@@ -4446,6 +4446,7 @@
     "relatedFactIds": [
       "captcha-checkbox-movement",
       "internet-arpanet-first-connection",
+      "the-vinland-map-1920s-ink",
       "search-engines-google-backrub"
     ],
     "themes": [
@@ -4629,7 +4630,7 @@
       "machine-learning-pattern-learning",
       "generative-ai-new-content-prompts",
       "ai-ethics-biased-data",
-      "reinforcement-learning-reward-signal"
+      "natural-language-processing-more-than-speech"
     ],
     "themes": [
       "automation-robots-ai",
@@ -4655,9 +4656,9 @@
     "featured": false,
     "relatedFactIds": [
       "chatbots-eliza-first",
-      "ai-ethics-help-harm",
-      "black-absence-of-light",
       "machine-learning-pattern-learning",
+      "black-absence-of-light",
+      "ai-ethics-help-harm",
       "ai-ethics-biased-data"
     ],
     "themes": [
@@ -4775,9 +4776,10 @@
     "relatedFactIds": [
       "machine-learning-pattern-learning",
       "ai-ethics-help-harm",
+      "the-turk-beat-napoleon",
       "chess-indian-war-game",
       "chatbots-eliza-first",
-      "ai-ethics-biased-data"
+      "the-turk-hidden-chess-master"
     ],
     "themes": [
       "automation-robots-ai",
@@ -5467,9 +5469,9 @@
       "sound-recording-stores-vibrations",
       "auto-tune-oil-technology",
       "storytelling-older-than-writing",
-      "easter-island-moai-not-just-heads",
+      "sharks-older-than-dinosaurs",
       "sampling-citizen-dj-free",
-      "sharks-older-than-dinosaurs"
+      "ancient-temples-sacred-design"
     ],
     "themes": [
       "music-and-sound",
@@ -5863,9 +5865,9 @@
       "marathons-26-miles-385-yards",
       "golf-scotland-real-golf",
       "reinforcement-learning-reward-signal",
-      "cosmic-microwave-background-atoms-five-percent",
+      "the-turk-beat-napoleon",
       "track-and-field-many-events",
-      "pokemon-more-than-game"
+      "cosmic-microwave-background-atoms-five-percent"
     ],
     "themes": [
       "games-and-play",
@@ -6235,7 +6237,7 @@
       "supersonic-flight-hypersonic-mach-five",
       "lasers-mirrors-build-beam",
       "concorde-mach-two-passengers",
-      "hot-air-balloons-animal-passengers"
+      "airplanes-four-forces"
     ],
     "themes": [
       "energy-and-power",
@@ -7175,9 +7177,9 @@
       "praying-mantis-camouflage"
     ],
     "themes": [
-      "music-and-sound",
       "record-extremes",
-      "animal-intelligence"
+      "animal-intelligence",
+      "music-and-sound"
     ],
     "socialHook": "There are sounds only teenagers can hear — most adults' ears simply can't pick them up anymore.",
     "contentType": "fact"
@@ -7624,7 +7626,7 @@
       "polymers-giant-monomer-chains",
       "acids-bases-ph-scale",
       "atmosphere-layered",
-      "giraffes-spread-legs-drink",
+      "surviving-without-food-gandhi-21-days",
       "metals-ores-and-free-state",
       "chemical-elements-cannot-break-down"
     ],
@@ -7653,8 +7655,8 @@
     "relatedFactIds": [
       "acids-bases-ph-scale",
       "metals-ores-and-free-state",
-      "chemical-elements-compounds-transform-properties",
       "atoms-atomic-number-identity",
+      "chemical-elements-compounds-transform-properties",
       "catalysts-speed-without-consuming"
     ],
     "themes": [
@@ -8050,7 +8052,7 @@
       "polymers-tunable-materials",
       "molecules-smallest-identity-unit",
       "skin-melanin-protects-dna",
-      "yeti-himalayan-snowline",
+      "piltdown-man-gravel-stuffed-teeth",
       "atoms-mostly-empty-space"
     ],
     "themes": [
@@ -8139,10 +8141,10 @@
     "featured": false,
     "relatedFactIds": [
       "polymers-giant-monomer-chains",
-      "chemical-elements-cannot-break-down",
+      "molecules-smallest-identity-unit",
       "snow-deposition",
       "giants-causeway-basalt-columns",
-      "molecules-smallest-identity-unit"
+      "chemical-elements-cannot-break-down"
     ],
     "themes": [
       "materials-and-chemistry",
@@ -8433,8 +8435,8 @@
       "topology-loops-cannot-shrink",
       "pi-ancient-approximations",
       "probability-gambling-origin",
-      "prime-numbers-building-blocks",
-      "probability-unfinished-bet"
+      "probability-unfinished-bet",
+      "prime-numbers-building-blocks"
     ],
     "themes": [
       "numbers-and-mathematics"
@@ -8664,8 +8666,8 @@
       "monopolies-one-seller-power",
       "monopolies-competition-spectrum",
       "franchises-support-control-tradeoff",
-      "trade-secrets-can-last-indefinitely",
-      "supply-demand-price-signal"
+      "supply-demand-price-signal",
+      "trade-secrets-can-last-indefinitely"
     ],
     "themes": [],
     "socialHook": "When the government broke up one man's massive oil monopoly into 34 companies, he owned pieces of all of them — and got even richer.",
@@ -8775,7 +8777,7 @@
       "franchises-support-control-tradeoff",
       "branding-protected-by-trademarks",
       "trade-secrets-can-last-indefinitely",
-      "trade-secrets-valuable-because-secret"
+      "monopolies-one-seller-power"
     ],
     "themes": [
       "money-trade-and-value",
@@ -9060,8 +9062,8 @@
       "banking-creates-bank-money",
       "currency-more-than-cash",
       "supply-chains-raw-to-retail",
-      "barter-gift-exchange-different",
-      "barter-oldest-commerce"
+      "inflation-has-multiple-causes",
+      "barter-gift-exchange-different"
     ],
     "themes": [
       "money-trade-and-value"
@@ -9117,8 +9119,8 @@
       "barter-gift-exchange-different",
       "currency-more-than-cash",
       "currency-can-be-unusual",
-      "banking-deposits-become-loans",
-      "scarcity-raises-value"
+      "scarcity-raises-value",
+      "banking-deposits-become-loans"
     ],
     "themes": [
       "money-trade-and-value",
@@ -9232,8 +9234,8 @@
     "relatedFactIds": [
       "currency-more-than-cash",
       "barter-oldest-commerce",
-      "banking-deposits-become-loans",
       "inflation-has-multiple-causes",
+      "banking-deposits-become-loans",
       "supply-chains-raw-to-retail"
     ],
     "themes": [
@@ -9263,7 +9265,7 @@
       "banking-deposits-become-loans",
       "currency-more-than-cash",
       "supply-chains-raw-to-retail",
-      "scarcity-raises-value"
+      "inflation-has-multiple-causes"
     ],
     "themes": [
       "money-trade-and-value",
@@ -9292,8 +9294,8 @@
       "inflation-has-multiple-causes",
       "economic-bubbles-name-matters",
       "banking-deposits-become-loans",
-      "currency-more-than-cash",
-      "barter-gift-exchange-different"
+      "barter-gift-exchange-different",
+      "currency-more-than-cash"
     ],
     "themes": [
       "money-trade-and-value",
@@ -9328,8 +9330,7 @@
     "themes": [
       "money-trade-and-value",
       "record-extremes",
-      "disaster-and-catastrophe",
-      "music-and-sound"
+      "disaster-and-catastrophe"
     ],
     "socialHook": "In one country's economic collapse, prices doubled roughly every 15 hours — the fastest inflation ever recorded.",
     "contentType": "fact"
@@ -9351,8 +9352,8 @@
     "relatedFactIds": [
       "banking-deposits-become-loans",
       "currency-more-than-cash",
-      "scarcity-raises-value",
       "inflation-has-multiple-causes",
+      "scarcity-raises-value",
       "currency-can-be-unusual"
     ],
     "themes": [
@@ -9435,8 +9436,8 @@
     "readTimeSeconds": 48,
     "featured": false,
     "relatedFactIds": [
-      "libraries-alexandria-symbol",
       "libraries-store-memory",
+      "libraries-alexandria-symbol",
       "the-200-victim-myth-pulp-book-origin",
       "amityville-stepson-says-story-false",
       "printing-gutenberg-revolution",
@@ -9497,8 +9498,8 @@
       "fairy-tales-childlike-dark",
       "book-covers-before-dust-jackets",
       "libraries-alexandria-symbol",
-      "printing-gutenberg-revolution",
-      "pseudonyms-genre-expectations"
+      "the-devil-in-the-white-city-imagined-scenes",
+      "printing-gutenberg-revolution"
     ],
     "themes": [
       "storytelling-and-narrative",
@@ -9524,9 +9525,9 @@
     "relatedFactIds": [
       "detective-fiction-hard-boiled",
       "the-devil-in-the-white-city-imagined-scenes",
+      "the-holmes-confession-victims-still-alive",
       "banned-books-ideas-under-pressure",
-      "pseudonyms-author-mask",
-      "the-holmes-confession-victims-still-alive"
+      "pseudonyms-author-mask"
     ],
     "themes": [
       "storytelling-and-narrative",
@@ -9701,14 +9702,14 @@
       "legends-place-person-history",
       "legends-between-history-and-myth",
       "printing-gutenberg-revolution",
-      "the-devil-in-the-white-city-imagined-scenes",
-      "storytelling-griots-memory"
+      "pliny-younger-skipped-rescue",
+      "the-devil-in-the-white-city-imagined-scenes"
     ],
     "themes": [
       "legend-and-folklore",
-      "music-and-sound",
       "plague-and-epidemics",
-      "exploration-and-navigation"
+      "exploration-and-navigation",
+      "disaster-and-catastrophe"
     ],
     "socialHook": "The Pied Piper story might not be pure fantasy at all — an actual 13th-century town record notes that 130 of its children genuinely vanished.",
     "contentType": "fact"
@@ -9906,8 +9907,8 @@
       "detective-fiction-hard-boiled",
       "poetry-compressed-language",
       "lighthouse-keepers-aids-navigation",
-      "solar-system-life-only-earth",
-      "babylonians-hanging-gardens"
+      "babylonians-hanging-gardens",
+      "solar-system-life-only-earth"
     ],
     "themes": [
       "unsolved-mysteries"
@@ -10020,8 +10021,8 @@
       "storytelling-older-than-writing",
       "storytelling-can-be-sung",
       "pliny-younger-skipped-rescue",
-      "the-devil-in-the-white-city-imagined-scenes",
-      "legends-travel-and-change"
+      "world-records-global-brand",
+      "libraries-alexandria-symbol"
     ],
     "themes": [
       "holidays-and-traditions",
@@ -10051,6 +10052,7 @@
       "comics-sequential-art",
       "fairy-tales-childlike-dark",
       "printing-gutenberg-revolution",
+      "the-devil-in-the-white-city-imagined-scenes",
       "pseudonyms-genre-expectations"
     ],
     "themes": [
@@ -10075,8 +10077,8 @@
     "featured": false,
     "relatedFactIds": [
       "pseudonyms-genre-expectations",
-      "banned-books-ideas-under-pressure",
       "the-devil-in-the-white-city-imagined-scenes",
+      "banned-books-ideas-under-pressure",
       "detective-fiction-hard-boiled",
       "printing-press-idea-machine"
     ],
@@ -10247,9 +10249,9 @@
     "relatedFactIds": [
       "morse-code-sos-pattern",
       "palindromes-ancient-wordplay",
-      "dictionaries-not-always-alphabetical",
+      "dictionaries-began-bilingual",
       "barcode-checkout-problem",
-      "dictionaries-began-bilingual"
+      "dictionaries-not-always-alphabetical"
     ],
     "themes": [
       "codes-and-cryptography",
@@ -10277,9 +10279,9 @@
     "relatedFactIds": [
       "morse-code-not-a-language",
       "writing-systems-sound-or-meaning",
-      "palindromes-ancient-wordplay",
+      "sign-language-complete-language",
       "barcode-checkout-problem",
-      "sign-language-complete-language"
+      "palindromes-ancient-wordplay"
     ],
     "themes": [
       "mass-hysteria-and-panic",
@@ -10416,8 +10418,8 @@
       "tongue-twisters-sound-collisions",
       "accents-not-same-as-dialects",
       "dictionaries-began-bilingual",
-      "dictionaries-not-always-alphabetical",
-      "writing-systems-sound-or-meaning"
+      "writing-systems-sound-or-meaning",
+      "dictionaries-not-always-alphabetical"
     ],
     "themes": [
       "espionage-and-secrecy",
@@ -10447,7 +10449,7 @@
       "alphabet-name-alpha-beta",
       "translation-more-than-word-swapping",
       "hieroglyphics-always-phonetic",
-      "serial-killer-term-1930s-berlin"
+      "morse-code-sos-pattern"
     ],
     "themes": [
       "language-and-writing",
@@ -10474,10 +10476,10 @@
     "relatedFactIds": [
       "serial-killer-term-1930s-berlin",
       "sign-language-complete-language",
+      "george-psalmanazar-invented-language",
       "nightmares-common-adults",
-      "calendars-not-one-system",
       "writing-systems-sound-or-meaning",
-      "caesar-cipher-julius-caesar"
+      "calendars-not-one-system"
     ],
     "themes": [
       "origins-and-naming",
@@ -10504,8 +10506,8 @@
     "relatedFactIds": [
       "dictionaries-not-always-alphabetical",
       "tongue-twisters-practice-tools",
-      "hieroglyphics-always-phonetic",
       "morse-code-not-a-language",
+      "hieroglyphics-always-phonetic",
       "writing-systems-sound-or-meaning"
     ],
     "themes": [
@@ -10532,9 +10534,9 @@
     "featured": false,
     "relatedFactIds": [
       "dictionaries-began-bilingual",
-      "morse-code-not-a-language",
       "serial-killer-term-1930s-berlin",
       "accents-not-same-as-dialects",
+      "morse-code-not-a-language",
       "tongue-twisters-practice-tools"
     ],
     "themes": [
@@ -10565,7 +10567,7 @@
       "sign-language-complete-language",
       "natural-language-processing-more-than-speech",
       "mars-search-for-life",
-      "alphabet-name-alpha-beta"
+      "hieroglyphics-always-phonetic"
     ],
     "themes": [
       "stars-and-cosmos",
@@ -10595,7 +10597,7 @@
       "ancient-temples-cella-inner-room",
       "skyscrapers-elevators-made-height-usable",
       "musical-instruments-human-universal",
-      "stonehenge-solstice-alignment"
+      "skyscrapers-technology-coincidence"
     ],
     "themes": [
       "record-extremes",
@@ -11321,8 +11323,8 @@
       "dragons-hero-test",
       "greek-mythology-art-afterlife",
       "loch-ness-global-myth",
-      "maps-preserve-worldviews",
       "taste-buds-thousands-on-tongue",
+      "maps-preserve-worldviews",
       "egyptian-religion-many-gods"
     ],
     "themes": [
@@ -11668,9 +11670,9 @@
       "mermaids-half-human-sea",
       "fairies-not-always-sweet",
       "loch-ness-home",
+      "the-cardiff-giant-barnum-copy-outsold",
       "crop-circles-field-art",
-      "king-arthur-medieval-expansion",
-      "sasquatch-patterson-film"
+      "king-arthur-medieval-expansion"
     ],
     "themes": [
       "deception-and-hoax",
@@ -11789,8 +11791,7 @@
       "loch-ness-home",
       "fairies-not-always-sweet",
       "crop-circles-field-art",
-      "mermaids-sailor-stories",
-      "king-arthur-medieval-expansion"
+      "mermaids-sailor-stories"
     ],
     "themes": [
       "cryptids-and-strange-creatures",
@@ -11820,7 +11821,7 @@
       "werewolves-medical-theories",
       "werewolves-trials-europe",
       "kraken-may-reflect-squid",
-      "fairies-close-to-humans"
+      "sasquatch-patterson-film"
     ],
     "themes": [
       "money-trade-and-value",
@@ -11879,7 +11880,7 @@
       "werewolves-trials-europe",
       "kraken-may-reflect-squid",
       "phoenix-reborn-from-fire",
-      "the-bell-witch-1894-book-source",
+      "winchester-mystery-house-death-legend-newspaper-origin",
       "horseshoes-st-dunstan",
       "rabbits-foot-graveyard-rules"
     ],
@@ -12265,7 +12266,7 @@
       "oak-island-money-pit",
       "pompeii-preserved-city",
       "shoelaces-areni-one",
-      "musical-instruments-human-universal"
+      "herculaneum-scrolls-ai-unwrapped"
     ],
     "themes": [
       "hidden-underground"
@@ -12346,8 +12347,8 @@
       "roanoke-supply-delay",
       "wow-signal-never-repeated",
       "stonehenge-built-in-stages",
-      "taos-hum-worldwide-pattern",
-      "voynich-strange-illustrations"
+      "voynich-strange-illustrations",
+      "taos-hum-worldwide-pattern"
     ],
     "themes": [
       "unsolved-mysteries",
@@ -12435,8 +12436,7 @@
       "easter-island-moai-not-just-heads",
       "antikythera-ancient-computer",
       "the-holmes-exhumation-scrap-wood-box",
-      "paris-catacombs-cemetery-crisis",
-      "ancient-temples-sacred-design"
+      "paris-catacombs-cemetery-crisis"
     ],
     "themes": [
       "tombs-and-burial",
@@ -12493,8 +12493,8 @@
     "featured": false,
     "relatedFactIds": [
       "voynich-yale-library",
-      "stonehenge-built-in-stages",
       "wow-signal-never-repeated",
+      "stonehenge-built-in-stages",
       "shakespeare-theatre-career",
       "solar-system-life-only-earth",
       "babylonians-hanging-gardens"
@@ -12733,8 +12733,8 @@
       "blood-transfusions-human-blood-breakthrough",
       "transplant-surgery-rejection",
       "germ-theory-changed-cleanliness",
-      "blood-types-antigens",
-      "germ-theory-key-figures"
+      "germ-theory-key-figures",
+      "blood-types-antigens"
     ],
     "themes": [
       "materials-and-chemistry",
@@ -13025,7 +13025,7 @@
       "germ-theory-changed-cleanliness",
       "germ-theory-key-figures",
       "antibiotics-penicillin-accident",
-      "anesthesia-not-always-unconscious"
+      "transplant-surgery-rejection"
     ],
     "themes": [
       "microscopic-life",
@@ -13112,7 +13112,7 @@
       "the-holmes-exhumation-single-molar",
       "blood-types-antigens",
       "fossils-permineralization",
-      "brands-shape-perception"
+      "germ-theory-key-figures"
     ],
     "themes": [
       "deception-and-hoax",
@@ -13229,7 +13229,8 @@
       "blood-transfusions-began-before-types",
       "germ-theory-key-figures",
       "blood-types-antigens",
-      "anesthesia-not-always-unconscious"
+      "anesthesia-not-always-unconscious",
+      "vaccines-train-immune-system"
     ],
     "themes": [
       "medicine-and-cures",
@@ -13288,7 +13289,7 @@
       "anesthesia-not-always-unconscious",
       "germ-theory-key-figures",
       "anesthesia-made-surgery-bearable",
-      "transplant-surgery-donor-shortage",
+      "transplant-surgery-rejection",
       "placebo-effect-clinical-trials"
     ],
     "themes": [
@@ -13610,7 +13611,7 @@
       "waterfalls-many-causes",
       "saturn-titan-lakes",
       "ants-social-colonies",
-      "rivers-drainage-networks"
+      "oceans-have-hidden-landscapes"
     ],
     "themes": [
       "record-extremes",
@@ -14639,7 +14640,7 @@
       "atmosphere-layered",
       "electricity-electric-charges",
       "airplanes-four-forces",
-      "lightning-heats-air"
+      "lightning-rods-protection"
     ],
     "themes": [
       "extreme-temperature",
@@ -14984,8 +14985,7 @@
     ],
     "themes": [
       "accidental-discovery",
-      "invention-and-breakthrough",
-      "music-and-sound"
+      "invention-and-breakthrough"
     ],
     "socialHook": "The glue behind Post-it notes was considered a total failure for five years before anyone found a use for it.",
     "contentType": "fact"
@@ -15150,7 +15150,7 @@
     "relatedFactIds": [
       "velcro-hook-and-loop",
       "ballpoint-pen-air-force",
-      "post-it-notes-weak-adhesive",
+      "telephone-needed-networks",
       "trademarks-protect-brands",
       "branding-protected-by-trademarks"
     ],
@@ -15528,7 +15528,7 @@
       "batteries-portable-power",
       "batteries-primary-vs-storage",
       "foley-artists-junk-stages",
-      "television-kept-changing"
+      "the-war-of-the-worlds-broadcast-late-disclaimer"
     ],
     "themes": [
       "perception-and-brain",
@@ -15612,8 +15612,8 @@
       "light-bulb-filament",
       "light-bulb-not-one-inventor-story",
       "batteries-electrochemical-cells",
-      "electricity-electric-charges",
-      "electricity-static-electron-transfer"
+      "electricity-static-electron-transfer",
+      "electricity-electric-charges"
     ],
     "themes": [
       "energy-and-power",
@@ -15751,8 +15751,8 @@
     "readTimeSeconds": 52,
     "featured": false,
     "relatedFactIds": [
-      "iconography-religious-art",
       "pilgrimage-many-destinations",
+      "iconography-religious-art",
       "monasteries-solitude-and-community",
       "monasteries-spiritual-discipline",
       "sacred-texts-scripture-authority"
@@ -16504,8 +16504,8 @@
       "triceratops-late-and-numerous",
       "stegosaurus-ankylosaur-relatives",
       "dinosaur-eggs-all-dinosaurs-hatched",
-      "ankylosaurus-armored-tank",
-      "tyrannosaurus-sixty-teeth"
+      "whales-largest-animal-ever",
+      "ankylosaurus-armored-tank"
     ],
     "themes": [
       "record-extremes"
@@ -16786,8 +16786,8 @@
       "trilobites-paleozoic-survivors",
       "giant-sloths-elephant-size",
       "megalodon-teeth-tell-story",
-      "terror-birds-seven-foot-predators",
-      "saber-toothed-cats-tar-trap"
+      "crystal-skulls-fake-fake-glass",
+      "terror-birds-seven-foot-predators"
     ],
     "themes": [
       "plague-and-epidemics",
@@ -17300,8 +17300,8 @@
     "readTimeSeconds": 52,
     "featured": false,
     "relatedFactIds": [
-      "privateers-legal-raiders",
       "privateers-profit-motive",
+      "privateers-legal-raiders",
       "pirate-havens-nassau",
       "pirate-havens-safe-base",
       "treasure-maps-navigation-intelligence"
@@ -17393,7 +17393,7 @@
       "captain-kidd-privateer",
       "treasure-maps-saved-life",
       "treasure-maps-navigation-intelligence",
-      "captain-kidd-quedagh-merchant"
+      "blackbeard-treasure-myth"
     ],
     "themes": [
       "crime-and-forensics",
@@ -17478,8 +17478,8 @@
     "relatedFactIds": [
       "treasure-maps-saved-life",
       "captain-kidd-quedagh-merchant",
-      "blackbeard-treasure-myth",
       "privateers-profit-motive",
+      "blackbeard-treasure-myth",
       "captain-kidd-privateer"
     ],
     "themes": [
@@ -18052,15 +18052,14 @@
     "relatedFactIds": [
       "pompeii-preserved-city",
       "pompeii-earthquake-before-eruption",
-      "great-molasses-flood-tank",
+      "great-fire-london-pudding-lane",
       "volcanoes-not-just-lava",
-      "great-fire-london-pudding-lane"
+      "great-molasses-flood-winter-day"
     ],
     "themes": [
       "hidden-underground",
       "money-trade-and-value",
-      "storytelling-and-narrative",
-      "music-and-sound"
+      "storytelling-and-narrative"
     ],
     "socialHook": "The walls of Pompeii are covered in thousands of pieces of ordinary graffiti — insults, love notes, and 'I was here' scribbles.",
     "contentType": "fact"
@@ -19021,10 +19020,9 @@
     "featured": false,
     "relatedFactIds": [
       "shoelaces-areni-one",
-      "keys-serrated-flat-key",
       "forks-replaced-table-knives",
-      "internal-combustion-engines-hot-gas-work",
-      "paper-clips-norway-symbol"
+      "paper-clips-norway-symbol",
+      "internal-combustion-engines-hot-gas-work"
     ],
     "themes": [
       "motion-and-force"
@@ -19160,9 +19158,9 @@
     "relatedFactIds": [
       "keys-yale-modern-lock",
       "forks-replaced-table-knives",
-      "shoelaces-ancient-shoes",
+      "paper-clips-first-patent",
       "prime-numbers-cryptography",
-      "paper-clips-first-patent"
+      "mirrors-telescope-front-coating"
     ],
     "themes": [
       "accidental-discovery",
@@ -19276,8 +19274,8 @@
       "air-conditioning-comfort-later",
       "microwaves-magnetron-roots",
       "refrigerators-vapor-cycle",
-      "printing-gutenberg-revolution",
-      "vacuum-cleaners-suck-not-blow"
+      "vacuum-cleaners-suck-not-blow",
+      "nonstick-pans-pfas-concerns"
     ],
     "themes": [
       "plants-and-botany",
@@ -19931,10 +19929,10 @@
     "featured": false,
     "relatedFactIds": [
       "black-absence-of-light",
-      "gold-metal-as-pigment",
       "purple-shellfish-origin",
-      "pink-once-for-boys",
-      "white-newton-prism"
+      "gold-metal-as-pigment",
+      "white-newton-prism",
+      "pink-once-for-boys"
     ],
     "themes": [
       "money-trade-and-value",
@@ -19964,7 +19962,7 @@
       "indigo-air-oxidation",
       "pink-once-for-boys",
       "lake-hillier-color-can-change",
-      "green-middle-spectrum"
+      "white-newton-prism"
     ],
     "themes": [
       "color-and-light",
@@ -20020,8 +20018,8 @@
     "relatedFactIds": [
       "white-all-wavelengths",
       "indigo-air-oxidation",
-      "blue-short-wavelength",
       "red-longest-visible",
+      "blue-short-wavelength",
       "pink-once-for-boys"
     ],
     "themes": [
@@ -20081,8 +20079,8 @@
       "indigo-ancient-dye",
       "red-longest-visible",
       "pink-once-for-boys",
-      "afterimages-retina-desensitized",
       "glaciers-flow-slowly",
+      "white-newton-prism",
       "gold-sacred-glow"
     ],
     "themes": [
@@ -20513,7 +20511,7 @@
       "lucid-dreaming-aware",
       "snoring-airway-vibration",
       "accents-not-same-as-dialects",
-      "rem-sleep-night-cycles"
+      "snoring-common-risk"
     ],
     "themes": [
       "storytelling-and-narrative",
@@ -21536,7 +21534,7 @@
       "forced-perspective-size-trick",
       "afterimages-one-eye",
       "brands-shape-perception",
-      "crossed-arms-not-always-defensive"
+      "pink-not-always-girly"
     ],
     "themes": [
       "perception-and-brain",
@@ -21682,7 +21680,7 @@
       "book-cipher-coordinates",
       "navajo-code-talkers-indigenous-languages",
       "voynich-yale-library",
-      "alphabet-name-alpha-beta"
+      "pigpen-freemason-cipher"
     ],
     "themes": [
       "codes-and-cryptography",
@@ -21766,8 +21764,8 @@
     "featured": false,
     "relatedFactIds": [
       "semaphore-tower-network",
-      "book-cipher-coordinates",
       "book-cipher-book-as-key",
+      "book-cipher-coordinates",
       "peace-symbol-nuclear-disarmament",
       "steganography-hidden-message"
     ],
@@ -21795,8 +21793,8 @@
     "featured": false,
     "relatedFactIds": [
       "semaphore-visual-signaling",
-      "steganography-digital-files",
       "book-cipher-coordinates",
+      "steganography-digital-files",
       "peace-symbol-nuclear-disarmament",
       "enigma-rotors-plugboard"
     ],
@@ -21825,10 +21823,10 @@
     "relatedFactIds": [
       "steganography-digital-files",
       "steganography-lemon-juice",
-      "pigpen-freemason-cipher",
+      "book-cipher-coordinates",
       "antikythera-predicted-eclipses",
       "olympic-games-ancient-greek-festival",
-      "book-cipher-coordinates"
+      "pigpen-freemason-cipher"
     ],
     "themes": [
       "codes-and-cryptography",
@@ -22002,7 +22000,7 @@
       "caesar-cipher-letter-shift",
       "steganography-hidden-message",
       "oak-island-money-pit",
-      "pigpen-freemason-cipher"
+      "caesar-cipher-julius-caesar"
     ],
     "themes": [
       "treasure-and-lost-riches",
@@ -23208,8 +23206,8 @@
     "featured": false,
     "relatedFactIds": [
       "nellie-bly-72-days",
-      "marco-polo-il-milione",
       "shackleton-nimrod-near-pole",
+      "marco-polo-il-milione",
       "magellan-pacific-name",
       "lewis-clark-corps-discovery"
     ],
@@ -23669,7 +23667,7 @@
     "relatedFactIds": [
       "poison-ivy-urushiol",
       "giant-sequoias-fire-bark",
-      "bonsai-bicentennial-gift",
+      "dragons-blood-tree-fog-harvesting",
       "radioactivity-particles-energy",
       "airplanes-four-forces",
       "air-bags-supplement-seat-belts"
@@ -23877,7 +23875,7 @@
       "dragons-blood-tree-fog-harvesting",
       "mangroves-storm-barriers",
       "bonsai-living-sculptures",
-      "mangroves-snorkel-roots"
+      "bonsai-bicentennial-gift"
     ],
     "themes": [
       "hidden-underground",
@@ -24288,7 +24286,7 @@
     "relatedFactIds": [
       "cicadas-underground-years",
       "cicadas-shed-skins",
-      "dragonflies-flight-hunters",
+      "praying-mantis-camouflage",
       "snoring-airway-vibration",
       "supersonic-flight-hypersonic-mach-five",
       "prime-numbers-building-blocks"
@@ -24524,8 +24522,8 @@
     "relatedFactIds": [
       "praying-mantis-camouflage",
       "termites-social-castes",
-      "beetles-eat-everything",
       "dragonflies-nearly-360-vision",
+      "beetles-eat-everything",
       "dragonflies-flight-hunters"
     ],
     "themes": [
@@ -24611,8 +24609,8 @@
     "relatedFactIds": [
       "ants-queen-role",
       "cicadas-underground-years",
-      "seahorses-male-give-birth",
       "penguins-fathers-incubate",
+      "seahorses-male-give-birth",
       "fireflies-mating-flashes",
       "mangroves-salt-filter"
     ],
@@ -25723,8 +25721,8 @@
       "cities-ancient-roots",
       "cities-industrial-growth",
       "dragons-east-west-difference",
-      "calendars-not-one-system",
-      "irrigation-theory-debated"
+      "the-vinland-map-1920s-ink",
+      "calendars-not-one-system"
     ],
     "themes": [
       "counterintuitive-scale",
@@ -26441,7 +26439,7 @@
     "featured": false,
     "relatedFactIds": [
       "storytelling-griots-memory",
-      "libraries-alexandria-symbol",
+      "legends-travel-and-change",
       "pompeii-earthquake-before-eruption",
       "mount-vesuvius-population-risk",
       "storytelling-can-be-sung"
@@ -26963,8 +26961,8 @@
     "relatedFactIds": [
       "peppers-ghost-dircks-inventor",
       "the-ouija-board-blue-ghost-cemetery-statue",
-      "tutankhamuns-curse-older-than-tomb",
       "spirit-photography-nine-ways-acquitted",
+      "tutankhamuns-curse-older-than-tomb",
       "the-bell-witch-1894-book-source"
     ],
     "themes": [
@@ -26993,8 +26991,9 @@
       "the-fox-sisters-grieving-seances",
       "the-fox-sisters-confession-believers",
       "the-ouija-board-makers-never-believed",
-      "spirit-photography-nine-ways-acquitted",
-      "spirit-photography-living-wife-ghost"
+      "the-cardiff-giant-barnum-copy-outsold",
+      "the-great-moon-hoax-man-bats",
+      "the-cardiff-giant-hull-giant-with-tail"
     ],
     "themes": [
       "deception-and-hoax",
@@ -27024,8 +27023,9 @@
       "the-fox-sisters-cracking-joints-hoax",
       "the-fox-sisters-grieving-seances",
       "the-ouija-board-makers-never-believed",
+      "the-great-moon-hoax-man-bats",
       "the-holmes-confession-victims-still-alive",
-      "spirit-photography-nine-ways-acquitted"
+      "george-psalmanazar-real-name-unknown"
     ],
     "themes": [
       "deception-and-hoax",
@@ -27149,7 +27149,7 @@
       "winchester-mystery-house-opening-day-crowd",
       "the-bell-witch-1894-book-source",
       "werewolves-medical-theories",
-      "the-murder-castle-yellow-press-trapdoors",
+      "horseshoes-st-dunstan",
       "kraken-may-reflect-squid"
     ],
     "themes": [
@@ -27308,7 +27308,7 @@
       "spirit-photography-living-wife-ghost",
       "the-fox-sisters-cracking-joints-hoax",
       "milky-way-no-photo",
-      "amityville-stepson-says-story-false"
+      "the-cardiff-giant-barnum-copy-outsold"
     ],
     "themes": [
       "justice-and-punishment",
@@ -27524,7 +27524,7 @@
       "tutankhamuns-curse-six-of-26",
       "the-hope-diamond-curse-sales-pitch",
       "the-holmes-exhumation-scrap-wood-box",
-      "stonehenge-solstice-alignment"
+      "the-ouija-board-blue-ghost-cemetery-statue"
     ],
     "themes": [
       "crime-and-forensics",
@@ -27646,9 +27646,9 @@
     "relatedFactIds": [
       "the-bell-witch-1894-book-source",
       "the-bell-witch-cave-minor-role",
-      "amityville-stepson-says-story-false",
       "winchester-mystery-house-death-legend-newspaper-origin",
-      "the-mary-celeste-conan-doyle-fiction"
+      "amityville-stepson-says-story-false",
+      "tutankhamuns-curse-older-than-tomb"
     ],
     "themes": [
       "legend-and-folklore",
@@ -27741,7 +27741,7 @@
       "amityville-lawyer-wine-claim",
       "the-bell-witch-cave-minor-role",
       "the-bell-witch-1894-book-source",
-      "printing-gutenberg-revolution",
+      "the-devil-in-the-white-city-imagined-scenes",
       "the-200-victim-myth-pulp-book-origin",
       "world-records-global-brand"
     ],
@@ -28020,8 +28020,8 @@
       "the-murder-castle-walled-up-furniture",
       "urban-planning-industrial-pressure",
       "the-holmes-confession-victims-still-alive",
-      "winchester-mystery-house-death-legend-newspaper-origin",
-      "the-200-victim-myth-pulp-book-origin"
+      "the-200-victim-myth-pulp-book-origin",
+      "the-great-moon-hoax-poe-accusation"
     ],
     "themes": [
       "legend-and-folklore",
@@ -28051,7 +28051,7 @@
       "the-devil-in-the-white-city-imagined-scenes",
       "banned-books-ideas-under-pressure",
       "the-murder-castle-yellow-press-trapdoors",
-      "the-200-victim-myth-pulp-book-origin",
+      "the-great-moon-hoax-man-bats",
       "detective-fiction-poe-origin",
       "the-fox-sisters-confession-believers"
     ],
@@ -28120,8 +28120,7 @@
     ],
     "themes": [
       "crime-and-forensics",
-      "storytelling-and-narrative",
-      "music-and-sound"
+      "storytelling-and-narrative"
     ],
     "socialHook": "The bestseller that made H.H. Holmes famous admits something in its endnotes",
     "contentType": "fact",
@@ -28175,8 +28174,8 @@
       "the-holmes-exhumation-scrap-wood-box",
       "mri-soft-tissue-detail",
       "medical-school-body-fraud-stolen-cadavers",
-      "polymers-giant-monomer-chains",
-      "yeti-himalayan-snowline"
+      "piltdown-man-gravel-stuffed-teeth",
+      "polymers-giant-monomer-chains"
     ],
     "themes": [
       "crime-and-forensics",
@@ -28218,5 +28217,839 @@
     "socialHook": "America's first known serial killer was never called one in his lifetime",
     "contentType": "fact",
     "addedAt": "2026-10-22T09:00:00Z"
+  },
+  {
+    "id": "piltdown-man-orangutan-jaw",
+    "headline": "The 'Missing Link' Piltdown Man Was Built Around an Orangutan Jaw",
+    "body": "Piltdown Man, first dug up in England in 1912, was hailed as the missing link between apes and humans. It was a fake. In the early 1950s, fluorine tests showed the bones were 50,000 years old at most, not the 500,000 claimed. Later research found the jaw likely came from a single orangutan, probably from Sarawak, Borneo. The skull pieces came from at least two humans, possibly from the medieval period.",
+    "summary": "The skull was human, too. It just may have been medieval, not ancient.",
+    "categoryId": "hoaxes-frauds",
+    "topic": "Piltdown Man",
+    "tags": [
+      "human-evolution",
+      "forgery",
+      "orangutans"
+    ],
+    "readTimeSeconds": 40,
+    "featured": false,
+    "relatedFactIds": [
+      "piltdown-man-gravel-stuffed-teeth",
+      "the-vinland-map-doctored-note",
+      "the-vinland-map-real-parchment",
+      "archaeoraptor-journals-refused",
+      "crystal-skulls-fake-fake-glass",
+      "archaeoraptor-two-new-species"
+    ],
+    "themes": [
+      "deception-and-hoax",
+      "human-body-quirks",
+      "lost-and-rediscovered"
+    ],
+    "socialHook": "Science's famous 'missing link' was a fake. Wait till you see what it was made of",
+    "contentType": "hoax",
+    "addedAt": "2026-11-15T09:00:00Z"
+  },
+  {
+    "id": "piltdown-man-gravel-stuffed-teeth",
+    "headline": "Gravel-Stuffed Teeth Pointed to the Man Who Faked Piltdown Man",
+    "body": "Scans of the fake Piltdown fossils found something odd inside. Several bones and teeth had been packed with gravel, then plugged with small pebbles. The same putty held the plugs in place, and DNA linked teeth from two separate dig sites to one orangutan. That points to one forger: Charles Dawson, the only person known to be tied to the second site. After he died in 1916, no other Piltdown specimens were found.",
+    "summary": "Only one person was tied to the second dig site, and after he died, the finds stopped.",
+    "categoryId": "hoaxes-frauds",
+    "topic": "Piltdown Man",
+    "tags": [
+      "forensics",
+      "dna",
+      "human-evolution"
+    ],
+    "readTimeSeconds": 40,
+    "featured": false,
+    "relatedFactIds": [
+      "piltdown-man-orangutan-jaw",
+      "the-cardiff-giant-barnum-copy-outsold",
+      "george-psalmanazar-royal-society-impostor",
+      "the-holmes-exhumation-single-molar",
+      "polymers-giant-monomer-chains"
+    ],
+    "themes": [
+      "deception-and-hoax",
+      "human-body-quirks",
+      "crime-and-forensics"
+    ],
+    "socialHook": "Scientists looked inside the 'missing link's' teeth. What they found named the forger",
+    "contentType": "hoax",
+    "addedAt": "2026-11-15T09:00:00Z"
+  },
+  {
+    "id": "archaeoraptor-two-new-species",
+    "headline": "The Fake Archaeoraptor Fossil Hid Two Species New to Science",
+    "body": "Archaeoraptor was unveiled in 1999 as a missing link between dinosaurs and birds, but it was a fake. Detailed CT scans showed it was glued together from 88 pieces of several different fossils. Surprisingly, two of those animals were unknown to science. The tail came from Microraptor, then the smallest dinosaur ever found. The front half was a primitive bird, later named Yanornis in a 2002 paper called \"Archaeoraptor's better half.\"",
+    "summary": "It was glued together from 88 pieces, and some of them turned out to be real discoveries.",
+    "categoryId": "hoaxes-frauds",
+    "topic": "Archaeoraptor",
+    "tags": [
+      "dinosaurs",
+      "birds",
+      "paleontology"
+    ],
+    "readTimeSeconds": 40,
+    "featured": false,
+    "relatedFactIds": [
+      "archaeoraptor-journals-refused",
+      "piltdown-man-orangutan-jaw",
+      "the-cardiff-giant-barnum-copy-outsold",
+      "glass-buildings-postwar-energy",
+      "penguins-fathers-incubate"
+    ],
+    "themes": [
+      "deception-and-hoax",
+      "record-extremes",
+      "lost-and-rediscovered"
+    ],
+    "socialHook": "A fake fossil was exposed. Then scientists realized it was hiding something real",
+    "contentType": "hoax",
+    "addedAt": "2026-11-15T09:00:00Z"
+  },
+  {
+    "id": "archaeoraptor-journals-refused",
+    "headline": "National Geographic Unveiled a Dinosaur-Bird That Top Journals Refused to Publish",
+    "body": "In October 1999, National Geographic held a press conference to unveil Archaeoraptor, a feathered fossil from China. The magazine called it a true missing link between dinosaurs and birds. But Nature and Science had both refused to print a paper on it. CT scans had already hinted that the tail didn't belong to the body. In early 2000, paleontologist Xu Xing found the tail's matching slab in China, attached to the legs of a different dinosaur.",
+    "summary": "Months later, a scientist in China found the same tail attached to a different dinosaur's legs.",
+    "categoryId": "hoaxes-frauds",
+    "topic": "Archaeoraptor",
+    "tags": [
+      "dinosaurs",
+      "magazines",
+      "paleontology"
+    ],
+    "readTimeSeconds": 40,
+    "featured": false,
+    "relatedFactIds": [
+      "archaeoraptor-two-new-species",
+      "piltdown-man-orangutan-jaw",
+      "the-cardiff-giant-barnum-copy-outsold",
+      "george-psalmanazar-royal-society-impostor",
+      "the-spaghetti-harvest-family-arguments",
+      "the-turk-beat-napoleon"
+    ],
+    "themes": [
+      "deception-and-hoax",
+      "lost-and-rediscovered"
+    ],
+    "socialHook": "A famous magazine announced a missing link. The journals had already said no",
+    "contentType": "hoax",
+    "addedAt": "2026-11-15T09:00:00Z"
+  },
+  {
+    "id": "the-cardiff-giant-carved-to-fool-believers",
+    "headline": "A 10-Foot 'Petrified Giant' Was Carved to Fool Bible Believers",
+    "body": "In 1867, an atheist cigar maker named George Hull argued with a preacher who read the Bible's line about ancient giants literally. Hull decided to fool believers with a fake petrified man. Sculptors carved it from a 5-ton block of gypsum, with Hull posing as the model. They aged it with acid and buried it on a New York farm, where workers 'found' it in 1869. In 1870, newspapers printed the sculptors' confessions.",
+    "summary": "The man behind it posed for the sculptors himself, then drove pins into the stone to fake skin pores.",
+    "categoryId": "hoaxes-frauds",
+    "topic": "The Cardiff Giant",
+    "tags": [
+      "petrified-man",
+      "gypsum",
+      "religion",
+      "19th-century"
+    ],
+    "readTimeSeconds": 40,
+    "featured": false,
+    "relatedFactIds": [
+      "the-cardiff-giant-hull-giant-with-tail",
+      "the-cardiff-giant-barnum-copy-outsold",
+      "the-great-moon-hoax-man-bats",
+      "the-war-of-the-worlds-broadcast-late-disclaimer",
+      "the-vinland-map-1920s-ink"
+    ],
+    "themes": [
+      "deception-and-hoax",
+      "cults-and-belief-systems",
+      "hidden-underground",
+      "materials-and-chemistry"
+    ],
+    "socialHook": "The real reason someone carved a 10-foot 'petrified man' and buried it on a farm",
+    "contentType": "hoax",
+    "addedAt": "2026-11-15T09:00:00Z"
+  },
+  {
+    "id": "the-cardiff-giant-barnum-copy-outsold",
+    "headline": "P.T. Barnum's Copy of a Fake Giant Outsold the Original Fake",
+    "body": "A day after a Yale scientist called the Cardiff Giant 'a most decided humbug,' P.T. Barnum tried to buy it. The stone 'petrified man' had been dug up on a New York farm. When the owners said no, Barnum had a sculptor build an exact copy and showed it in Manhattan as the real thing. His fake outsold the original when that one reached New York. One newspaper called it 'a fraud upon a fraud.'",
+    "summary": "By the end of 1869, half a dozen 'Cardiff Giants' were on display around the country.",
+    "categoryId": "hoaxes-frauds",
+    "topic": "The Cardiff Giant",
+    "tags": [
+      "pt-barnum",
+      "replica",
+      "new-york",
+      "19th-century"
+    ],
+    "readTimeSeconds": 40,
+    "featured": false,
+    "relatedFactIds": [
+      "the-cardiff-giant-hull-giant-with-tail",
+      "the-cardiff-giant-carved-to-fool-believers",
+      "george-psalmanazar-royal-society-impostor",
+      "mermaids-sailor-stories",
+      "the-fox-sisters-cracking-joints-hoax",
+      "spirit-photography-nine-ways-acquitted"
+    ],
+    "themes": [
+      "deception-and-hoax"
+    ],
+    "socialHook": "P.T. Barnum couldn't buy a famous fake, so he did something even bolder",
+    "contentType": "fact",
+    "addedAt": "2026-11-15T09:00:00Z"
+  },
+  {
+    "id": "the-cardiff-giant-hull-giant-with-tail",
+    "headline": "The Cardiff Giant's Creator Tried Again With a Giant That Had a Tail",
+    "body": "In 1869, George Hull fooled crowds with the Cardiff Giant, a 10-foot stone 'petrified man' he'd secretly had carved and buried in New York. The scheme cleared him around $20,000. In 1877, he tried again in Colorado with a 7-foot giant that had a tail. That hoax was quickly exposed, and Hull lost a lot of money. He died in obscurity in 1902, supposedly still proud of once 'fooling the world.'",
+    "summary": "The first fake giant earned him about $20,000. The sequel went much worse.",
+    "categoryId": "hoaxes-frauds",
+    "topic": "The Cardiff Giant",
+    "tags": [
+      "george-hull",
+      "colorado",
+      "19th-century"
+    ],
+    "readTimeSeconds": 40,
+    "featured": false,
+    "relatedFactIds": [
+      "the-cardiff-giant-barnum-copy-outsold",
+      "the-cardiff-giant-carved-to-fool-believers",
+      "the-great-moon-hoax-man-bats",
+      "the-fox-sisters-cracking-joints-hoax",
+      "george-psalmanazar-invented-language"
+    ],
+    "themes": [
+      "deception-and-hoax",
+      "hidden-underground",
+      "money-trade-and-value",
+      "collective-behavior"
+    ],
+    "socialHook": "His first fake giant paid off. His second one had a tail",
+    "contentType": "fact",
+    "addedAt": "2026-11-15T09:00:00Z"
+  },
+  {
+    "id": "crystal-skulls-skull-of-doom-auction",
+    "headline": "The 'Skull of Doom' Wasn't Found in a Temple. It Was Bought at Auction.",
+    "body": "In 1943, English adventurer Frederick Mitchell-Hedges began showing dinner guests a crystal carving he called 'The Skull of Doom.' His daughter Anna later claimed he'd found it in a ruined temple in Belize in the early 1920s. Tales like that seemed to spark more skull 'discoveries,' some said to come from Atlantis or aliens. But an investigation found he'd simply bought it at a Sotheby's auction in London in 1943. He paid around £400.",
+    "summary": "The story said ancient ruins in Belize. The paper trail said a London auction house.",
+    "categoryId": "hoaxes-frauds",
+    "topic": "Crystal Skulls",
+    "tags": [
+      "mitchell-hedges",
+      "belize",
+      "auction",
+      "archaeology"
+    ],
+    "readTimeSeconds": 40,
+    "featured": false,
+    "relatedFactIds": [
+      "crystal-skulls-fake-fake-glass",
+      "crystal-skulls-modern-tool-marks",
+      "the-vinland-map-doctored-note",
+      "the-vinland-map-real-parchment",
+      "the-great-moon-hoax-poe-accusation"
+    ],
+    "themes": [
+      "deception-and-hoax",
+      "materials-and-chemistry",
+      "self-organizing-patterns",
+      "storytelling-and-narrative"
+    ],
+    "socialHook": "The 'Skull of Doom' had an epic origin story. The truth was far more ordinary",
+    "contentType": "hoax",
+    "addedAt": "2026-11-15T09:00:00Z"
+  },
+  {
+    "id": "crystal-skulls-modern-tool-marks",
+    "headline": "Microscopes Found Modern Tool Marks on 'Ancient' Crystal Skulls",
+    "body": "Quartz crystal skulls were long credited to ancient cultures of Mexico and Central America. In 1996, the Smithsonian's skull was tested at the British Museum next to two similar ones. A scanning electron microscope showed modern tools and abrasives had been used on all three. The Smithsonian's skull was probably carved in Mexico in the 1950s. Yet many museums still show crystal skulls as real antiquities, because they're reliable crowd pleasers.",
+    "summary": "Many museums still display them as ancient treasures anyway, for one simple reason.",
+    "categoryId": "hoaxes-frauds",
+    "topic": "Crystal Skulls",
+    "tags": [
+      "smithsonian",
+      "british-museum",
+      "microscope",
+      "archaeology"
+    ],
+    "readTimeSeconds": 40,
+    "featured": false,
+    "relatedFactIds": [
+      "crystal-skulls-fake-fake-glass",
+      "crystal-skulls-skull-of-doom-auction",
+      "the-vinland-map-1920s-ink",
+      "the-cardiff-giant-barnum-copy-outsold",
+      "the-spaghetti-harvest-family-arguments"
+    ],
+    "themes": [
+      "treasure-and-lost-riches",
+      "microscopic-life",
+      "deception-and-hoax",
+      "materials-and-chemistry"
+    ],
+    "socialHook": "Museums know these 'ancient' skulls aren't ancient. Many still put them on display",
+    "contentType": "hoax",
+    "addedAt": "2026-11-15T09:00:00Z"
+  },
+  {
+    "id": "crystal-skulls-fake-fake-glass",
+    "headline": "One 'Ancient' Crystal Skull Wasn't Even Crystal",
+    "body": "Crystal skulls were sold as ancient relics, but many were probably made in Germany in the late 1800s. After Mexican independence, foreign collectors wanted old pieces, and local artisans supplied them. Some dealers then claimed the new carvings were ancient. Then a skull sent to the Smithsonian for testing looked like quartz crystal. A sample showed it was actually glass, making it a fake fake.",
+    "summary": "It earned the perfect nickname: a 'fake fake.'",
+    "categoryId": "hoaxes-frauds",
+    "topic": "Crystal Skulls",
+    "tags": [
+      "smithsonian",
+      "glass",
+      "forgery",
+      "archaeology"
+    ],
+    "readTimeSeconds": 35,
+    "featured": false,
+    "relatedFactIds": [
+      "crystal-skulls-modern-tool-marks",
+      "crystal-skulls-skull-of-doom-auction",
+      "the-vinland-map-1920s-ink",
+      "trilobites-eyes-complex",
+      "piltdown-man-orangutan-jaw",
+      "the-vinland-map-doctored-note"
+    ],
+    "themes": [
+      "deception-and-hoax",
+      "materials-and-chemistry",
+      "self-organizing-patterns"
+    ],
+    "socialHook": "This 'crystal' skull was fake in a way nobody expected",
+    "contentType": "hoax",
+    "addedAt": "2026-11-15T09:00:00Z"
+  },
+  {
+    "id": "the-great-moon-hoax-man-bats",
+    "headline": "An 1835 Newspaper Told Readers Flying Man-Bats Lived on the Moon",
+    "body": "In August 1835, the New York Sun ran a six-part series on astronomer Sir John Herschel's moon discoveries. Herschel was real, but the discoveries weren't. Readers met bison-like herds, bluish one-horned goats and a beaver that walked on two legs. Then came four-foot-tall creatures that looked human and could fly, named 'man-bats.' Years later, writer Richard Adams Locke confessed he wrote it as satire, but by then papers across Europe had reprinted it.",
+    "summary": "There were also bluish one-horned goats, and a beaver that walked on two legs carrying its babies.",
+    "categoryId": "hoaxes-frauds",
+    "topic": "The Great Moon Hoax",
+    "tags": [
+      "newspapers",
+      "moon",
+      "confession",
+      "19th-century"
+    ],
+    "readTimeSeconds": 40,
+    "featured": false,
+    "relatedFactIds": [
+      "the-great-moon-hoax-poe-accusation",
+      "the-cardiff-giant-hull-giant-with-tail",
+      "the-cardiff-giant-barnum-copy-outsold",
+      "the-holmes-confession-victims-still-alive",
+      "the-fox-sisters-confession-believers",
+      "the-fox-sisters-cracking-joints-hoax"
+    ],
+    "themes": [
+      "deception-and-hoax",
+      "stars-and-cosmos",
+      "flight-and-aviation",
+      "collective-behavior"
+    ],
+    "socialHook": "In 1835, a newspaper told readers what a giant telescope had spotted living on the moon.",
+    "contentType": "hoax",
+    "addedAt": "2026-11-15T09:00:00Z"
+  },
+  {
+    "id": "the-great-moon-hoax-poe-accusation",
+    "headline": "Edgar Allan Poe Accused the Great Moon Hoax Writer of Stealing His Idea",
+    "body": "In June 1835, Edgar Allan Poe published his own hoax tale, 'The Unparalleled Adventure of One Hans Pfaall.' Shortly after, the New York Sun launched its famous Great Moon Hoax. Poe later accused the hoax's writer, Richard Adams Locke, of stealing his idea. Nobody can say for sure that he did. But Poe's story did inspire Jules Verne's From the Earth to the Moon, and it even appears inside that book.",
+    "summary": "Poe had pulled a hoax of his own that June, and his story later turned up inside a Jules Verne novel.",
+    "categoryId": "hoaxes-frauds",
+    "topic": "The Great Moon Hoax",
+    "tags": [
+      "edgar-allan-poe",
+      "jules-verne",
+      "newspapers"
+    ],
+    "readTimeSeconds": 35,
+    "featured": false,
+    "relatedFactIds": [
+      "the-great-moon-hoax-man-bats",
+      "the-turk-poe-secretary",
+      "the-vinland-map-doctored-note",
+      "the-holmes-confession-victims-still-alive",
+      "the-murder-castle-yellow-press-trapdoors",
+      "the-war-of-the-worlds-broadcast-panic-headlines"
+    ],
+    "themes": [
+      "storytelling-and-narrative",
+      "deception-and-hoax",
+      "stars-and-cosmos"
+    ],
+    "socialHook": "Edgar Allan Poe thought the most famous hoax of 1835 was stolen from him.",
+    "contentType": "fact",
+    "addedAt": "2026-11-15T09:00:00Z"
+  },
+  {
+    "id": "the-war-of-the-worlds-broadcast-panic-headlines",
+    "headline": "War of the Worlds Fooled Only Some Listeners, but Headlines Called It Mass Panic",
+    "body": "On October 30, 1938, Orson Welles's Mercury Theatre aired The War of the Worlds as fake news bulletins about Martians invading New Jersey. Some listeners mistook it for real news. Their anxious calls to police, newspapers and radio stations convinced many journalists the show had caused nationwide hysteria. By morning, front pages coast to coast carried headlines about a mass panic it had allegedly sparked. Yet only a fraction of the audience actually found it convincing.",
+    "summary": "A wave of anxious calls to police and newsrooms was enough to convince many journalists the whole country had panicked.",
+    "categoryId": "hoaxes-frauds",
+    "topic": "The War of the Worlds Broadcast",
+    "tags": [
+      "radio",
+      "orson-welles",
+      "newspapers",
+      "1930s"
+    ],
+    "readTimeSeconds": 40,
+    "featured": false,
+    "relatedFactIds": [
+      "the-war-of-the-worlds-broadcast-late-disclaimer",
+      "the-war-of-the-worlds-broadcast-too-dull",
+      "the-great-moon-hoax-poe-accusation",
+      "the-murder-castle-yellow-press-trapdoors",
+      "the-holmes-confession-victims-still-alive"
+    ],
+    "themes": [
+      "mass-hysteria-and-panic",
+      "deception-and-hoax",
+      "crime-and-forensics",
+      "war-and-conflict"
+    ],
+    "socialHook": "Newspapers called War of the Worlds a nationwide panic. Here's what they were actually going on.",
+    "contentType": "fact",
+    "addedAt": "2026-11-15T09:00:00Z"
+  },
+  {
+    "id": "the-war-of-the-worlds-broadcast-too-dull",
+    "headline": "The Team Behind War of the Worlds Thought the Show Would Put Listeners to Sleep",
+    "body": "Days before the 1938 broadcast, writer Howard Koch called his War of the Worlds script hopeless. Producer John Houseman lied and said Orson Welles was set on doing it, so Koch kept writing. Everyone who heard an early rehearsal agreed it was a disaster. One actor told a radio critic the show was 'lousy' and would probably bore him to death. A technician told Welles it was 'very dull' and would put listeners to sleep.",
+    "summary": "Days before airtime, the writer called the script hopeless, and the producer lied to keep him working.",
+    "categoryId": "hoaxes-frauds",
+    "topic": "The War of the Worlds Broadcast",
+    "tags": [
+      "radio",
+      "orson-welles",
+      "scripts"
+    ],
+    "readTimeSeconds": 40,
+    "featured": false,
+    "relatedFactIds": [
+      "the-war-of-the-worlds-broadcast-late-disclaimer",
+      "the-war-of-the-worlds-broadcast-panic-headlines",
+      "george-psalmanazar-invented-language",
+      "george-psalmanazar-royal-society-impostor",
+      "the-great-moon-hoax-man-bats"
+    ],
+    "themes": [
+      "language-and-writing",
+      "disaster-and-catastrophe",
+      "war-and-conflict"
+    ],
+    "socialHook": "Days before War of the Worlds aired, the people making it had one big worry, and it wasn't panic.",
+    "contentType": "fact",
+    "addedAt": "2026-11-15T09:00:00Z"
+  },
+  {
+    "id": "the-war-of-the-worlds-broadcast-late-disclaimer",
+    "headline": "Late Listeners to War of the Worlds Waited Almost 40 Minutes to Learn It Was Fiction",
+    "body": "Rewrites made the first act of the 1938 War of the Worlds radio drama longer than the second. That pushed the station break to about two-thirds of the way through, not the halfway mark. Anyone who tuned in late and missed the opening had to wait almost 40 minutes for a disclaimer. Listeners expected fiction to pause on the half-hour, but breaking news didn't. So when no break came at 8:30 p.m., believers grew even more convinced.",
+    "summary": "The usual half-hour station break never came, which is exactly how real breaking news behaved.",
+    "categoryId": "hoaxes-frauds",
+    "topic": "The War of the Worlds Broadcast",
+    "tags": [
+      "radio",
+      "orson-welles",
+      "fake-news"
+    ],
+    "readTimeSeconds": 40,
+    "featured": false,
+    "relatedFactIds": [
+      "the-war-of-the-worlds-broadcast-panic-headlines",
+      "the-war-of-the-worlds-broadcast-too-dull",
+      "the-cardiff-giant-carved-to-fool-believers",
+      "radio-sound-effects-art",
+      "the-vinland-map-doctored-note"
+    ],
+    "themes": [
+      "cults-and-belief-systems",
+      "deception-and-hoax",
+      "storytelling-and-narrative",
+      "war-and-conflict"
+    ],
+    "socialHook": "One timing change made War of the Worlds sound a lot more like real news.",
+    "contentType": "fact",
+    "addedAt": "2026-11-15T09:00:00Z"
+  },
+  {
+    "id": "the-vinland-map-1920s-ink",
+    "headline": "A 'Medieval' Map of America Was Drawn in 1920s Ink",
+    "body": "In 1965, Yale announced a map that seemed to prove Vikings reached America before Columbus. It showed a coastline called 'Vinlanda Insula' southwest of Greenland. But a full X-ray scan later found titanium running through the map's lines and text. Its titanium particles closely match a white pigment made in Norway in 1923. Medieval scribes wrote in iron-based ink, but the map has little to no iron, so it's a 20th-century fake.",
+    "summary": "Vikings really did reach America before Columbus, but one metal hidden in the ink exposed this famous map as a fake.",
+    "categoryId": "hoaxes-frauds",
+    "topic": "The Vinland Map",
+    "tags": [
+      "maps",
+      "vikings",
+      "forgery",
+      "chemistry"
+    ],
+    "readTimeSeconds": 40,
+    "featured": false,
+    "relatedFactIds": [
+      "the-vinland-map-doctored-note",
+      "the-vinland-map-real-parchment",
+      "crystal-skulls-fake-fake-glass",
+      "dragons-east-west-difference",
+      "bluetooth-direct-device-talk",
+      "maps-preserve-worldviews"
+    ],
+    "themes": [
+      "deception-and-hoax",
+      "materials-and-chemistry",
+      "color-and-light"
+    ],
+    "socialHook": "One Metal in the Ink Exposed This Famous 'Viking' Map",
+    "contentType": "hoax",
+    "addedAt": "2026-11-15T09:00:00Z"
+  },
+  {
+    "id": "the-vinland-map-doctored-note",
+    "headline": "A Forger Doctored a Real Medieval Note on the Back of the Vinland Map",
+    "body": "On the back of the Vinland Map sits a Latin note in medieval iron-based ink. It reads 'second part of the third part of the Speculum,' probably a bookbinder's reminder for a real medieval encyclopedia. Someone wrote over it in modern titanium ink. The new words roughly read 'drawing first-part, second-part,' making the map look like it belonged inside that genuine book. That's strong evidence the fake was deliberate, though it doesn't reveal who the forger was.",
+    "summary": "The original words were a bookbinder's reminder, and the new ones tried to tie the map to a genuine 15th-century book.",
+    "categoryId": "hoaxes-frauds",
+    "topic": "The Vinland Map",
+    "tags": [
+      "maps",
+      "forgery",
+      "manuscripts"
+    ],
+    "readTimeSeconds": 40,
+    "featured": false,
+    "relatedFactIds": [
+      "the-vinland-map-real-parchment",
+      "the-vinland-map-1920s-ink",
+      "piltdown-man-orangutan-jaw",
+      "dragons-east-west-difference",
+      "crystal-skulls-fake-fake-glass",
+      "the-great-moon-hoax-poe-accusation"
+    ],
+    "themes": [
+      "deception-and-hoax",
+      "storytelling-and-narrative"
+    ],
+    "socialHook": "The Back of a Famous Fake Map Holds a Second Deception",
+    "contentType": "hoax",
+    "addedAt": "2026-11-15T09:00:00Z"
+  },
+  {
+    "id": "the-vinland-map-real-parchment",
+    "headline": "The Fake Vinland Map Was Drawn on Genuine Medieval Parchment",
+    "body": "The Vinland Map is a fake, but the calfskin it's drawn on is probably genuinely medieval. Its wormholes line up with those at the front of a real 15th-century encyclopedia. So the map was likely drawn on one of that book's end sheets. Carbon dating puts the book's pages at about 1400 to 1460, matching earlier dating of the map. Yet when the map reached Yale, it was tucked inside a slim account of two Polish clerics' trip into Genghis Khan's lands.",
+    "summary": "Matching wormholes point to the exact old book the forger likely took the page from.",
+    "categoryId": "hoaxes-frauds",
+    "topic": "The Vinland Map",
+    "tags": [
+      "maps",
+      "forgery",
+      "parchment",
+      "carbon-dating"
+    ],
+    "readTimeSeconds": 40,
+    "featured": false,
+    "relatedFactIds": [
+      "the-vinland-map-doctored-note",
+      "the-vinland-map-1920s-ink",
+      "piltdown-man-orangutan-jaw",
+      "dragons-east-west-difference",
+      "the-great-moon-hoax-poe-accusation",
+      "the-spaghetti-harvest-family-arguments"
+    ],
+    "themes": [
+      "deception-and-hoax",
+      "storytelling-and-narrative"
+    ],
+    "socialHook": "This Famous Fake Map Was Hiding Inside a Real Medieval Book",
+    "contentType": "fact",
+    "addedAt": "2026-11-15T09:00:00Z"
+  },
+  {
+    "id": "the-turk-hidden-chess-master",
+    "headline": "A Chess Master Hid Inside a 'Robot' That Fooled Europe for Decades",
+    "body": "The Turk was a turbaned dummy seated behind a cabinet packed with gears. Its showmen opened each door, even shining a candle inside, to prove nothing was hidden. But the gears were decoys, and a chess master dodged out of sight on a sliding seat. Magnets in the pieces tugged metal discs below so he could follow the game, and levers worked the Turk's arm. No critic ever fully cracked it, and the first tell-all came from Silas Mitchell after the Turk burned in 1854.",
+    "summary": "The clockwork was a decoy, and magnets under the board told the hidden player every move.",
+    "categoryId": "hoaxes-frauds",
+    "topic": "The Turk (Fake Chess Robot)",
+    "tags": [
+      "chess",
+      "automatons",
+      "magic-tricks"
+    ],
+    "readTimeSeconds": 45,
+    "featured": false,
+    "relatedFactIds": [
+      "the-turk-poe-secretary",
+      "the-turk-beat-napoleon",
+      "the-spaghetti-harvest-family-arguments",
+      "reinforcement-learning-reward-signal",
+      "chess-indian-war-game"
+    ],
+    "themes": [
+      "games-and-play",
+      "deception-and-hoax",
+      "automation-robots-ai",
+      "machines-and-mechanisms"
+    ],
+    "socialHook": "The Gears Inside This Famous Chess Machine Were All for Show",
+    "contentType": "hoax",
+    "addedAt": "2026-11-15T09:00:00Z"
+  },
+  {
+    "id": "the-turk-beat-napoleon",
+    "headline": "A Fake Chess Robot Beat Both Napoleon and Benjamin Franklin",
+    "body": "The Turk was a turbaned chess 'robot' that toured Europe in the 1780s and beat most of its opponents. In Paris, it beat Benjamin Franklin, who was then the American ambassador to France. In 1809 in Vienna, it played Napoleon Bonaparte. The emperor reportedly tried a few illegal moves, and each time the Turk shook its head and set the piece back. Napoleon still lost, to a machine secretly run by a chess master hidden inside.",
+    "summary": "Napoleon reportedly tried a few illegal moves, and the machine just shook its head and put the pieces back.",
+    "categoryId": "hoaxes-frauds",
+    "topic": "The Turk (Fake Chess Robot)",
+    "tags": [
+      "chess",
+      "napoleon",
+      "benjamin-franklin"
+    ],
+    "readTimeSeconds": 40,
+    "featured": false,
+    "relatedFactIds": [
+      "the-turk-hidden-chess-master",
+      "the-turk-poe-secretary",
+      "archaeoraptor-journals-refused",
+      "reinforcement-learning-reward-signal",
+      "chess-indian-war-game"
+    ],
+    "themes": [
+      "deception-and-hoax",
+      "automation-robots-ai",
+      "lost-and-rediscovered",
+      "games-and-play"
+    ],
+    "socialHook": "What a Chess 'Robot' Reportedly Did When Napoleon Broke the Rules",
+    "contentType": "fact",
+    "addedAt": "2026-11-15T09:00:00Z"
+  },
+  {
+    "id": "the-turk-poe-secretary",
+    "headline": "Edgar Allan Poe Tried to Debunk a Chess-Playing 'Robot'",
+    "body": "In 1826, a showman named Johann Maelzel brought a chess 'robot' called the Turk to America. In Richmond, Virginia, a young Edgar Allan Poe watched it play. He later wrote an essay arguing that a hidden human was running the whole thing, and he was right. On that tour, Maelzel's secret player was a European chess master named William Schlumberger. When he wasn't squeezed inside the cabinet, Schlumberger posed as Maelzel's personal secretary.",
+    "summary": "He was right, and the hidden player was posing as the showman's secretary the whole time.",
+    "categoryId": "hoaxes-frauds",
+    "topic": "The Turk (Fake Chess Robot)",
+    "tags": [
+      "chess",
+      "edgar-allan-poe",
+      "automatons"
+    ],
+    "readTimeSeconds": 40,
+    "featured": false,
+    "relatedFactIds": [
+      "the-turk-hidden-chess-master",
+      "the-turk-beat-napoleon",
+      "the-great-moon-hoax-poe-accusation",
+      "reinforcement-learning-reward-signal",
+      "chess-indian-war-game"
+    ],
+    "themes": [
+      "automation-robots-ai",
+      "games-and-play",
+      "deception-and-hoax",
+      "myth-vs-reality"
+    ],
+    "socialHook": "Edgar Allan Poe Thought a Famous Chess Machine Was a Lie. Was He Right?",
+    "contentType": "fact",
+    "addedAt": "2026-11-15T09:00:00Z"
+  },
+  {
+    "id": "george-psalmanazar-royal-society-impostor",
+    "headline": "A Blond European Told Isaac Newton's Royal Society He Was From Taiwan",
+    "body": "Around 1704, a golden-haired young man, likely from southern France, addressed London's Royal Society, with an aging Isaac Newton at the head of the table. He said he was a noble from Formosa, now called Taiwan. One listener privately noted that he looked \"like a young Dutch-man.\" Still, the Royal Society and even the Bishop of London first believed him. Rival experts later proved he was lying, and he confessed in a memoir.",
+    "summary": "One man in the room privately thought he looked \"like a young Dutch-man,\" but the scientists believed him anyway.",
+    "categoryId": "hoaxes-frauds",
+    "topic": "George Psalmanazar",
+    "tags": [
+      "royal-society",
+      "isaac-newton",
+      "impostor",
+      "18th-century"
+    ],
+    "readTimeSeconds": 40,
+    "featured": false,
+    "relatedFactIds": [
+      "george-psalmanazar-real-name-unknown",
+      "george-psalmanazar-invented-language",
+      "the-cardiff-giant-barnum-copy-outsold",
+      "the-spaghetti-harvest-family-arguments",
+      "the-spaghetti-harvest-bbc-boss-fooled",
+      "archaeoraptor-journals-refused"
+    ],
+    "themes": [
+      "deception-and-hoax"
+    ],
+    "socialHook": "Isaac Newton Was in the Room When This Blond Man Claimed to Be From Taiwan",
+    "contentType": "hoax",
+    "addedAt": "2026-11-15T09:00:00Z"
+  },
+  {
+    "id": "george-psalmanazar-invented-language",
+    "headline": "A Made-Up 'Taiwanese' Language Kept Fooling Scholars Into the 1800s",
+    "body": "George Psalmanazar claimed to come from Formosa, now Taiwan, and he invented an entire culture to prove it. He made up its customs, its money and its own alphabet. That alphabet was still printed in books of languages well into the 1700s. His fake language was so consistent that it kept fooling language scholars through the 1800s. That was long after rival experts had exposed him as a liar.",
+    "summary": "He invented a whole alphabet, and language books kept printing it as if it were real.",
+    "categoryId": "hoaxes-frauds",
+    "topic": "George Psalmanazar",
+    "tags": [
+      "invented-language",
+      "alphabet",
+      "impostor",
+      "taiwan"
+    ],
+    "readTimeSeconds": 40,
+    "featured": false,
+    "relatedFactIds": [
+      "george-psalmanazar-royal-society-impostor",
+      "george-psalmanazar-real-name-unknown",
+      "the-cardiff-giant-hull-giant-with-tail",
+      "alphabet-name-alpha-beta",
+      "the-war-of-the-worlds-broadcast-too-dull"
+    ],
+    "themes": [
+      "deception-and-hoax",
+      "money-trade-and-value",
+      "language-and-writing",
+      "invention-and-breakthrough"
+    ],
+    "socialHook": "Scholars Kept Studying This Language Into the 1800s. One Man Made It All Up.",
+    "contentType": "hoax",
+    "addedAt": "2026-11-15T09:00:00Z"
+  },
+  {
+    "id": "george-psalmanazar-real-name-unknown",
+    "headline": "A Fake Taiwanese Noble Confessed Everything Except His Real Name",
+    "body": "George Psalmanazar spent years posing as a noble from Formosa, now Taiwan. He later turned religious and wrote anonymously in London, where a young Samuel Johnson called him \"the best man he had ever known.\" His will pointed to his confession in \"the deep drawer on the right hand of my white cabinet.\" It came out in 1764, a year after he died. Yet it never gave his real name or birthplace, and nobody knows them today.",
+    "summary": "Samuel Johnson called him \"the best man he had ever known,\" and his confession sat waiting in a drawer.",
+    "categoryId": "hoaxes-frauds",
+    "topic": "George Psalmanazar",
+    "tags": [
+      "confession",
+      "samuel-johnson",
+      "memoir",
+      "18th-century"
+    ],
+    "readTimeSeconds": 40,
+    "featured": false,
+    "relatedFactIds": [
+      "george-psalmanazar-royal-society-impostor",
+      "george-psalmanazar-invented-language",
+      "the-great-moon-hoax-man-bats",
+      "the-holmes-confession-victims-still-alive",
+      "the-fox-sisters-confession-believers"
+    ],
+    "themes": [
+      "deception-and-hoax",
+      "unsolved-mysteries"
+    ],
+    "socialHook": "Samuel Johnson Called Him the Best Man He'd Ever Known. Nobody Knows His Real Name.",
+    "contentType": "fact",
+    "addedAt": "2026-11-15T09:00:00Z"
+  },
+  {
+    "id": "the-spaghetti-harvest-teacher-taunt",
+    "headline": "A Schoolteacher's Insult Inspired the BBC's Spaghetti-Tree Prank",
+    "body": "As a boy in Vienna, Charles de Jaeger had a teacher who teased, \"Boys, you're so stupid, you'd believe me if I told you that spaghetti grows on trees.\" De Jaeger grew up to be a BBC cameraman. He tried several times to sell the line to his bosses as an April Fool's joke. In 1957, the show Panorama finally said yes and gave him just £100. He hung homemade spaghetti on laurel trees by Lake Lugano and filmed the \"harvest.\"",
+    "summary": "He used to tell his class they'd believe spaghetti grows on trees, and one student later put that line on TV.",
+    "categoryId": "hoaxes-frauds",
+    "topic": "The Spaghetti Harvest",
+    "tags": [
+      "april-fools",
+      "bbc",
+      "television",
+      "1950s"
+    ],
+    "readTimeSeconds": 40,
+    "featured": false,
+    "relatedFactIds": [
+      "the-spaghetti-harvest-family-arguments",
+      "the-spaghetti-harvest-bbc-boss-fooled",
+      "george-psalmanazar-royal-society-impostor",
+      "the-cardiff-giant-barnum-copy-outsold",
+      "the-vinland-map-real-parchment"
+    ],
+    "themes": [
+      "deception-and-hoax",
+      "plants-and-botany"
+    ],
+    "socialHook": "The BBC's Most Famous Prank Started With a Schoolteacher's Insult",
+    "contentType": "fact",
+    "addedAt": "2026-11-15T09:00:00Z"
+  },
+  {
+    "id": "the-spaghetti-harvest-bbc-boss-fooled",
+    "headline": "The Head of the BBC Fell for His Own Channel's Spaghetti-Tree Prank",
+    "body": "Sir Ian Jacob, the director-general of the BBC, was taken in by the 1957 spaghetti harvest report. A note warning him about it never reached him. When he saw it, he told his wife he didn't think spaghetti grew on trees. So the couple looked it up in the Encyclopedia Britannica, which didn't even mention spaghetti. Jacob later sent the cameraman behind the prank a note calling it \"a splendid idea.\"",
+    "summary": "He checked the encyclopedia to be sure, and it didn't help one bit.",
+    "categoryId": "hoaxes-frauds",
+    "topic": "The Spaghetti Harvest",
+    "tags": [
+      "april-fools",
+      "bbc",
+      "encyclopedia"
+    ],
+    "readTimeSeconds": 40,
+    "featured": false,
+    "relatedFactIds": [
+      "the-spaghetti-harvest-teacher-taunt",
+      "the-spaghetti-harvest-family-arguments",
+      "george-psalmanazar-royal-society-impostor",
+      "the-cardiff-giant-barnum-copy-outsold",
+      "the-vinland-map-doctored-note"
+    ],
+    "themes": [
+      "deception-and-hoax",
+      "plants-and-botany"
+    ],
+    "socialHook": "The Head of the BBC Fell for His Own Channel's Prank. Then He Checked the Encyclopedia.",
+    "contentType": "fact",
+    "addedAt": "2026-11-15T09:00:00Z"
+  },
+  {
+    "id": "the-spaghetti-harvest-family-arguments",
+    "headline": "A Fake Spaghetti Harvest on TV Sparked Real Family Arguments",
+    "body": "On April 1, 1957, the BBC show Panorama aired a three-minute report on a Swiss spaghetti harvest. Its trusted anchor, Richard Dimbleby, introduced it without a trace of a smile. Hundreds of viewers called in, many asking the BBC to settle family arguments. Before the night was over, the BBC announced it was a hoax. Calls kept coming anyway, so operators told people to \"place a sprig of spaghetti in a tin of tomato sauce and hope for the best.\"",
+    "summary": "In some homes, the husband trusted the famous newsman and the wife knew it was flour and water.",
+    "categoryId": "hoaxes-frauds",
+    "topic": "The Spaghetti Harvest",
+    "tags": [
+      "april-fools",
+      "bbc",
+      "television",
+      "1950s"
+    ],
+    "readTimeSeconds": 40,
+    "featured": false,
+    "relatedFactIds": [
+      "the-spaghetti-harvest-teacher-taunt",
+      "the-spaghetti-harvest-bbc-boss-fooled",
+      "the-cardiff-giant-barnum-copy-outsold",
+      "george-psalmanazar-royal-society-impostor",
+      "the-vinland-map-real-parchment",
+      "archaeoraptor-journals-refused"
+    ],
+    "themes": [
+      "deception-and-hoax"
+    ],
+    "socialHook": "In 1957, a 3-Minute TV Report Had Couples Arguing About Where Spaghetti Comes From",
+    "contentType": "hoax",
+    "addedAt": "2026-11-15T09:00:00Z"
   }
 ]

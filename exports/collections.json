@@ -438,5 +438,21 @@
       "unicorn-one-horn"
     ],
     "addedAt": "2026-10-27T09:00:00Z"
+  },
+  {
+    "id": "dead-interesting",
+    "title": "Dead Interesting",
+    "subtitle": "Walls of skulls, gravestones in code and a celebrity grave faked for cash: the strange things the living do with the dead.",
+    "icon": "moon.stars",
+    "factIds": [
+      "paris-catacombs-public-visits",
+      "egyptian-religion-cosmos-order",
+      "tutankhamuns-curse-real-tomb-curses",
+      "king-arthur-medieval-expansion",
+      "pigpen-freemason-cipher",
+      "stonehenge-solstice-alignment",
+      "rabbits-foot-graveyard-rules"
+    ],
+    "addedAt": "2026-11-15T10:00:00Z"
   }
 ]

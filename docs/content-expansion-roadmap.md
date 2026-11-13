@@ -2,7 +2,7 @@
 
 # Content Expansion Roadmap
 
-> Last updated: 2026-10-20 · 958 facts · 57 categories · 33 collections · 4 series
+> Last updated: 2026-11-13 · 985 facts · 58 categories · 34 collections · 4 series
 > **Cadence changed 2026-10-20** (see below). The schedule in this doc runs **Nov 2026 → Oct 2027**.
 > The launch-year plan this replaces (Aug–Oct 2026) is summarized under
 > [Shipped so far](#shipped-so-far-aug--oct-2026); its full text is in git history.
@@ -114,7 +114,7 @@ only for the facets the database genuinely doesn't cover.
 
 | Month | 1st — Category | 15th — Category | 15th — Collection or Series |
 | --- | --- | --- | --- |
-| **Nov '26** | Hoaxes & Frauds ⚠️ | Fungi & Mushrooms | Collection: **"Dead Interesting"** |
+| **Nov '26** | ✅ Hoaxes & Frauds (late: staged for Nov 15) | Fungi & Mushrooms ⚠️ | ✅ Collection: **"Dead Interesting"** |
 | **Dec '26** | Spies & Secret Operations | Holidays & Traditions | Collection: **"Caught in the Act"** |
 | **Jan '27** | Poisons, Venom & Toxins | Time & Timekeeping | **Series: The Enigma War** |
 | **Feb '27** | Folklore Around the World | Perfume & the Science of Smell | Collection: **"Nature's Assassins"** |
@@ -129,10 +129,7 @@ only for the facets the database genuinely doesn't cover.
 
 **Tally:** 24 categories · 8 Collections · 4 Series.
 
-⚠️ **Nov 1 is at risk.** As of 2026-10-20, Hoaxes & Frauds has no verified source table, no registry
-rows and no scrapes. Ghosts took ~2 weeks from sourcing to ready. Start source discovery immediately;
-if it can't clear review in time, ship it a few days late with its own `addedAt` (as Ghosts did on
-Oct 19) rather than padding it. Fungi (Nov 15) should start right behind it.
+**Nov status (2026-11-13).** Hoaxes & Frauds missed Nov 1 and is staged at `2026-11-15T09:00:00Z` (27 facts, 10 topics), sharing the 15th with "Dead Interesting" at `T10:00:00Z` per the stagger rule. Three planned topics were dropped as duplicates of existing facts (Cottingley Fairies → `fairies-not-always-sweet`, FeeJee Mermaid → `mermaids-sailor-stories`, Surgeon's Photograph → `loch-ness-home`) and replaced with Crystal Skulls, George Psalmanazar and The Spaghetti Harvest. ⚠️ **Fungi & Mushrooms has not started** (no source table). Owner plan (2026-11-13): ship it late, around the end of November, with its own `addedAt`, kept clear of Dec 1 (Spies).
 
 **How the pairings feed forward:** every Collection and Series draws on categories that shipped at
 least ~6 weeks earlier, so their members have been live long enough to have been someone's daily
@@ -222,8 +219,8 @@ list with the [pool sweep](#the-pool-sweep-required-before-every-collection-and-
 
 | Slot | Collection | Fed by | Starting members |
 | --- | --- | --- | --- |
-| **Nov 15 '26** | **"Dead Interesting"** — the strangest things people have done with the dead | Ghosts (Oct) + the existing library | `paris-catacombs-cemetery-crisis`, `egyptian-religion-cosmos-order`, `tutankhamuns-curse-real-tomb-curses`, `stonehenge-solstice-alignment`, `pigpen-freemason-cipher`, `rabbits-foot-graveyard-rules`, `dire-wolf-la-brea` *(all verified unused 2026-10-20; Day of the Dead adjacent)* |
-| **Dec 15 '26** | **"Caught in the Act"** — famous hoaxes and how they were exposed | Hoaxes & Frauds (Nov 1) | Cottingley Fairies, FeeJee Mermaid, War of the Worlds (from Nov's category), the dead-salmon fMRI (`mri-soft-tissue-detail`), `sasquatch-footprint-legend`. Crop circles and Loch Ness are already in "Fakes, Frauds & Hoaxes", so route around them |
+| **Nov 15 '26** ✅ | **"Dead Interesting"** — the strangest things people have done with the dead | Ghosts (Oct) + the existing library | **Shipped (staged `2026-11-15T10:00:00Z`):** `paris-catacombs-public-visits`, `egyptian-religion-cosmos-order`, `tutankhamuns-curse-real-tomb-curses`, `king-arthur-medieval-expansion`, `pigpen-freemason-cipher`, `stonehenge-solstice-alignment`, `rabbits-foot-graveyard-rules`. The sweep swapped in the faked King Arthur grave and the stronger Catacombs sibling; dropped `dire-wolf-la-brea` (no people) |
+| **Dec 15 '26** | **"Caught in the Act"** — famous hoaxes and how they were exposed | Hoaxes & Frauds (Nov 1) | `fairies-not-always-sweet` (Cottingley), `the-war-of-the-worlds-broadcast-panic-headlines`, `crystal-skulls-modern-tool-marks`, `piltdown-man-gravel-stuffed-teeth` (from Nov's category), the dead-salmon fMRI (`mri-soft-tissue-detail`), `sasquatch-footprint-legend`. The FeeJee Mermaid fact (`mermaids-sailor-stories`) is already in "The Art of Disguise"; crop circles and Loch Ness are in "Fakes, Frauds & Hoaxes": route around all three. Leave Vinland/Cardiff/Moon Hoax/Archaeoraptor for the "Fakes That Fooled the World" bank |
 | **Feb 15 '27** | **"Nature's Assassins"** *(wacky)* — the deadliest designs in nature | Poisons (Jan 1) | Box Jellyfish, Pufferfish, Poison Dart Frogs (Jan), `platypus-venomous-males`, `snake-milkers-research-venom`, dragonflies' 95% kill rate, mantis shrimp |
 | **Mar 15 '27** | **"Legends vs. Reality"** — where the stories came from | Folklore Around the World (Feb 1) | The Nian, Kitsune, Yōkai, Chupacabra (Feb), plus the sweep. "Monsters, Explained" members are taken |
 | **May 15 '27** | **"Whodunit"** — how cases actually got cracked | Crime & Forensics (Mar 1) | DNA Fingerprinting, Locard's Principle, the Polygraph, Forensic Odontology (Mar), `detective-fiction-poe-origin`, `the-holmes-exhumation-single-molar` |

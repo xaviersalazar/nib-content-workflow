@@ -341,5 +341,12 @@
     "icon": "theatermasks",
     "description": "Legends, hoaxes, and the true stories behind the spooky.",
     "addedAt": "2026-10-19T09:00:00Z"
+  },
+  {
+    "id": "hoaxes-frauds",
+    "name": "Hoaxes & Frauds",
+    "icon": "eye.slash",
+    "description": "The fakes that fooled the world, and how they got caught.",
+    "addedAt": "2026-11-15T09:00:00Z"
   }
 ]

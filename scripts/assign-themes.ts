@@ -263,7 +263,7 @@ const THEMES: ThemeDef[] = [
     "as (big|small|heavy|long) as", "would (stretch|reach|cover)" ] },
   { id: "deep-sea-and-abyss", min: 1, patterns: [
     "deep sea", "ocean floor", "\\babyss", "mariana", "\\bunderwater",
-    "the deep\\b", "crushing (water )?pressure of the" ] },
+    "the deep\\b(?! drawer)", "crushing (water )?pressure of the" ] },
   { id: "storytelling-and-narrative", min: 1, patterns: [
     "\\bstor(y|ies)\\b", "narrative", "\\bnovels?\\b", "\\bfilms?\\b", "\\bmovies?\\b",
     "character", "\\bplot\\b", "\\bauthor", "\\bbook", "\\bfairy tale", "\\bfiction" ] },
@@ -271,7 +271,7 @@ const THEMES: ThemeDef[] = [
     "\\bgames?\\b", "video game", "\\barcade", "\\bplayers?\\b", "\\bpuzzle",
     "\\bsport", "\\btournament", "championship", "\\bchess\\b", "\\bdice\\b" ] },
   { id: "music-and-sound", min: 1, patterns: [
-    "\\bmusic", "\\bsound", "\\bnotes?\\b", "melody", "instrument", "\\bsongs?\\b",
+    "\\bmusic", "\\bsound", "\\bmusical notes?\\b", "\\bnotes? (of|in) (a|the) (scale|song|chord)", "melody", "instrument", "\\bsongs?\\b",
     "rhythm", "\\baudio", "singing voice", "\\bvoice (actor|box|range)", "frequency", "\\bpitch\\b" ] },
   { id: "psychology-and-behavior", min: 1, patterns: [
     "\\bbehavior", "\\bhabit", "\\bemotion", "\\bdecision", "\\bfear\\b",
@@ -307,7 +307,7 @@ const THEMES: ThemeDef[] = [
     "\\bwheel", "\\baxle" ] },
   { id: "motion-and-force", min: 1, patterns: [
     "\\binertia", "\\bmomentum", "\\bfriction", "\\bvelocity", "acceleration",
-    "\\bforces?\\b", "\\bnewton", "\\bthrust", "\\bdrag\\b", "\\btorque", "\\bfeedback",
+    "\\bforces?\\b", "(?<!isaac )\\bnewton", "\\bthrust", "\\bdrag\\b", "\\btorque", "\\bfeedback",
     "\\bspeed", "\\bbrak(e|ing)" ] },
 ];
 

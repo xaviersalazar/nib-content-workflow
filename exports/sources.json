@@ -2420,5 +2420,47 @@
       "institution": "Biography.com",
       "url": "https://www.biography.com/crime/a66039187/amityville-horror-house-facts"
     }
+  },
+  "hoaxes-frauds": {
+    "Piltdown Man": {
+      "institution": "Natural History Museum",
+      "url": "https://www.nhm.ac.uk/discover/news/2016/august/piltdown-man-charles-dawson-likely-fraudster.html"
+    },
+    "Archaeoraptor": {
+      "institution": "Scientific American",
+      "url": "https://www.scientificamerican.com/article/how-fake-fossils-pervert-paleontology-excerpt/"
+    },
+    "The Cardiff Giant": {
+      "institution": "HISTORY",
+      "url": "https://www.history.com/articles/the-cardiff-giant-fools-the-nation-145-years-ago"
+    },
+    "Crystal Skulls": {
+      "institution": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/the-smithsonians-crystal-skull-51638609/"
+    },
+    "The Great Moon Hoax": {
+      "institution": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smithsonian-institution/great-moon-hoax-was-simply-sign-its-time-180955761/"
+    },
+    "The War of the Worlds Broadcast": {
+      "institution": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/infamous-war-worlds-radio-broadcast-was-magnificent-fluke-180955180/"
+    },
+    "The Vinland Map": {
+      "institution": "Yale News",
+      "url": "https://news.yale.edu/2021/09/01/analysis-unlocks-secret-vinland-map-its-fake"
+    },
+    "The Turk (Fake Chess Robot)": {
+      "institution": "HISTORY",
+      "url": "https://www.history.com/articles/how-a-phony-18th-century-chess-robot-fooled-the-world"
+    },
+    "George Psalmanazar": {
+      "institution": "Public Domain Review",
+      "url": "https://publicdomainreview.org/essay/made-in-taiwan-how-a-frenchman-fooled-18th-century-london"
+    },
+    "The Spaghetti Harvest": {
+      "institution": "Museum of Hoaxes",
+      "url": "https://hoaxes.org/archive/permalink/the_swiss_spaghetti_harvest"
+    }
   }
 }
