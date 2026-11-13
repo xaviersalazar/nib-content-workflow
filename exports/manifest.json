@@ -1,26 +1,26 @@
 {
-  "contentVersion": 25,
+  "contentVersion": 26,
   "schemaVersion": 1,
   "files": [
     {
       "name": "facts",
       "url": "facts.json",
-      "sha256": "be0cf4ec140452aa53934125bc07e44ef402071f881049a5668dc017d7d70e09"
+      "sha256": "21fad7ceab333e7226727cb09923a0984fe43f2e82664f5c08aab00d14aa7928"
     },
     {
       "name": "categories",
       "url": "categories.json",
-      "sha256": "7fad42ea8cc661d4658b51b93c7348d08b3dc23427ecdfa089e0d509e7f35dd2"
+      "sha256": "0921d0f444c8f87e92df0e220be8a0903319b747e7823c6402a963785123f0b6"
     },
     {
       "name": "collections",
       "url": "collections.json",
-      "sha256": "0e15aad90651363a317cab152e328ed8c898f86ec505dfe537718100e9145a89"
+      "sha256": "34f772b50a93d5677bf0958b2f3bca713dc2fcb997d53661147dd92af139e444"
     },
     {
       "name": "sources",
       "url": "sources.json",
-      "sha256": "80f5d737a7d42f01269bbf33398bb39d84ef0735c4c925fe27a6484030f42f27"
+      "sha256": "98296de0a20fb62393c2444bc5bd478a761e8c0df63f31de0dd0f45ac16efbd4"
     },
     {
       "name": "series",
