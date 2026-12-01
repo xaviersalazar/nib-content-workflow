@@ -2,7 +2,7 @@
 
 # Content Expansion Roadmap
 
-> Last updated: 2026-11-13 · 985 facts · 58 categories · 34 collections · 4 series
+> Last updated: 2026-12-01 · 1013 facts · 59 categories · 34 collections · 4 series
 > **Cadence changed 2026-10-20** (see below). The schedule in this doc runs **Nov 2026 → Oct 2027**.
 > The launch-year plan this replaces (Aug–Oct 2026) is summarized under
 > [Shipped so far](#shipped-so-far-aug--oct-2026); its full text is in git history.
@@ -114,8 +114,8 @@ only for the facets the database genuinely doesn't cover.
 
 | Month | 1st — Category | 15th — Category | 15th — Collection or Series |
 | --- | --- | --- | --- |
-| **Nov '26** | ✅ Hoaxes & Frauds (late: staged for Nov 15) | Fungi & Mushrooms ⚠️ | ✅ Collection: **"Dead Interesting"** |
-| **Dec '26** | Spies & Secret Operations | Holidays & Traditions | Collection: **"Caught in the Act"** |
+| **Nov '26** | ✅ Hoaxes & Frauds (late: staged for Nov 15) | ⏭ ~~Fungi & Mushrooms~~ (skipped → backlog) | ✅ Collection: **"Dead Interesting"** |
+| **Dec '26** | ✅ Spies & Secret Operations (28 facts, Dec 1) | Holidays & Traditions | Collection: **"Caught in the Act"** |
 | **Jan '27** | Poisons, Venom & Toxins | Time & Timekeeping | **Series: The Enigma War** |
 | **Feb '27** | Folklore Around the World | Perfume & the Science of Smell | Collection: **"Nature's Assassins"** |
 | **Mar '27** | Crime & Forensics | Camouflage & Mimicry | Collection: **"Legends vs. Reality"** |
@@ -127,9 +127,13 @@ only for the facets the database genuinely doesn't cover.
 | **Sep '27** | Dark Psychology & Social Experiments | Evolution & Human Origins | Collection: **"Plagues & Panics"** |
 | **Oct '27** | The Occult, Divination & Magic | Haunted Places | **Series: Jack the Ripper** |
 
-**Tally:** 24 categories · 8 Collections · 4 Series.
+**Tally:** 23 categories (24 planned; Fungi skipped) · 8 Collections · 4 Series.
 
 **Nov status (2026-11-13).** Hoaxes & Frauds missed Nov 1 and is staged at `2026-11-15T09:00:00Z` (27 facts, 10 topics), sharing the 15th with "Dead Interesting" at `T10:00:00Z` per the stagger rule. Three planned topics were dropped as duplicates of existing facts (Cottingley Fairies → `fairies-not-always-sweet`, FeeJee Mermaid → `mermaids-sailor-stories`, Surgeon's Photograph → `loch-ness-home`) and replaced with Crystal Skulls, George Psalmanazar and The Spaghetti Harvest. ⚠️ **Fungi & Mushrooms has not started** (no source table). Owner plan (2026-11-13): ship it late, around the end of November, with its own `addedAt`, kept clear of Dec 1 (Spies).
+
+**Fungi skipped (2026-12-01).** Fungi never started and the end-of-November window passed. Owner decision: skip the slot and move Fungi & Mushrooms to the [category backlog](#strongest-alternates-ready-to-swap-in) instead of shipping late. Work goes straight to Spies & Secret Operations (Dec 1), which the Jan 15 Enigma War Series depends on.
+
+**Dec status (2026-12-01).** Spies & Secret Operations is staged at `2026-12-01T09:00:00Z` (owner kept the slot date): 28 facts, 10 topics, all `fact`. Sources: IWM, Smithsonian ×3, The National Archives, CIA ×4, MI5. Two changes from the plan: **Venona → Agent Garbo** (Venona is already the subject of `one-time-pad-hard-distribution`), and **Spy Pigeons → Animal Spies** (the CIA page has one pigeon paragraph but also the dead-rat dead drops and the Insectothopter). Acoustic Kitty draws on both the Smithsonian piece and the CIA page, which disputes the "hit by a taxi" story. **For the Enigma War Series (Jan 15):** Bletchley Park now owns the women-majority/Wrens/HMS Pembroke V angles and Margaret Rock; Cairncross-at-Bletchley lives in `the-cambridge-five-not-a-ring`. The Series should follow the machine and the codebreaking, not the staff.
 
 **How the pairings feed forward:** every Collection and Series draws on categories that shipped at
 least ~6 weeks earlier, so their members have been live long enough to have been someone's daily
@@ -162,8 +166,7 @@ its evidence anchor and plain-words status (guide §5). Re-check that each topic
 | Slot | Category | Topics (draft) | Specialist sources | Route around |
 | --- | --- | --- | --- | --- |
 | Nov 1 | **Hoaxes & Frauds** | Piltdown Man, The Cardiff Giant, The Cottingley Fairies, The Great Moon Hoax, The Vinland Map, The Turk (Fake Chess Robot), The FeeJee Mermaid, The War of the Worlds Broadcast, Archaeoraptor, The Surgeon's Photograph | Smithsonian, Natural History Museum, PBS, National Geographic | Fox Sisters + Spirit Photography (Ghosts); Crop Circles + Loch Ness (existing: `loch-ness-home` already covers the Surgeon's Photograph, so cut that topic if it duplicates); van Meegeren / Lustig / Ponzi (Heists) |
-| Nov 15 | **Fungi & Mushrooms** | Mushrooms, Mycelium, Truffles, Mold, Yeast, Lichen, Spores, Slime Molds, Toadstools, Fungal Networks | Kew Gardens, Natural History Museum, National Geographic | `cicadas-shed-skins` (zombie fungus) and `fairies-close-to-humans` (fairy rings) already exist; penicillin facts in medicine |
-| Dec 1 | **Spies & Secret Operations** | Operation Mincemeat, The Ghost Army, Bletchley Park, The Cambridge Five, The Berlin Tunnel, The Venona Project, The Glomar Explorer, Acoustic Kitty, The Great Seal Bug, Spy Pigeons | CIA Museum & *Studies in Intelligence*, NSA, International Spy Museum, Imperial War Museums | secret-codes (Enigma, Navajo Code Talkers, Steganography, One-Time Pad); Bletchley as *people and place* only, since the Jan Series owns the machine |
+| Dec 1 ✅ | **Spies & Secret Operations** | Operation Mincemeat, The Ghost Army, Bletchley Park, The Cambridge Five, The Berlin Tunnel, ~~The Venona Project~~ Agent Garbo, The Glomar Explorer, Acoustic Kitty, The Great Seal Bug, ~~Spy Pigeons~~ Animal Spies | CIA Museum & *Studies in Intelligence*, NSA, International Spy Museum, Imperial War Museums | secret-codes (Enigma, Navajo Code Talkers, Steganography, One-Time Pad); Bletchley as *people and place* only, since the Jan Series owns the machine |
 | Dec 15 | **Holidays & Traditions** | Christmas, Diwali, Lunar New Year, Day of the Dead, Hanukkah, Thanksgiving, New Year's, Carnival, Halloween, Birthdays | Smithsonian, National Geographic, Library of Congress | Hidden-origin angle only; route around superstitions and anything in Ghosts |
 | Jan 1 | **Poisons, Venom & Toxins** | Arsenic & the Marsh Test, The Radium Girls, Botulinum → Botox, The Poison Garden, Cyanide, Poison Dart Frogs, Box Jellyfish, Pufferfish (Tetrodotoxin), Curare, Polonium | Natural History Museum (London), Science History Institute | Existing poison facts: Victorian green, white makeup, food tasters, snake milkers, poison ivy, potato berries; Poison Dart Frogs takes the toxin angle so Reptiles (Jun) doesn't |
 | Jan 15 | **Time & Timekeeping** | Sundials, Atomic Clocks, Time Zones, Leap Seconds, Hourglasses, Water Clocks, The Prime Meridian, Daylight Saving Time, Railway Time, The Doomsday Clock | NIST, Royal Observatory Greenwich | human-civilization/Calendars, religion-beliefs/Religious Calendars, sleep-dreams/Circadian Rhythm, and the "Time Plays Tricks" Collection's members |
@@ -263,6 +266,7 @@ seasonal fit comes up.
 
 | Category | Sample topics | Specialist sources | Notes |
 | --- | --- | --- | --- |
+| Fungi & Mushrooms | Mushrooms, Mycelium, Truffles, Mold, Yeast, Lichen, Spores, Slime Molds, Toadstools, Fungal Networks | Kew Gardens, Natural History Museum, National Geographic | Skipped from Nov 15 '26 (2026-12-01). Route around `cicadas-shed-skins` (zombie fungus), `fairies-close-to-humans` (fairy rings), and penicillin facts in medicine. Autumn is the natural seasonal fit |
 | Magic & Illusions | Card Tricks, Stage Magic, Sleight of Hand, Levitation, Vanishing Acts, Misdirection, Mentalism, Famous Magicians, Sawing a Woman in Half, The Indian Rope Trick | Library of Congress, Britannica | Routes around Houdini (Heists). The fallback for Haunted Places (Oct '27) |
 | Unsolved Codes & Puzzles | Kryptos, The Shugborough Inscription, The Phaistos Disc, The Zodiac Cipher, The Piri Reis Map | NSA, CIA Museum, British Museum | `mystery`/`theory`. Routes around Voynich (mysteries) and secret-codes |
 | Twins & Cloning | Identical Twins, Twin Studies, Dolly the Sheep, Conjoined Twins, Mirror Twins, Clones, Twin Telepathy Myths, Chimeras | Smithsonian, NIH | |

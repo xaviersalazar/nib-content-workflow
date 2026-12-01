@@ -348,5 +348,12 @@
     "icon": "eye.slash",
     "description": "The fakes that fooled the world, and how they got caught.",
     "addedAt": "2026-11-15T09:00:00Z"
+  },
+  {
+    "id": "spies-secret-operations",
+    "name": "Spies & Secret Operations",
+    "icon": "binoculars",
+    "description": "Double agents, decoys, and the secrets that got out.",
+    "addedAt": "2026-12-01T09:00:00Z"
   }
 ]

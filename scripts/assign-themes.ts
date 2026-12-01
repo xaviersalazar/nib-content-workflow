@@ -40,7 +40,7 @@ const THEMES: ThemeDef[] = [
     "baba yaga", "\\bgolem\\b", "selkie", "\\banansi\\b", "la llorona",
     "headless horseman", "\\bnian\\b", "bell witch", "\\btanuki\\b" ] },
   { id: "ghosts-and-hauntings", min: 1, patterns: [
-    "\\bghosts?\\b", "\\bhaunt", "apparition", "\\bs[eé]ances?\\b", "spiritualis",
+    "\\bghosts?\\b(?! army)", "\\bhaunt", "apparition", "\\bs[eé]ances?\\b", "spiritualis",
     "\\bmediums?\\b", "ouija", "poltergeist", "paranormal", "supernatural",
     "spirit photo", "\\bspooky\\b", "ghost (ship|story|hunter)", "\\bspirit world" ] },
   { id: "spooky-science-explained", min: 1, patterns: [
@@ -67,7 +67,8 @@ const THEMES: ThemeDef[] = [
     "\\bspy\\b", "\\bspies\\b", "espionage", "intelligence agenc", "\\bcia\\b", "\\bkgb\\b",
     "\\bclassified\\b", "declassif", "undercover", "secret (agent|operation|mission|police)",
     "double agent", "surveillance", "wiretap", "\\bbugged\\b", "\\bconspirac",
-    "cover.?up", "secret society", "\\bbletchley", "\\bdeception operation" ] },
+    "cover.?up", "secret society", "\\bbletchley", "\\bdeception operation",
+    "ghost army", "\\bmi[56]\\b", "\\bcodenamed?\\b", "dead drop", "listening device" ] },
   { id: "plague-and-epidemics", min: 1, patterns: [
     "\\bplague", "pandemic", "epidemic", "black death", "\\boutbreak", "quarantine",
     "contagio", "plague doctor" ] },
@@ -190,7 +191,7 @@ const THEMES: ThemeDef[] = [
     "\\btreatment", "\\bsurgery", "\\bdisease", "\\bvirus", "\\bremedy",
     "\\binfection" ] },
   { id: "human-body-quirks", min: 1, patterns: [
-    "\\bblood\\b", "\\bbones?\\b", "\\bmuscle", "\\bskin\\b", "\\borgans?\\b",
+    "\\bblood\\b", "\\bbones?\\b", "\\bmuscle", "(?<!loose )\\bskin\\b", "\\borgans?\\b",
     "\\bheart\\b", "immune", "\\bnerves?\\b", "\\bcells?\\b", "\\bteeth\\b",
     "\\blungs?\\b" ] },
   { id: "flight-and-aviation", min: 1, patterns: [
@@ -271,7 +272,7 @@ const THEMES: ThemeDef[] = [
     "\\bgames?\\b", "video game", "\\barcade", "\\bplayers?\\b", "\\bpuzzle",
     "\\bsport", "\\btournament", "championship", "\\bchess\\b", "\\bdice\\b" ] },
   { id: "music-and-sound", min: 1, patterns: [
-    "\\bmusic", "\\bsound", "\\bmusical notes?\\b", "\\bnotes? (of|in) (a|the) (scale|song|chord)", "melody", "instrument", "\\bsongs?\\b",
+    "\\bmusic", "\\bsound(?!ed like)", "\\bmusical notes?\\b", "\\bnotes? (of|in) (a|the) (scale|song|chord)", "melody", "instrument", "\\bsongs?\\b",
     "rhythm", "\\baudio", "singing voice", "\\bvoice (actor|box|range)", "frequency", "\\bpitch\\b" ] },
   { id: "psychology-and-behavior", min: 1, patterns: [
     "\\bbehavior", "\\bhabit", "\\bemotion", "\\bdecision", "\\bfear\\b",

@@ -2462,5 +2462,47 @@
       "institution": "Museum of Hoaxes",
       "url": "https://hoaxes.org/archive/permalink/the_swiss_spaghetti_harvest"
     }
+  },
+  "spies-secret-operations": {
+    "Operation Mincemeat": {
+      "institution": "Imperial War Museums",
+      "url": "https://www.iwm.org.uk/history/the-war-on-paper-operation-mincemeat"
+    },
+    "The Ghost Army": {
+      "institution": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/how-the-ghost-army-of-wwii-used-art-to-deceive-the-nazis-180980336/"
+    },
+    "Bletchley Park": {
+      "institution": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smart-news/women-were-key-code-breaking-bletchley-park-180954044/"
+    },
+    "The Cambridge Five": {
+      "institution": "The National Archives",
+      "url": "https://www.nationalarchives.gov.uk/explore-the-collection/the-collection-blog/confessions-from-the-cambridge-five/"
+    },
+    "The Berlin Tunnel": {
+      "institution": "CIA",
+      "url": "https://www.cia.gov/stories/story/berlin-tunnel-americas-ear-behind-the-iron-curtain"
+    },
+    "The Glomar Explorer": {
+      "institution": "CIA",
+      "url": "https://www.cia.gov/stories/story/the-exposing-of-project-azorian"
+    },
+    "Acoustic Kitty": {
+      "institution": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smart-news/cia-experimented-animals-1960s-too-just-ask-acoustic-kitty-180964313/"
+    },
+    "The Great Seal Bug": {
+      "institution": "CIA",
+      "url": "https://www.cia.gov/stories/story/compromise-of-the-great-seal"
+    },
+    "Animal Spies": {
+      "institution": "CIA",
+      "url": "https://www.cia.gov/stories/story/natural-spies-animals-in-espionage/"
+    },
+    "Agent Garbo": {
+      "institution": "MI5",
+      "url": "https://www.mi5.gov.uk/agent-garbo"
+    }
   }
 }

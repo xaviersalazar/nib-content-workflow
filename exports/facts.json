@@ -1063,10 +1063,10 @@
     "relatedFactIds": [
       "milky-way-andromeda-collision",
       "stars-live-trillions-years",
-      "pulsars-sugar-cube-mountain",
+      "supernovae-create-elements",
       "solar-system-galactic-year",
       "spirit-photography-nine-ways-acquitted",
-      "supernovae-create-elements"
+      "pulsars-sugar-cube-mountain"
     ],
     "themes": [
       "stars-and-cosmos"
@@ -1363,8 +1363,8 @@
     "relatedFactIds": [
       "ancient-china-terracotta-army",
       "ancient-china-wu-zetian",
-      "industrial-revolution-child-labor",
       "silk-road-black-death",
+      "industrial-revolution-child-labor",
       "titanic-warning-never-reached-bridge"
     ],
     "themes": [
@@ -1663,7 +1663,10 @@
     "readTimeSeconds": 39,
     "featured": false,
     "relatedFactIds": [
-      "ancient-egypt-3000-years"
+      "ancient-egypt-3000-years",
+      "acoustic-kitty-wouldnt-take-orders",
+      "acoustic-kitty-remarkable-achievement",
+      "acoustic-kitty-taxi-story-joke"
     ],
     "themes": [
       "grief-and-mourning",
@@ -1721,8 +1724,8 @@
       "carthage-rome-burned-city",
       "shakespeare-theatre-career",
       "lighthouse-keepers-aids-navigation",
-      "solar-system-life-only-earth",
-      "voynich-strange-illustrations"
+      "voynich-strange-illustrations",
+      "solar-system-life-only-earth"
     ],
     "themes": [
       "legend-and-folklore",
@@ -2255,8 +2258,8 @@
       "platypus-venomous-males",
       "giraffes-tallest-land-animal",
       "penguins-fathers-incubate",
-      "sea-otters-snack-pockets",
-      "sea-stars-external-digestion"
+      "sea-stars-external-digestion",
+      "sea-otters-snack-pockets"
     ],
     "themes": [
       "food-and-cuisine",
@@ -2342,8 +2345,8 @@
     "readTimeSeconds": 48,
     "featured": false,
     "relatedFactIds": [
-      "penguins-fathers-incubate",
       "octopus-mothers-stop-eating",
+      "penguins-fathers-incubate",
       "bees-honey-from-nectar",
       "sleepwalking-childhood-common",
       "sloths-bathroom-weekly",
@@ -2379,7 +2382,7 @@
       "tigers-eighty-pound-meal",
       "cheetahs-built-for-speed",
       "giant-squid-sperm-whale-scars",
-      "cheetahs-cannot-roar"
+      "jellyfish-long-tentacles"
     ],
     "themes": [
       "record-extremes",
@@ -2684,9 +2687,9 @@
     "relatedFactIds": [
       "jellyfish-daily-commute",
       "jellyfish-hitchhiking-crabs",
-      "whales-largest-animal-ever",
       "giant-squid-sperm-whale-scars",
-      "anglerfish-built-in-fishing-rod"
+      "mantis-shrimp-bullet-fast-punch",
+      "whales-largest-animal-ever"
     ],
     "themes": [
       "record-extremes",
@@ -3014,8 +3017,8 @@
       "anglerfish-males-fuse-to-females",
       "anglerfish-built-in-fishing-rod",
       "giant-squid-dinner-plate-eyes",
-      "giant-squid-sperm-whale-scars",
-      "sea-otters-snack-pockets"
+      "sea-otters-snack-pockets",
+      "giant-squid-sperm-whale-scars"
     ],
     "themes": [
       "deep-sea-and-abyss",
@@ -3141,9 +3144,9 @@
     "relatedFactIds": [
       "kelp-forests-storms-tear-apart",
       "deep-sea-underwater-lakes",
-      "deep-sea-deeper-than-everest",
+      "sea-otters-snack-pockets",
       "sloths-algae-camouflage",
-      "sea-otters-snack-pockets"
+      "deep-sea-deeper-than-everest"
     ],
     "themes": [
       "hidden-underground",
@@ -3204,9 +3207,9 @@
     "relatedFactIds": [
       "orcas-menopause",
       "whales-largest-animal-ever",
-      "jellyfish-long-tentacles",
+      "sharks-older-than-dinosaurs",
       "dolphins-signature-whistle",
-      "sharks-older-than-dinosaurs"
+      "jellyfish-long-tentacles"
     ],
     "themes": [
       "record-extremes",
@@ -3292,10 +3295,9 @@
       "anglerfish-swallow-twice-size",
       "sea-stars-external-digestion",
       "platypus-chews-with-gravel",
-      "anglerfish-males-fuse-to-females"
+      "giant-squid-dinner-plate-eyes"
     ],
     "themes": [
-      "human-body-quirks",
       "deep-sea-and-abyss",
       "food-and-cuisine"
     ],
@@ -3531,7 +3533,7 @@
       "heart-one-way-valves",
       "skeletal-system-206-bones",
       "giraffes-tallest-land-animal",
-      "mammalian-dive-reflex-cold-water-slows-heart",
+      "stegosaurus-plates-not-simple-armor",
       "heart-center-of-network",
       "skin-largest-organ"
     ],
@@ -3621,10 +3623,10 @@
     "relatedFactIds": [
       "taste-buds-on-fish-fins",
       "blood-color-changes-with-oxygen",
-      "heart-center-of-network",
+      "eyes-retina-part-of-brain",
       "apollo13-failure-not-option-myth",
-      "espresso-crema-traps-aroma",
-      "coffee-roasting-dark-not-more-caffeine"
+      "acoustic-kitty-taxi-story-joke",
+      "espresso-crema-traps-aroma"
     ],
     "themes": [
       "myth-vs-reality"
@@ -4657,9 +4659,9 @@
     "relatedFactIds": [
       "chatbots-eliza-first",
       "machine-learning-pattern-learning",
-      "black-absence-of-light",
-      "ai-ethics-help-harm",
-      "ai-ethics-biased-data"
+      "the-ghost-army-army-of-artists",
+      "the-cambridge-five-queens-pictures",
+      "ai-ethics-help-harm"
     ],
     "themes": [
       "automation-robots-ai",
@@ -4897,10 +4899,10 @@
     "featured": false,
     "relatedFactIds": [
       "internet-communities-closed-systems",
-      "viral-challenges-three-types",
+      "memes-cultural-power",
       "minecraft-virtual-blocks",
       "virtual-worlds-vr-term-1987",
-      "memes-cultural-power"
+      "viral-challenges-three-types"
     ],
     "themes": [
       "internet-and-virality",
@@ -4931,7 +4933,7 @@
       "easter-eggs-konami-code-testing",
       "minecraft-virtual-blocks",
       "esports-magazine-prize",
-      "virtual-worlds-vr-term-1987"
+      "tetris-game-boy-stardom"
     ],
     "themes": [
       "games-and-play",
@@ -4986,10 +4988,10 @@
     "featured": false,
     "relatedFactIds": [
       "minecraft-virtual-blocks",
-      "pac-man-food-gameplay",
       "easter-eggs-konami-code-testing",
+      "pac-man-food-gameplay",
       "virtual-worlds-vr-term-1987",
-      "mario-landlord-name"
+      "pokemon-more-than-game"
     ],
     "themes": [
       "legend-and-folklore",
@@ -5020,7 +5022,8 @@
       "tetris-game-boy-stardom",
       "insomnia-short-chronic",
       "chess-indian-war-game",
-      "arcade-games-coin-op-design"
+      "arcade-games-coin-op-design",
+      "virtual-worlds-vr-term-1987"
     ],
     "themes": [
       "stars-and-cosmos",
@@ -5108,9 +5111,9 @@
     "relatedFactIds": [
       "pokemon-more-than-game",
       "minecraft-virtual-blocks",
+      "the-cambridge-five-not-a-ring",
       "easter-eggs-konami-code-testing",
-      "pac-man-food-gameplay",
-      "mario-landlord-name"
+      "pac-man-food-gameplay"
     ],
     "themes": [
       "games-and-play",
@@ -5136,8 +5139,8 @@
     "readTimeSeconds": 42,
     "featured": false,
     "relatedFactIds": [
-      "arcade-games-coin-op-design",
       "pokemon-more-than-game",
+      "arcade-games-coin-op-design",
       "livestreaming-real-time-online",
       "minecraft-virtual-blocks",
       "pac-man-food-gameplay"
@@ -5202,7 +5205,7 @@
       "pac-man-food-gameplay",
       "esports-magazine-prize",
       "mario-landlord-name",
-      "arcade-games-coin-op-design"
+      "pokemon-more-than-game"
     ],
     "themes": [
       "games-and-play",
@@ -5803,7 +5806,7 @@
       "chess-indian-war-game",
       "solar-system-only-24-moonwalkers",
       "time-relativity-observer-dependent",
-      "track-and-field-many-events",
+      "soccer-worlds-most-popular-ball-game",
       "moon-ganymede-biggest"
     ],
     "themes": [
@@ -5864,9 +5867,9 @@
     "relatedFactIds": [
       "marathons-26-miles-385-yards",
       "golf-scotland-real-golf",
-      "reinforcement-learning-reward-signal",
       "the-turk-beat-napoleon",
-      "track-and-field-many-events",
+      "reinforcement-learning-reward-signal",
+      "soccer-worlds-most-popular-ball-game",
       "cosmic-microwave-background-atoms-five-percent"
     ],
     "themes": [
@@ -5895,10 +5898,10 @@
     "featured": false,
     "relatedFactIds": [
       "marathons-26-miles-385-yards",
-      "track-and-field-many-events",
+      "soccer-worlds-most-popular-ball-game",
       "brakes-hydraulic-balance",
       "dolphins-mud-rings",
-      "soccer-worlds-most-popular-ball-game"
+      "track-and-field-many-events"
     ],
     "themes": [
       "collective-behavior",
@@ -6237,7 +6240,7 @@
       "supersonic-flight-hypersonic-mach-five",
       "lasers-mirrors-build-beam",
       "concorde-mach-two-passengers",
-      "airplanes-four-forces"
+      "hot-air-balloons-animal-passengers"
     ],
     "themes": [
       "energy-and-power",
@@ -6447,8 +6450,8 @@
       "autopilot-straight-level-flight",
       "hot-air-balloons-animal-passengers",
       "dragonflies-flight-hunters",
-      "air-traffic-control-air-and-ground",
-      "gliders-fly-without-engines"
+      "gliders-fly-without-engines",
+      "air-traffic-control-air-and-ground"
     ],
     "themes": [
       "flight-and-aviation",
@@ -6690,8 +6693,8 @@
       "internal-combustion-engines-combustion-inside",
       "air-bags-supplement-seat-belts",
       "brakes-hydraulic-balance",
-      "shoelaces-ancient-shoes",
       "combustion-oxygen-reaction",
+      "shoelaces-ancient-shoes",
       "axolotls-regrow-leg"
     ],
     "themes": [
@@ -7654,9 +7657,9 @@
     "featured": false,
     "relatedFactIds": [
       "acids-bases-ph-scale",
+      "chemical-elements-compounds-transform-properties",
       "metals-ores-and-free-state",
       "atoms-atomic-number-identity",
-      "chemical-elements-compounds-transform-properties",
       "catalysts-speed-without-consuming"
     ],
     "themes": [
@@ -7714,7 +7717,7 @@
     "relatedFactIds": [
       "chemical-elements-cannot-break-down",
       "atoms-atomic-number-identity",
-      "periodic-table-group-patterns",
+      "oxidation-numbers-track-change",
       "salt-only-rock-we-eat",
       "turkish-coffee-salty-groom"
     ],
@@ -7746,8 +7749,8 @@
       "molecules-smallest-identity-unit",
       "chemical-elements-cannot-break-down",
       "advertising-funds-media",
-      "metals-ores-and-free-state",
-      "chemical-reactions-rearrange-atoms"
+      "the-hope-diamond-french-blue",
+      "metals-ores-and-free-state"
     ],
     "themes": [
       "materials-and-chemistry",
@@ -8666,8 +8669,8 @@
       "monopolies-one-seller-power",
       "monopolies-competition-spectrum",
       "franchises-support-control-tradeoff",
-      "supply-demand-price-signal",
-      "trade-secrets-can-last-indefinitely"
+      "trade-secrets-can-last-indefinitely",
+      "supply-demand-price-signal"
     ],
     "themes": [],
     "socialHook": "When the government broke up one man's massive oil monopoly into 34 companies, he owned pieces of all of them — and got even richer.",
@@ -8777,7 +8780,7 @@
       "franchises-support-control-tradeoff",
       "branding-protected-by-trademarks",
       "trade-secrets-can-last-indefinitely",
-      "monopolies-one-seller-power"
+      "trade-secrets-valuable-because-secret"
     ],
     "themes": [
       "money-trade-and-value",
@@ -8972,8 +8975,8 @@
       "trade-secrets-can-last-indefinitely",
       "patents-three-main-types",
       "entrepreneurship-risk-profit",
-      "advertising-persuades-public",
-      "monopolies-one-seller-power"
+      "scarcity-raises-value",
+      "advertising-persuades-public"
     ],
     "themes": [
       "legend-and-folklore",
@@ -9063,7 +9066,7 @@
       "currency-more-than-cash",
       "supply-chains-raw-to-retail",
       "inflation-has-multiple-causes",
-      "barter-gift-exchange-different"
+      "barter-oldest-commerce"
     ],
     "themes": [
       "money-trade-and-value"
@@ -9323,8 +9326,8 @@
     "relatedFactIds": [
       "inflation-weakens-buying-power",
       "currency-more-than-cash",
-      "banking-deposits-become-loans",
       "currency-can-be-unusual",
+      "banking-deposits-become-loans",
       "supply-chains-raw-to-retail"
     ],
     "themes": [
@@ -9409,8 +9412,8 @@
       "currency-more-than-cash",
       "barter-oldest-commerce",
       "advertising-persuades-public",
-      "banking-deposits-become-loans",
-      "supply-chains-raw-to-retail"
+      "trade-secrets-valuable-because-secret",
+      "banking-deposits-become-loans"
     ],
     "themes": [
       "money-trade-and-value",
@@ -9436,8 +9439,8 @@
     "readTimeSeconds": 48,
     "featured": false,
     "relatedFactIds": [
-      "libraries-store-memory",
       "libraries-alexandria-symbol",
+      "libraries-store-memory",
       "the-200-victim-myth-pulp-book-origin",
       "amityville-stepson-says-story-false",
       "printing-gutenberg-revolution",
@@ -9526,8 +9529,8 @@
       "detective-fiction-hard-boiled",
       "the-devil-in-the-white-city-imagined-scenes",
       "the-holmes-confession-victims-still-alive",
-      "banned-books-ideas-under-pressure",
-      "pseudonyms-author-mask"
+      "pseudonyms-author-mask",
+      "banned-books-ideas-under-pressure"
     ],
     "themes": [
       "storytelling-and-narrative",
@@ -9761,7 +9764,7 @@
       "world-records-global-brand",
       "book-covers-before-dust-jackets",
       "printing-gutenberg-revolution",
-      "epic-poems-gilgamesh-old"
+      "comics-sequential-art"
     ],
     "themes": [
       "storytelling-and-narrative",
@@ -10107,8 +10110,8 @@
     "relatedFactIds": [
       "pseudonyms-author-mask",
       "book-covers-before-dust-jackets",
-      "poetry-compressed-language",
       "libraries-alexandria-symbol",
+      "poetry-compressed-language",
       "comics-sequential-art"
     ],
     "themes": [
@@ -10249,9 +10252,9 @@
     "relatedFactIds": [
       "morse-code-sos-pattern",
       "palindromes-ancient-wordplay",
-      "dictionaries-began-bilingual",
+      "dictionaries-not-always-alphabetical",
       "barcode-checkout-problem",
-      "dictionaries-not-always-alphabetical"
+      "dictionaries-began-bilingual"
     ],
     "themes": [
       "codes-and-cryptography",
@@ -10417,9 +10420,9 @@
     "relatedFactIds": [
       "tongue-twisters-sound-collisions",
       "accents-not-same-as-dialects",
-      "dictionaries-began-bilingual",
-      "writing-systems-sound-or-meaning",
-      "dictionaries-not-always-alphabetical"
+      "sign-language-complete-language",
+      "agent-garbo-27-fake-agents",
+      "writing-systems-sound-or-meaning"
     ],
     "themes": [
       "espionage-and-secrecy",
@@ -10535,9 +10538,9 @@
     "relatedFactIds": [
       "dictionaries-began-bilingual",
       "serial-killer-term-1930s-berlin",
+      "tongue-twisters-practice-tools",
       "accents-not-same-as-dialects",
-      "morse-code-not-a-language",
-      "tongue-twisters-practice-tools"
+      "morse-code-not-a-language"
     ],
     "themes": [
       "deception-and-hoax",
@@ -10713,7 +10716,8 @@
       "bridges-materials-changed-spans",
       "domes-romans-scaled-up",
       "suspension-bridges-tacoma-narrows",
-      "urban-planning-city-shaping"
+      "the-ghost-army-rhine-crossing",
+      "the-ghost-army-inflatable-tanks"
     ],
     "themes": [
       "war-and-conflict",
@@ -10857,8 +10861,8 @@
     "relatedFactIds": [
       "domes-romans-scaled-up",
       "domes-arch-turned-space",
-      "gothic-architecture-pointed-up",
       "bridges-live-dead-loads",
+      "gothic-architecture-pointed-up",
       "columns-support-and-symbol"
     ],
     "themes": [
@@ -10887,8 +10891,8 @@
     "relatedFactIds": [
       "domes-arch-turned-space",
       "domes-push-outward",
-      "gothic-architecture-pointed-up",
       "bridges-live-dead-loads",
+      "gothic-architecture-pointed-up",
       "skyscrapers-technology-coincidence"
     ],
     "themes": [
@@ -11233,8 +11237,8 @@
     "readTimeSeconds": 53,
     "featured": false,
     "relatedFactIds": [
-      "castles-motte-bailey-fast",
       "castles-keeps-replaced-donjons",
+      "castles-motte-bailey-fast",
       "ancient-temples-oriented-space",
       "beetles-help-and-harm",
       "bread-used-as-plates"
@@ -11352,8 +11356,8 @@
       "dragons-east-west-difference",
       "unicorn-one-horn",
       "egyptian-religion-many-gods",
-      "egyptian-religion-cosmos-order",
-      "sasquatch-footprint-legend"
+      "sasquatch-footprint-legend",
+      "egyptian-religion-cosmos-order"
     ],
     "themes": [
       "poison-and-toxins",
@@ -11412,7 +11416,8 @@
       "loch-ness-global-myth",
       "yeti-himalayan-snowline",
       "greek-mythology-art-afterlife",
-      "dragons-east-west-difference"
+      "dragons-east-west-difference",
+      "sasquatch-footprint-legend"
     ],
     "themes": [
       "cryptids-and-strange-creatures",
@@ -11589,8 +11594,7 @@
       "sasquatch-patterson-film",
       "fairies-not-always-sweet",
       "crop-circles-field-art",
-      "mermaids-sailor-stories",
-      "king-arthur-medieval-expansion"
+      "mermaids-sailor-stories"
     ],
     "themes": [
       "deception-and-hoax",
@@ -11645,8 +11649,8 @@
       "mermaids-sailor-stories",
       "kraken-may-reflect-squid",
       "greek-mythology-art-afterlife",
-      "fairies-close-to-humans",
-      "werewolves-trials-europe"
+      "werewolves-trials-europe",
+      "yeti-himalayan-snowline"
     ],
     "themes": [],
     "socialHook": "Christopher Columbus really did log seeing mermaids in 1493. He was just unimpressed by how ugly they actually were.",
@@ -11761,7 +11765,7 @@
       "egyptian-religion-many-gods",
       "yeti-himalayan-snowline",
       "loch-ness-global-myth",
-      "dragons-east-west-difference"
+      "greek-mythology-art-afterlife"
     ],
     "themes": [
       "cryptids-and-strange-creatures",
@@ -11820,8 +11824,8 @@
       "dragons-hero-test",
       "werewolves-medical-theories",
       "werewolves-trials-europe",
-      "kraken-may-reflect-squid",
-      "sasquatch-patterson-film"
+      "sasquatch-patterson-film",
+      "kraken-may-reflect-squid"
     ],
     "themes": [
       "money-trade-and-value",
@@ -12118,8 +12122,8 @@
       "area-51-acknowledged-late",
       "ufos-unidentified-not-alien",
       "nazca-lines-desert-drawings",
-      "autopilot-straight-level-flight",
-      "bermuda-triangle-disputed-map"
+      "animal-spies-pigeon-cameras",
+      "autopilot-straight-level-flight"
     ],
     "themes": [
       "flight-and-aviation",
@@ -12174,9 +12178,9 @@
     "relatedFactIds": [
       "amelia-earhart-final-flight",
       "nazca-lines-desert-drawings",
+      "bletchley-park-hms-pembroke",
       "antikythera-ancient-computer",
-      "area-51-real-base",
-      "wow-signal-never-repeated"
+      "area-51-real-base"
     ],
     "themes": [
       "flight-and-aviation",
@@ -12202,8 +12206,8 @@
     "readTimeSeconds": 49,
     "featured": false,
     "relatedFactIds": [
-      "holmes-as-jack-the-ripper-unproven",
       "voynich-strange-illustrations",
+      "holmes-as-jack-the-ripper-unproven",
       "fairies-not-always-sweet",
       "loch-ness-home",
       "easter-island-remote-statues",
@@ -12527,7 +12531,8 @@
       "nazca-lines-dry-preserved",
       "holmes-as-jack-the-ripper-unproven",
       "prime-numbers-cryptography",
-      "caesar-cipher-julius-caesar"
+      "caesar-cipher-julius-caesar",
+      "bletchley-park-mostly-women"
     ],
     "themes": [
       "automation-robots-ai",
@@ -13895,8 +13900,8 @@
       "valleys-climate-influence",
       "glaciers-flow-slowly",
       "lakes-basins-hold-water",
-      "mount-vesuvius-population-risk",
-      "deserts-defined-by-dryness"
+      "deserts-defined-by-dryness",
+      "mount-vesuvius-population-risk"
     ],
     "themes": [
       "stars-and-cosmos",
@@ -14581,8 +14586,8 @@
       "climate-humidity-precipitation",
       "monsoons-winter-can-be-dry",
       "hail-different-from-sleet",
-      "fog-radiation-cooling",
-      "snow-deposition"
+      "snow-deposition",
+      "fog-radiation-cooling"
     ],
     "themes": [
       "money-trade-and-value",
@@ -15205,9 +15210,9 @@
     "relatedFactIds": [
       "batteries-electrochemical-cells",
       "batteries-portable-power",
-      "telephone-long-distance-challenge",
+      "light-bulb-changed-night",
       "lucid-dreaming-aware",
-      "light-bulb-changed-night"
+      "telephone-long-distance-challenge"
     ],
     "themes": [
       "energy-and-power",
@@ -15841,7 +15846,7 @@
       "christianity-rooted-in-jesus",
       "ibn-battuta-pilgrimage-start",
       "monotheism-one-god",
-      "buddhism-spread-across-asia"
+      "religion-social-life"
     ],
     "themes": [
       "cults-and-belief-systems",
@@ -15899,7 +15904,7 @@
       "buddhism-spread-across-asia",
       "christianity-rooted-in-jesus",
       "caffeine-naturally-bitter",
-      "iconography-religious-art"
+      "islam-hajj-pilgrimage"
     ],
     "themes": [
       "plants-and-botany",
@@ -16131,7 +16136,8 @@
       "ankylosaurus-armored-tank",
       "fossils-permineralization",
       "dire-wolf-la-brea",
-      "greek-mythology-art-afterlife"
+      "greek-mythology-art-afterlife",
+      "fossils-careful-excavation"
     ],
     "themes": [
       "camouflage-and-mimicry",
@@ -16276,8 +16282,8 @@
       "dinosaur-extinction-sunlight-collapse",
       "velociraptor-asian-dromaeosaur",
       "tyrannosaurus-king-name",
-      "fossils-careful-excavation",
-      "fossils-permineralization"
+      "fossils-permineralization",
+      "fossils-careful-excavation"
     ],
     "themes": [
       "disaster-and-catastrophe",
@@ -16420,7 +16426,8 @@
       "stegosaurus-tail-spikes",
       "fossils-careful-excavation",
       "rem-sleep-night-cycles",
-      "giraffes-tallest-land-animal"
+      "giraffes-tallest-land-animal",
+      "lungs-oxygen-enters-blood"
     ],
     "themes": [
       "myth-vs-reality",
@@ -16672,8 +16679,8 @@
     "relatedFactIds": [
       "velociraptor-not-movie-sized",
       "dinosaur-eggs-embryos-rare",
-      "triceratops-late-and-numerous",
       "dinosaur-extinction-kpg-scale",
+      "triceratops-late-and-numerous",
       "ankylosaurus-leaf-teeth"
     ],
     "themes": [
@@ -16702,9 +16709,9 @@
     "relatedFactIds": [
       "dunkleosteus-self-sharpening-jaws",
       "megalodon-largest-fish",
-      "saber-toothed-cats-not-tigers",
+      "saber-toothed-cats-blade-teeth",
       "ankylosaurus-leaf-teeth",
-      "saber-toothed-cats-blade-teeth"
+      "saber-toothed-cats-not-tigers"
     ],
     "themes": [
       "human-body-quirks"
@@ -16962,7 +16969,8 @@
       "dunkleosteus-jaw-bones",
       "saber-toothed-cats-blade-teeth",
       "whales-largest-animal-ever",
-      "terror-birds-seven-foot-predators"
+      "terror-birds-seven-foot-predators",
+      "saber-toothed-cats-not-tigers"
     ],
     "themes": [
       "human-body-quirks"
@@ -17478,8 +17486,8 @@
     "relatedFactIds": [
       "treasure-maps-saved-life",
       "captain-kidd-quedagh-merchant",
-      "privateers-profit-motive",
       "blackbeard-treasure-myth",
+      "privateers-profit-motive",
       "captain-kidd-privateer"
     ],
     "themes": [
@@ -17506,8 +17514,8 @@
     "readTimeSeconds": 48,
     "featured": false,
     "relatedFactIds": [
-      "blackbeard-queen-annes-revenge",
       "pirate-havens-safe-base",
+      "blackbeard-queen-annes-revenge",
       "blackbeard-treasure-myth",
       "privateers-legal-raiders",
       "pirate-havens-nassau"
@@ -17651,8 +17659,8 @@
     "relatedFactIds": [
       "moats-obstacle-design",
       "battlements-dropped-objects",
-      "siege-towers-engineering-scale",
-      "japanese-castles-adapted-over-time"
+      "japanese-castles-adapted-over-time",
+      "siege-towers-engineering-scale"
     ],
     "themes": [
       "war-and-conflict",
@@ -19274,8 +19282,8 @@
       "air-conditioning-comfort-later",
       "microwaves-magnetron-roots",
       "refrigerators-vapor-cycle",
-      "vacuum-cleaners-suck-not-blow",
-      "nonstick-pans-pfas-concerns"
+      "printing-gutenberg-revolution",
+      "vacuum-cleaners-suck-not-blow"
     ],
     "themes": [
       "plants-and-botany",
@@ -19621,8 +19629,9 @@
       "peace-symbol-nuclear-disarmament",
       "heart-symbol-not-anatomy",
       "recycling-symbol-earth-day-era",
+      "the-great-seal-bug-no-battery",
       "one-time-pad-hard-distribution",
-      "skull-crossbones-poison"
+      "the-cambridge-five-philby-confession"
     ],
     "themes": [
       "plants-and-botany",
@@ -19676,8 +19685,8 @@
       "heart-symbol-ancient-beliefs",
       "peace-symbol-despair",
       "skull-crossbones-poison",
-      "check-mark-yes-symbol",
-      "skull-crossbones-jolly-roger"
+      "skull-crossbones-jolly-roger",
+      "check-mark-yes-symbol"
     ],
     "themes": [
       "human-body-quirks",
@@ -19846,7 +19855,7 @@
       "blue-pigment-history",
       "white-lead-pigment",
       "supernovae-create-elements",
-      "black-carbon-pigment"
+      "green-middle-spectrum"
     ],
     "themes": [
       "plants-and-botany",
@@ -19901,8 +19910,8 @@
       "black-carbon-pigment",
       "orange-named-late",
       "pink-not-always-girly",
-      "generative-ai-new-content-prompts",
-      "gold-metal-as-pigment"
+      "the-ghost-army-army-of-artists",
+      "the-cambridge-five-queens-pictures"
     ],
     "themes": [
       "camouflage-and-mimicry",
@@ -20019,8 +20028,8 @@
       "white-all-wavelengths",
       "indigo-air-oxidation",
       "red-longest-visible",
-      "blue-short-wavelength",
-      "pink-once-for-boys"
+      "pink-once-for-boys",
+      "white-newton-prism"
     ],
     "themes": [
       "poison-and-toxins",
@@ -20079,8 +20088,8 @@
       "indigo-ancient-dye",
       "red-longest-visible",
       "pink-once-for-boys",
+      "afterimages-retina-desensitized",
       "glaciers-flow-slowly",
-      "white-newton-prism",
       "gold-sacred-glow"
     ],
     "themes": [
@@ -20222,7 +20231,7 @@
       "red-longest-visible",
       "indigo-air-oxidation",
       "orange-named-late",
-      "pink-once-for-boys"
+      "black-absence-of-light"
     ],
     "themes": [
       "medicine-and-cures",
@@ -21706,9 +21715,9 @@
     "relatedFactIds": [
       "enigma-turing-bletchley",
       "navajo-code-talkers-indigenous-languages",
-      "navajo-code-talkers-coded-vocabulary",
-      "prime-numbers-cryptography",
-      "book-cipher-coordinates"
+      "book-cipher-coordinates",
+      "bletchley-park-mostly-women",
+      "prime-numbers-cryptography"
     ],
     "themes": [
       "gravity-and-orbits",
@@ -21736,9 +21745,9 @@
     "relatedFactIds": [
       "enigma-rotors-plugboard",
       "one-time-pad-hard-distribution",
-      "steganography-lemon-juice",
       "pigpen-freemason-cipher",
-      "one-time-pad-spy-booklets"
+      "bletchley-park-margaret-rock",
+      "steganography-lemon-juice"
     ],
     "themes": [
       "espionage-and-secrecy",
@@ -21793,8 +21802,8 @@
     "featured": false,
     "relatedFactIds": [
       "semaphore-visual-signaling",
-      "book-cipher-coordinates",
       "steganography-digital-files",
+      "book-cipher-coordinates",
       "peace-symbol-nuclear-disarmament",
       "enigma-rotors-plugboard"
     ],
@@ -21821,12 +21830,11 @@
     "readTimeSeconds": 52,
     "featured": false,
     "relatedFactIds": [
-      "steganography-digital-files",
       "steganography-lemon-juice",
+      "steganography-digital-files",
       "book-cipher-coordinates",
       "antikythera-predicted-eclipses",
-      "olympic-games-ancient-greek-festival",
-      "pigpen-freemason-cipher"
+      "olympic-games-ancient-greek-festival"
     ],
     "themes": [
       "codes-and-cryptography",
@@ -21853,8 +21861,9 @@
       "steganography-digital-files",
       "steganography-hidden-message",
       "one-time-pad-spy-booklets",
-      "one-time-pad-hard-distribution",
-      "enigma-turing-bletchley"
+      "the-great-seal-bug-no-battery",
+      "acoustic-kitty-wouldnt-take-orders",
+      "operation-mincemeat-fake-fiancee"
     ],
     "themes": [
       "espionage-and-secrecy",
@@ -21912,8 +21921,8 @@
       "steganography-hidden-message",
       "caesar-cipher-julius-caesar",
       "book-cipher-coordinates",
-      "caesar-cipher-letter-shift",
-      "navajo-code-talkers-indigenous-languages"
+      "one-time-pad-hard-distribution",
+      "caesar-cipher-letter-shift"
     ],
     "themes": [
       "tombs-and-burial",
@@ -21938,10 +21947,11 @@
     "featured": false,
     "relatedFactIds": [
       "one-time-pad-hard-distribution",
-      "steganography-lemon-juice",
       "book-cipher-coordinates",
       "navajo-code-talkers-indigenous-languages",
-      "enigma-rotors-plugboard"
+      "the-cambridge-five-not-a-ring",
+      "the-great-seal-bug-no-battery",
+      "operation-mincemeat-wrong-islands"
     ],
     "themes": [
       "espionage-and-secrecy",
@@ -21968,10 +21978,11 @@
     "featured": false,
     "relatedFactIds": [
       "one-time-pad-spy-booklets",
-      "enigma-turing-bletchley",
       "navajo-code-talkers-indigenous-languages",
+      "enigma-turing-bletchley",
+      "the-cambridge-five-not-a-ring",
       "peace-symbol-despair",
-      "steganography-lemon-juice"
+      "the-cambridge-five-queens-pictures"
     ],
     "themes": [
       "espionage-and-secrecy",
@@ -22027,8 +22038,8 @@
     "featured": false,
     "relatedFactIds": [
       "book-cipher-book-as-key",
-      "caesar-cipher-letter-shift",
       "one-time-pad-spy-booklets",
+      "caesar-cipher-letter-shift",
       "enigma-rotors-plugboard",
       "steganography-hidden-message"
     ],
@@ -22058,8 +22069,9 @@
       "navajo-code-talkers-coded-vocabulary",
       "navajo-code-talkers-largest-program",
       "enigma-rotors-plugboard",
-      "one-time-pad-hard-distribution",
-      "caesar-cipher-julius-caesar"
+      "bletchley-park-mostly-women",
+      "operation-mincemeat-fake-fiancee",
+      "one-time-pad-spy-booklets"
     ],
     "themes": [
       "war-and-conflict",
@@ -22116,8 +22128,9 @@
       "navajo-code-talkers-indigenous-languages",
       "navajo-code-talkers-largest-program",
       "enigma-rotors-plugboard",
-      "caesar-cipher-julius-caesar",
-      "one-time-pad-hard-distribution"
+      "agent-garbo-27-fake-agents",
+      "operation-mincemeat-wrong-islands",
+      "agent-garbo-medals-both-sides"
     ],
     "themes": [
       "war-and-conflict",
@@ -22551,10 +22564,10 @@
     "featured": false,
     "relatedFactIds": [
       "gestures-before-words",
-      "crossed-arms-not-always-defensive",
+      "facial-expressions-universal",
       "deja-vu-brain-misfire",
       "eyes-retina-part-of-brain",
-      "facial-expressions-universal",
+      "crossed-arms-not-always-defensive",
       "memory-fading-helps-time"
     ],
     "themes": [
@@ -22984,8 +22997,8 @@
       "jacques-cousteau-aqualung",
       "amundsen-south-pole-first",
       "magellan-pacific-name",
-      "shackleton-nimrod-near-pole",
-      "zheng-he-treasure-fleets"
+      "zheng-he-treasure-fleets",
+      "shackleton-nimrod-near-pole"
     ],
     "themes": [
       "deep-sea-and-abyss",
@@ -23785,8 +23798,8 @@
       "bonsai-bicentennial-gift",
       "giant-sequoias-fire-bark",
       "baobab-water-trunk",
-      "baobab-nine-species",
-      "giant-sequoias-tiny-seeds"
+      "giant-sequoias-tiny-seeds",
+      "baobab-nine-species"
     ],
     "themes": [
       "plants-and-botany",
@@ -26531,8 +26544,8 @@
       "apollo13-earth-horizon-navigation",
       "apollo13-houston-misquote",
       "apollo13-mattingly-measles-swap",
-      "apollo13-haise-kidney-infection",
-      "apollo13-failure-not-option-myth"
+      "apollo13-failure-not-option-myth",
+      "apollo13-haise-kidney-infection"
     ],
     "themes": [
       "energy-and-power",
@@ -26963,7 +26976,7 @@
       "the-ouija-board-blue-ghost-cemetery-statue",
       "spirit-photography-nine-ways-acquitted",
       "tutankhamuns-curse-older-than-tomb",
-      "the-bell-witch-1894-book-source"
+      "amityville-stepson-says-story-false"
     ],
     "themes": [
       "ghosts-and-hauntings",
@@ -27276,7 +27289,7 @@
       "spirit-photography-nine-ways-acquitted",
       "the-fox-sisters-grieving-seances",
       "the-pitezel-insurance-scheme-fake-death",
-      "the-murder-castle-walled-up-furniture"
+      "the-fox-sisters-cracking-joints-hoax"
     ],
     "themes": [
       "ghosts-and-hauntings",
@@ -27587,7 +27600,7 @@
       "the-fox-sisters-grieving-seances",
       "spirit-photography-living-wife-ghost",
       "french-revolution-bastille",
-      "tutankhamuns-curse-older-than-tomb"
+      "covalent-bonds-resonance"
     ],
     "themes": [
       "treasure-and-lost-riches",
@@ -27811,7 +27824,6 @@
     "themes": [
       "crime-and-forensics",
       "storytelling-and-narrative",
-      "music-and-sound",
       "numbers-and-mathematics"
     ],
     "socialHook": "Everyone repeats this number about H.H. Holmes. It started as a throwaway line",
@@ -27837,7 +27849,7 @@
       "the-holmes-exhumation-single-molar",
       "the-pitezel-insurance-scheme-fake-death",
       "the-murder-castle-walled-up-furniture",
-      "mri-soft-tissue-detail",
+      "prosthetics-more-than-limbs",
       "the-pitezel-insurance-scheme-train-robber-tip"
     ],
     "themes": [
@@ -27870,7 +27882,7 @@
       "gothic-architecture-pointed-up",
       "the-pitezel-insurance-scheme-fake-death",
       "the-200-victim-myth-pulp-book-origin",
-      "spirit-photography-living-wife-ghost"
+      "medical-school-body-fraud-stolen-cadavers"
     ],
     "themes": [
       "deception-and-hoax",
@@ -27898,7 +27910,7 @@
     "relatedFactIds": [
       "the-pitezel-insurance-scheme-train-robber-tip",
       "patents-three-main-types",
-      "franchises-license-a-business",
+      "startups-first-years-matter",
       "the-murder-castle-walled-up-furniture",
       "medical-school-body-fraud-stolen-cadavers",
       "spirit-photography-living-wife-ghost"
@@ -28235,8 +28247,8 @@
     "relatedFactIds": [
       "piltdown-man-gravel-stuffed-teeth",
       "the-vinland-map-doctored-note",
-      "the-vinland-map-real-parchment",
       "archaeoraptor-journals-refused",
+      "the-vinland-map-real-parchment",
       "crystal-skulls-fake-fake-glass",
       "archaeoraptor-two-new-species"
     ],
@@ -28297,8 +28309,8 @@
       "archaeoraptor-journals-refused",
       "piltdown-man-orangutan-jaw",
       "the-cardiff-giant-barnum-copy-outsold",
-      "glass-buildings-postwar-energy",
-      "penguins-fathers-incubate"
+      "animal-spies-pigeon-cameras",
+      "glass-buildings-postwar-energy"
     ],
     "themes": [
       "deception-and-hoax",
@@ -28328,8 +28340,7 @@
       "piltdown-man-orangutan-jaw",
       "the-cardiff-giant-barnum-copy-outsold",
       "george-psalmanazar-royal-society-impostor",
-      "the-spaghetti-harvest-family-arguments",
-      "the-turk-beat-napoleon"
+      "the-spaghetti-harvest-family-arguments"
     ],
     "themes": [
       "deception-and-hoax",
@@ -28357,8 +28368,8 @@
     "relatedFactIds": [
       "the-cardiff-giant-hull-giant-with-tail",
       "the-cardiff-giant-barnum-copy-outsold",
-      "the-great-moon-hoax-man-bats",
       "the-war-of-the-worlds-broadcast-late-disclaimer",
+      "the-great-moon-hoax-man-bats",
       "the-vinland-map-1920s-ink"
     ],
     "themes": [
@@ -28452,7 +28463,7 @@
       "crystal-skulls-modern-tool-marks",
       "the-vinland-map-doctored-note",
       "the-vinland-map-real-parchment",
-      "the-great-moon-hoax-poe-accusation"
+      "the-vinland-map-1920s-ink"
     ],
     "themes": [
       "deception-and-hoax",
@@ -28795,7 +28806,7 @@
     "relatedFactIds": [
       "the-turk-poe-secretary",
       "the-turk-beat-napoleon",
-      "the-spaghetti-harvest-family-arguments",
+      "george-psalmanazar-royal-society-impostor",
       "reinforcement-learning-reward-signal",
       "chess-indian-war-game"
     ],
@@ -29051,5 +29062,874 @@
     "socialHook": "In 1957, a 3-Minute TV Report Had Couples Arguing About Where Spaghetti Comes From",
     "contentType": "hoax",
     "addedAt": "2026-11-15T09:00:00Z"
+  },
+  {
+    "id": "operation-mincemeat-fake-fiancee",
+    "headline": "Britain Gave a Dead Man a Fake Fiancee to Fool the Nazis",
+    "body": "In 1943, British intelligence turned a real dead body into an officer who never existed: 'Major William Martin' of the Royal Marines. To make the lie hold up, they filled his pockets with the clutter of a real life. There was a photo of his fiancee, a receipt for an engagement ring and a used theatre ticket stub. The plan was called Operation Mincemeat, and every one of those little details was made up.",
+    "summary": "The ring receipt and the theatre ticket in his pockets were props. So was his name.",
+    "categoryId": "spies-secret-operations",
+    "topic": "Operation Mincemeat",
+    "tags": [
+      "world-war-ii",
+      "espionage",
+      "deception"
+    ],
+    "readTimeSeconds": 41,
+    "featured": false,
+    "relatedFactIds": [
+      "operation-mincemeat-wrong-islands",
+      "the-ghost-army-inflatable-tanks",
+      "the-ghost-army-rhine-crossing",
+      "steganography-lemon-juice",
+      "navajo-code-talkers-indigenous-languages"
+    ],
+    "themes": [
+      "espionage-and-secrecy",
+      "deception-and-hoax",
+      "war-and-conflict"
+    ],
+    "socialHook": "British spies gave a dead man a whole fake life. The details were the trick",
+    "contentType": "fact",
+    "addedAt": "2026-12-01T09:00:00Z"
+  },
+  {
+    "id": "operation-mincemeat-wrong-islands",
+    "headline": "A Corpse Carrying Fake Papers Sent German Troops to the Wrong Islands",
+    "body": "On 30 April 1943, a British submarine slipped a body into the sea about a mile off southern Spain. It carried 'secret' papers saying the Allies would invade Greece and Sardinia, with Sicily only a fake-out. Spanish officials quietly opened the papers, photographed them and passed them to German intelligence. Germany doubled its troops on Sardinia and sent extra divisions to Greece. When the Allies landed on Sicily that July, they took the island in just over a month.",
+    "summary": "The papers were planted on a body and left to drift toward Spain. Germany took the bait.",
+    "categoryId": "spies-secret-operations",
+    "topic": "Operation Mincemeat",
+    "tags": [
+      "world-war-ii",
+      "deception",
+      "espionage"
+    ],
+    "readTimeSeconds": 43,
+    "featured": false,
+    "relatedFactIds": [
+      "operation-mincemeat-fake-fiancee",
+      "the-ghost-army-inflatable-tanks",
+      "the-ghost-army-rhine-crossing",
+      "steganography-lemon-juice",
+      "one-time-pad-spy-booklets",
+      "navajo-code-talkers-coded-vocabulary"
+    ],
+    "themes": [
+      "espionage-and-secrecy",
+      "deception-and-hoax",
+      "war-and-conflict"
+    ],
+    "socialHook": "A body washed up in Spain with secret papers. They were the whole trick",
+    "contentType": "fact",
+    "addedAt": "2026-12-01T09:00:00Z"
+  },
+  {
+    "id": "the-ghost-army-inflatable-tanks",
+    "headline": "America Fought the Nazis With 93-Pound Inflatable Tanks",
+    "body": "In World War II, a secret US unit called the Ghost Army went to war with inflatables. Its men blew up 93-pound dummy tanks under cover of darkness, then painted on details. From thousands of feet in the air, they looked like the real thing. Speakers blasted recordings of troops at work, and fake radio messages copied the style of real units. The goal was to fool the Germans about how many Americans were out there, and where.",
+    "summary": "Its weapons were inflated at night, painted, and parked where enemy planes could see them.",
+    "categoryId": "spies-secret-operations",
+    "topic": "The Ghost Army",
+    "tags": [
+      "world-war-ii",
+      "deception",
+      "military"
+    ],
+    "readTimeSeconds": 43,
+    "featured": false,
+    "relatedFactIds": [
+      "the-ghost-army-rhine-crossing",
+      "the-ghost-army-army-of-artists",
+      "operation-mincemeat-fake-fiancee",
+      "bridges-live-dead-loads",
+      "navajo-code-talkers-indigenous-languages",
+      "operation-mincemeat-wrong-islands"
+    ],
+    "themes": [
+      "war-and-conflict",
+      "espionage-and-secrecy",
+      "deception-and-hoax"
+    ],
+    "socialHook": "This WWII tank weighed just 93 pounds. That was the whole point",
+    "contentType": "fact",
+    "addedAt": "2026-12-01T09:00:00Z"
+  },
+  {
+    "id": "the-ghost-army-army-of-artists",
+    "headline": "A Famous Fashion Designer Served in a WWII Army of Artists",
+    "body": "The Ghost Army was packed with artists, architects, set designers and engineers. One recruit, 19-year-old Bernie Bluestein, signed up after spotting a vague notice on his art college bulletin board. Several members later became famous, including fashion designer Bill Blass, artist Ellsworth Kelly and photographer Art Kane. Even off duty they stayed in character. They wore fake badges and painted other units' insignia on their vehicles so nobody guessed who they really were.",
+    "summary": "Their job was faking an army, so even off duty they pretended to be somebody else.",
+    "categoryId": "spies-secret-operations",
+    "topic": "The Ghost Army",
+    "tags": [
+      "world-war-ii",
+      "art",
+      "deception"
+    ],
+    "readTimeSeconds": 40,
+    "featured": false,
+    "relatedFactIds": [
+      "the-ghost-army-inflatable-tanks",
+      "the-ghost-army-rhine-crossing",
+      "operation-mincemeat-wrong-islands",
+      "black-absence-of-light",
+      "generative-ai-new-content-prompts"
+    ],
+    "themes": [
+      "war-and-conflict",
+      "espionage-and-secrecy",
+      "deception-and-hoax",
+      "storytelling-and-narrative"
+    ],
+    "socialHook": "Some of America's most famous artists spent WWII doing a very strange job",
+    "contentType": "fact",
+    "addedAt": "2026-12-01T09:00:00Z"
+  },
+  {
+    "id": "the-ghost-army-rhine-crossing",
+    "headline": "About 1,100 Soldiers Pretended to Be 40,000 to Fool Germany at the Rhine",
+    "body": "In March 1945, the Ghost Army pulled off its biggest trick. Its roughly 1,100 men pretended to be two whole divisions, around 40,000 soldiers. They inflated more than 600 dummy vehicles, sent fake radio messages and blared the sounds of troops building pontoon boats. It all happened 10 miles from where the US Ninth Army really planned to cross the Rhine River. The real army crossed into Germany with little resistance.",
+    "summary": "The sounds of boat-building were real recordings. The boats weren't.",
+    "categoryId": "spies-secret-operations",
+    "topic": "The Ghost Army",
+    "tags": [
+      "world-war-ii",
+      "deception",
+      "military"
+    ],
+    "readTimeSeconds": 39,
+    "featured": false,
+    "relatedFactIds": [
+      "the-ghost-army-inflatable-tanks",
+      "the-ghost-army-army-of-artists",
+      "operation-mincemeat-wrong-islands",
+      "bridges-live-dead-loads",
+      "navajo-code-talkers-indigenous-languages",
+      "operation-mincemeat-fake-fiancee"
+    ],
+    "themes": [
+      "war-and-conflict",
+      "espionage-and-secrecy",
+      "record-extremes",
+      "deception-and-hoax"
+    ],
+    "socialHook": "1,100 men convinced Germany they were 40,000. Here's the trick",
+    "contentType": "fact",
+    "addedAt": "2026-12-01T09:00:00Z"
+  },
+  {
+    "id": "bletchley-park-mostly-women",
+    "headline": "Most of the People at Britain's WWII Codebreaking Base Were Women",
+    "body": "At its height, more than 10,000 people worked at Bletchley Park, Britain's secret codebreaking center. More than two-thirds of them were women. Many did clerical or repetitive jobs that were still vital to the work. At first, the men in charge assumed women couldn't run the Bombe codebreaking machines, or later the Colossus computers. Then a group of women from the navy, known as Wrens, was brought in and proved them wrong.",
+    "summary": "The men in charge doubted they could handle the codebreaking machines. They ended up running them.",
+    "categoryId": "spies-secret-operations",
+    "topic": "Bletchley Park",
+    "tags": [
+      "world-war-ii",
+      "codebreaking",
+      "computers"
+    ],
+    "readTimeSeconds": 40,
+    "featured": false,
+    "relatedFactIds": [
+      "bletchley-park-hms-pembroke",
+      "bletchley-park-margaret-rock",
+      "the-cambridge-five-not-a-ring",
+      "navajo-code-talkers-indigenous-languages",
+      "voynich-yale-library",
+      "enigma-rotors-plugboard"
+    ],
+    "themes": [
+      "espionage-and-secrecy",
+      "codes-and-cryptography",
+      "war-and-conflict",
+      "computing-and-web"
+    ],
+    "socialHook": "The men running Britain's codebreakers made one big wrong assumption",
+    "contentType": "fact",
+    "addedAt": "2026-12-01T09:00:00Z"
+  },
+  {
+    "id": "bletchley-park-hms-pembroke",
+    "headline": "Navy Recruits Who Joined to See the World Ended Up 100 Miles From the Sea",
+    "body": "Many young women joined Britain's Women's Royal Naval Service, the Wrens, in World War II hoping to travel and see the world. Some were posted to 'HMS Pembroke V.' It sounded like a ship, but it was really the navy's name for Bletchley Park, deep in Buckinghamshire and about 100 miles from the sea. Instead of sailing, these Wrens ran the code-breaking computers that helped crack enemy messages.",
+    "summary": "Their posting had a ship's name. It just happened to be on dry land in the English countryside.",
+    "categoryId": "spies-secret-operations",
+    "topic": "Bletchley Park",
+    "tags": [
+      "world-war-ii",
+      "codebreaking",
+      "navy"
+    ],
+    "readTimeSeconds": 37,
+    "featured": false,
+    "relatedFactIds": [
+      "bletchley-park-mostly-women",
+      "bletchley-park-margaret-rock",
+      "agent-garbo-rejected-three-times",
+      "navajo-code-talkers-indigenous-languages",
+      "bermuda-triangle-disputed-map"
+    ],
+    "themes": [
+      "espionage-and-secrecy",
+      "war-and-conflict",
+      "computing-and-web"
+    ],
+    "socialHook": "These sailors' 'ship' was 100 miles from the nearest sea",
+    "contentType": "fact",
+    "addedAt": "2026-12-01T09:00:00Z"
+  },
+  {
+    "id": "bletchley-park-margaret-rock",
+    "headline": "A Top WWII Codebreaker Ranked Margaret Rock Among His Very Best",
+    "body": "Most women at Bletchley Park did clerical or machine work, but a few broke codes themselves. Margaret Rock worked on German and Russian codes. Dilly Knox, who had helped decrypt the Zimmermann Telegram in World War I, reportedly called her 'the fourth or fifth best in the whole of the Enigma staff.' Mavis Lever and Ruth Briggs were other standouts. For a long time, the spotlight stayed on the male professors at the top, so their stories are still hard to find.",
+    "summary": "Out of the whole Enigma team, he put her in the top five.",
+    "categoryId": "spies-secret-operations",
+    "topic": "Bletchley Park",
+    "tags": [
+      "world-war-ii",
+      "codebreaking",
+      "enigma"
+    ],
+    "readTimeSeconds": 45,
+    "featured": false,
+    "relatedFactIds": [
+      "bletchley-park-hms-pembroke",
+      "bletchley-park-mostly-women",
+      "agent-garbo-rejected-three-times",
+      "voynich-yale-library",
+      "enigma-turing-bletchley"
+    ],
+    "themes": [
+      "espionage-and-secrecy",
+      "storytelling-and-narrative",
+      "war-and-conflict",
+      "machines-and-mechanisms"
+    ],
+    "socialHook": "One of Enigma's best codebreakers was a woman almost nobody has heard of",
+    "contentType": "fact",
+    "addedAt": "2026-12-01T09:00:00Z"
+  },
+  {
+    "id": "the-cambridge-five-queens-pictures",
+    "headline": "A Confessed Soviet Spy Looked After the Queen's Paintings for Years",
+    "body": "In April 1964, Anthony Blunt finally admitted to MI5 that he had spied for the Soviet Union. He had been promised that no action would be taken if he told the truth. His day job made it remarkable. From 1945 he was Surveyor of the King's, and later the Queen's, Pictures, in charge of the royal art collection. He held the post until 1972 and kept advising until 1978. The Queen was told about his case in 1973.",
+    "summary": "He confessed in 1964. He kept his royal job for eight more years.",
+    "categoryId": "spies-secret-operations",
+    "topic": "The Cambridge Five",
+    "tags": [
+      "cold-war",
+      "espionage",
+      "art"
+    ],
+    "readTimeSeconds": 43,
+    "featured": false,
+    "relatedFactIds": [
+      "the-cambridge-five-philby-confession",
+      "the-cambridge-five-not-a-ring",
+      "the-great-seal-bug-no-battery",
+      "one-time-pad-hard-distribution",
+      "black-absence-of-light",
+      "generative-ai-new-content-prompts"
+    ],
+    "themes": [
+      "espionage-and-secrecy",
+      "deception-and-hoax",
+      "war-and-conflict"
+    ],
+    "socialHook": "A Soviet spy confessed, then kept working for the Queen for years",
+    "contentType": "fact",
+    "addedAt": "2026-12-01T09:00:00Z"
+  },
+  {
+    "id": "the-cambridge-five-philby-confession",
+    "headline": "Kim Philby Planned to Hand Over the Rest of His Spy Confession in the Men's Room",
+    "body": "In January 1963, an MI6 officer went to Beirut to confront Kim Philby, who had finally been proven to be a Soviet agent. The officer is commonly known to have been Philby's old friend. Philby arrived cheerful with a typed confession and apologized that it wasn't finished, because he'd lost track of time typing it. The plan for the rest? He would hand it over secretly that evening at a dinner, when the two men would slip off to the men's room together.",
+    "summary": "The confession wasn't finished, so they planned a very discreet handoff over dinner.",
+    "categoryId": "spies-secret-operations",
+    "topic": "The Cambridge Five",
+    "tags": [
+      "cold-war",
+      "espionage",
+      "double-agents"
+    ],
+    "readTimeSeconds": 46,
+    "featured": false,
+    "relatedFactIds": [
+      "the-cambridge-five-queens-pictures",
+      "the-cambridge-five-not-a-ring",
+      "agent-garbo-27-fake-agents",
+      "one-time-pad-hard-distribution",
+      "peace-symbol-despair",
+      "agent-garbo-rejected-three-times"
+    ],
+    "themes": [
+      "espionage-and-secrecy",
+      "deception-and-hoax",
+      "lost-and-rediscovered",
+      "war-and-conflict"
+    ],
+    "socialHook": "A famous double agent's confession was handed over in the strangest possible place",
+    "contentType": "fact",
+    "addedAt": "2026-12-01T09:00:00Z"
+  },
+  {
+    "id": "the-cambridge-five-not-a-ring",
+    "headline": "Britain's Most Infamous Spy Ring Wasn't Really a Ring",
+    "body": "Kim Philby, Guy Burgess, Donald Maclean, Anthony Blunt and John Cairncross are known as the Cambridge Five. All went to Cambridge University and were recruited by Soviet intelligence in the 1930s. But calling them a 'spy ring' is misleading, because they mostly worked separately. Still, by the early 1950s they had reached every major part of British state security. Cairncross even worked on decoded enemy messages at Bletchley Park, Britain's top-secret codebreaking center.",
+    "summary": "One of them was reading Britain's decoded wartime secrets at Bletchley Park.",
+    "categoryId": "spies-secret-operations",
+    "topic": "The Cambridge Five",
+    "tags": [
+      "cold-war",
+      "espionage",
+      "soviet-union"
+    ],
+    "readTimeSeconds": 40,
+    "featured": false,
+    "relatedFactIds": [
+      "the-cambridge-five-queens-pictures",
+      "the-cambridge-five-philby-confession",
+      "the-great-seal-bug-no-battery",
+      "one-time-pad-hard-distribution",
+      "tetris-game-boy-stardom",
+      "one-time-pad-spy-booklets"
+    ],
+    "themes": [
+      "espionage-and-secrecy",
+      "codes-and-cryptography",
+      "war-and-conflict"
+    ],
+    "socialHook": "Britain's most famous spy ring had a secret: it barely worked as a ring",
+    "contentType": "fact",
+    "addedAt": "2026-12-01T09:00:00Z"
+  },
+  {
+    "id": "the-berlin-tunnel-soviets-knew",
+    "headline": "The Soviets Knew About the CIA's Berlin Spy Tunnel Before It Was Dug",
+    "body": "In the 1950s, the CIA and Britain's MI6 dug a secret tunnel under Berlin to tap Soviet phone lines. The KGB knew all along. George Blake, a KGB mole inside MI6, had told them during the planning stage. To protect him, the Soviets let the tunnel run until April 1956, then staged an 'accidental' discovery while supposedly fixing cables. They hoped for a propaganda win. Instead, newspapers marveled at how bold and clever the tunnel was.",
+    "summary": "They let the Americans keep listening for almost a year, just to protect one man.",
+    "categoryId": "spies-secret-operations",
+    "topic": "The Berlin Tunnel",
+    "tags": [
+      "cold-war",
+      "espionage",
+      "tunnels"
+    ],
+    "readTimeSeconds": 42,
+    "featured": false,
+    "relatedFactIds": [
+      "the-berlin-tunnel-hidden-dirt",
+      "the-berlin-tunnel-real-intel",
+      "the-great-seal-bug-no-battery",
+      "one-time-pad-hard-distribution",
+      "one-time-pad-spy-booklets"
+    ],
+    "themes": [
+      "espionage-and-secrecy",
+      "deception-and-hoax",
+      "hidden-underground",
+      "accidental-discovery"
+    ],
+    "socialHook": "The CIA dug a secret tunnel under Berlin. The Soviets were in on it from day one",
+    "contentType": "fact",
+    "addedAt": "2026-12-01T09:00:00Z"
+  },
+  {
+    "id": "the-berlin-tunnel-real-intel",
+    "headline": "The Soviets Let the CIA Keep Listening and Never Fed It Fake Secrets",
+    "body": "Because the Soviets knew about the Berlin Tunnel from the start, many historians assumed everything it picked up was fake. Later studies found the opposite. The Soviets never tried to feed false information down the tapped lines. The tunnel produced 50,000 reels of tape and 443,000 fully transcribed conversations, including early warning that East Germany was building an army. There was so much material that processing it took more than two years after the tunnel shut down.",
+    "summary": "Everyone assumed the Soviets were feeding the tapes lies. They weren't.",
+    "categoryId": "spies-secret-operations",
+    "topic": "The Berlin Tunnel",
+    "tags": [
+      "cold-war",
+      "espionage",
+      "surveillance"
+    ],
+    "readTimeSeconds": 42,
+    "featured": false,
+    "relatedFactIds": [
+      "the-berlin-tunnel-soviets-knew",
+      "the-berlin-tunnel-hidden-dirt",
+      "the-great-seal-bug-no-battery",
+      "one-time-pad-hard-distribution",
+      "peace-symbol-despair"
+    ],
+    "themes": [
+      "espionage-and-secrecy",
+      "war-and-conflict",
+      "deception-and-hoax",
+      "hidden-underground"
+    ],
+    "socialHook": "The Soviets knew the CIA was tapping their lines. Here's what they didn't do",
+    "contentType": "fact",
+    "addedAt": "2026-12-01T09:00:00Z"
+  },
+  {
+    "id": "the-berlin-tunnel-hidden-dirt",
+    "headline": "The CIA Hid 3,100 Tons of Spy-Tunnel Dirt in a Warehouse Basement",
+    "body": "Digging a secret tunnel under Berlin raised an awkward question: where do you put all the dirt? After weeks of debate, the CIA built a special basement under a warehouse at a US Air Force radar site, which served as cover for the dig. Workers removed about 3,100 tons of soil, enough to fill 20 average American living rooms. The finished tunnel ran 1,476 feet, roughly the length of the Reflecting Pool by the Lincoln Memorial.",
+    "summary": "The hardest problem wasn't the digging. It was hiding what came out of the hole.",
+    "categoryId": "spies-secret-operations",
+    "topic": "The Berlin Tunnel",
+    "tags": [
+      "cold-war",
+      "engineering",
+      "tunnels"
+    ],
+    "readTimeSeconds": 42,
+    "featured": false,
+    "relatedFactIds": [
+      "the-berlin-tunnel-soviets-knew",
+      "the-berlin-tunnel-real-intel",
+      "animal-spies-robot-dragonfly",
+      "one-time-pad-hard-distribution",
+      "peace-symbol-despair"
+    ],
+    "themes": [
+      "espionage-and-secrecy",
+      "hidden-underground",
+      "war-and-conflict",
+      "motion-and-force"
+    ],
+    "socialHook": "Digging a spy tunnel was easy. Hiding the dirt was the real problem",
+    "contentType": "fact",
+    "addedAt": "2026-12-01T09:00:00Z"
+  },
+  {
+    "id": "the-glomar-explorer-neither-confirm-nor-deny",
+    "headline": "Spy Agencies' Famous 'Neither Confirm Nor Deny' Is Named After a Ship",
+    "body": "In 1975, reporters uncovered a secret CIA mission involving a ship called the Glomar Explorer. The US government had a choice: admit it or lie. It did neither. The Ford Administration would neither confirm nor deny any of the stories going around. That careful non-answer became known as the 'Glomar Response,' named after the ship. The mission behind it was a plan to raise a sunken Soviet submarine from the deep ocean northwest of Hawaii.",
+    "summary": "When reporters exposed the mission, the government found a third option besides yes and no.",
+    "categoryId": "spies-secret-operations",
+    "topic": "The Glomar Explorer",
+    "tags": [
+      "cold-war",
+      "espionage",
+      "submarines"
+    ],
+    "readTimeSeconds": 41,
+    "featured": false,
+    "relatedFactIds": [
+      "the-glomar-explorer-howard-hughes-cover",
+      "the-glomar-explorer-burglary",
+      "the-great-seal-bug-no-battery",
+      "one-time-pad-hard-distribution",
+      "one-time-pad-spy-booklets"
+    ],
+    "themes": [
+      "espionage-and-secrecy",
+      "origins-and-naming",
+      "exploration-and-navigation",
+      "deep-sea-and-abyss"
+    ],
+    "socialHook": "That famous government non-answer has a surprising origin: a secret ship",
+    "contentType": "fact",
+    "addedAt": "2026-12-01T09:00:00Z"
+  },
+  {
+    "id": "the-glomar-explorer-howard-hughes-cover",
+    "headline": "Howard Hughes Pretended to Mine the Seafloor So the CIA Could Grab a Soviet Sub",
+    "body": "In 1968, a Soviet submarine armed with nuclear missiles vanished, and the Soviets eventually gave up looking. US intelligence found it more than three miles down. To raise it in secret, the CIA turned to billionaire Howard Hughes. He claimed his huge new ship, the Glomar Explorer, was built to mine metal nodules from the seafloor. In 1974, it lowered a giant claw while curious Soviet ships watched nearby. A third of the way up, the sub broke apart.",
+    "summary": "Soviet ships sailed close enough to watch, but nobody told them what the giant claw was for.",
+    "categoryId": "spies-secret-operations",
+    "topic": "The Glomar Explorer",
+    "tags": [
+      "cold-war",
+      "espionage",
+      "submarines"
+    ],
+    "readTimeSeconds": 43,
+    "featured": false,
+    "relatedFactIds": [
+      "the-glomar-explorer-neither-confirm-nor-deny",
+      "the-glomar-explorer-burglary",
+      "the-great-seal-bug-no-battery",
+      "one-time-pad-hard-distribution",
+      "steganography-lemon-juice"
+    ],
+    "themes": [
+      "espionage-and-secrecy",
+      "materials-and-chemistry",
+      "energy-and-power",
+      "exploration-and-navigation"
+    ],
+    "socialHook": "Soviet ships watched this 'mining ship' for weeks. They had no idea what it was pulling up",
+    "contentType": "fact",
+    "addedAt": "2026-12-01T09:00:00Z"
+  },
+  {
+    "id": "the-glomar-explorer-burglary",
+    "headline": "A Burglary Blew the Cover on the CIA's Secret Submarine Mission",
+    "body": "In June 1974, just before the Glomar Explorer set sail, thieves broke into the offices of the Summa Corporation and stole secret documents. One of them tied Howard Hughes to the CIA and the ship. Desperate to get it back, the CIA called in the FBI, which brought in the Los Angeles police. The hunt drew attention, rumors spread, and in 1975 the story broke. With the cover blown, the White House canceled a second mission to raise the rest of the sub.",
+    "summary": "The CIA's frantic search for one stolen document is what tipped off the press.",
+    "categoryId": "spies-secret-operations",
+    "topic": "The Glomar Explorer",
+    "tags": [
+      "cold-war",
+      "espionage",
+      "crime"
+    ],
+    "readTimeSeconds": 46,
+    "featured": false,
+    "relatedFactIds": [
+      "the-glomar-explorer-howard-hughes-cover",
+      "the-glomar-explorer-neither-confirm-nor-deny",
+      "the-great-seal-bug-no-battery",
+      "steganography-lemon-juice",
+      "one-time-pad-hard-distribution"
+    ],
+    "themes": [
+      "crime-and-forensics",
+      "espionage-and-secrecy",
+      "exploration-and-navigation",
+      "storytelling-and-narrative"
+    ],
+    "socialHook": "A secret CIA mission survived Soviet ships. It didn't survive a break-in",
+    "contentType": "fact",
+    "addedAt": "2026-12-01T09:00:00Z"
+  },
+  {
+    "id": "acoustic-kitty-wouldnt-take-orders",
+    "headline": "The CIA Wired a Cat to Spy. The Cat Wouldn't Take Orders.",
+    "body": "Starting in 1964, the CIA tried turning a cat into a walking bug. The idea was that a cat could stroll up to a park bench where spies were talking, and nobody would notice. A microphone went in one ear, a tiny transmitter under its loose skin, and an antenna was woven into its long fur. The technology worked. The cat didn't. It went wherever it felt like, and the program ended in 1967 without ever being used for real.",
+    "summary": "The microphone worked perfectly. Getting the cat to go where it was told did not.",
+    "categoryId": "spies-secret-operations",
+    "topic": "Acoustic Kitty",
+    "tags": [
+      "cold-war",
+      "cats",
+      "espionage"
+    ],
+    "readTimeSeconds": 44,
+    "featured": false,
+    "relatedFactIds": [
+      "acoustic-kitty-remarkable-achievement",
+      "acoustic-kitty-taxi-story-joke",
+      "the-great-seal-bug-no-battery",
+      "one-time-pad-hard-distribution",
+      "ancient-egypt-cats",
+      "steganography-lemon-juice"
+    ],
+    "themes": [
+      "espionage-and-secrecy",
+      "war-and-conflict"
+    ],
+    "socialHook": "The CIA's most high-tech spy of the 1960s had one big flaw: it was a cat",
+    "contentType": "fact",
+    "addedAt": "2026-12-01T09:00:00Z"
+  },
+  {
+    "id": "acoustic-kitty-taxi-story-joke",
+    "headline": "The CIA Says Its Spy Cat Was Never Hit by a Taxi",
+    "body": "A famous Cold War story says the CIA's wired-up spy cat was run over by a taxi on its very first mission. The tale has been repeated for decades, even in respected magazines. In 2024, the CIA set out to correct the record. The story traced back to a former CIA official who admitted in 1979 that he had meant it as a joke. The agency says the cat's devices were removed and the cat was unharmed.",
+    "summary": "The grim ending everyone repeats started as a joke, and the joke got out of hand.",
+    "categoryId": "spies-secret-operations",
+    "topic": "Acoustic Kitty",
+    "tags": [
+      "cold-war",
+      "cats",
+      "myth"
+    ],
+    "readTimeSeconds": 42,
+    "featured": false,
+    "relatedFactIds": [
+      "acoustic-kitty-wouldnt-take-orders",
+      "acoustic-kitty-remarkable-achievement",
+      "animal-spies-robot-dragonfly",
+      "apollo13-failure-not-option-myth",
+      "taste-buds-thousands-on-tongue",
+      "ancient-egypt-cats"
+    ],
+    "themes": [
+      "espionage-and-secrecy",
+      "myth-vs-reality",
+      "storytelling-and-narrative",
+      "war-and-conflict"
+    ],
+    "socialHook": "Everyone 'knows' how the CIA's spy cat died. The CIA says it didn't",
+    "contentType": "fact",
+    "addedAt": "2026-12-01T09:00:00Z"
+  },
+  {
+    "id": "acoustic-kitty-remarkable-achievement",
+    "headline": "A CIA Memo Called Training Cats to Walk Short Distances a 'Remarkable Scientific Achievement'",
+    "body": "When the CIA gave up on its spy cat project in the 1960s, it wrote a heavily redacted memo called 'Views on Trained Cats.' The memo admitted the program wouldn't work for the agency's 'highly specialized needs.' But it didn't call the effort a total loss. Finding that 'cats can indeed be trained to move short distances' was, it said, 'in itself a remarkable scientific achievement.' The project took five years, and some estimates put its cost as high as $20 million.",
+    "summary": "Five years of work, maybe $20 million, and the big finding was that cats can be trained to walk a little.",
+    "categoryId": "spies-secret-operations",
+    "topic": "Acoustic Kitty",
+    "tags": [
+      "cold-war",
+      "cats",
+      "science"
+    ],
+    "readTimeSeconds": 45,
+    "featured": false,
+    "relatedFactIds": [
+      "acoustic-kitty-wouldnt-take-orders",
+      "acoustic-kitty-taxi-story-joke",
+      "the-great-seal-bug-no-battery",
+      "one-time-pad-hard-distribution",
+      "peace-symbol-despair",
+      "ancient-egypt-cats"
+    ],
+    "themes": [
+      "espionage-and-secrecy",
+      "war-and-conflict"
+    ],
+    "socialHook": "The CIA spent years on a spy cat. Wait till you hear what it called a breakthrough",
+    "contentType": "fact",
+    "addedAt": "2026-12-01T09:00:00Z"
+  },
+  {
+    "id": "the-great-seal-bug-no-battery",
+    "headline": "A Soviet Gift Spied on America's Ambassador for Years Without a Battery",
+    "body": "In 1945, the Soviets gave the US ambassador in Moscow a wooden carving of the Great Seal of the United States. It hung in the office of his residence for years. Hidden inside was a listening device with no batteries and no wires. It only woke up when a radio signal was beamed at it from a car parked outside. Then it sent the room's conversations back out. Nobody found it until a thorough sweep in 1952.",
+    "summary": "With no battery to run down and no wires to spot, it could in theory keep listening forever.",
+    "categoryId": "spies-secret-operations",
+    "topic": "The Great Seal Bug",
+    "tags": [
+      "cold-war",
+      "espionage",
+      "technology"
+    ],
+    "readTimeSeconds": 42,
+    "featured": false,
+    "relatedFactIds": [
+      "the-great-seal-bug-un-reveal",
+      "acoustic-kitty-wouldnt-take-orders",
+      "the-cambridge-five-queens-pictures",
+      "one-time-pad-hard-distribution",
+      "peace-symbol-despair",
+      "steganography-lemon-juice"
+    ],
+    "themes": [
+      "espionage-and-secrecy",
+      "energy-and-power",
+      "war-and-conflict"
+    ],
+    "socialHook": "A Soviet 'gift' listened in on America for years. It never needed a battery",
+    "contentType": "fact",
+    "addedAt": "2026-12-01T09:00:00Z"
+  },
+  {
+    "id": "the-great-seal-bug-un-reveal",
+    "headline": "America Kept a Soviet Bug Secret for Eight Years, Then Revealed It at the UN",
+    "body": "When the US found a Soviet bug hidden in a carved Great Seal in 1952, it kept quiet. That bought time to study the device and saved it as leverage. The moment came in May 1960. The Soviets had just shot down American U-2 pilot Francis Gary Powers and were accusing the US of spying at the UN. Then the US ambassador to the UN held up the seal and explained the bug. A Soviet push to condemn the US failed, 7 to 2.",
+    "summary": "The Soviets came to the UN to accuse America of spying. America brought a souvenir.",
+    "categoryId": "spies-secret-operations",
+    "topic": "The Great Seal Bug",
+    "tags": [
+      "cold-war",
+      "espionage",
+      "diplomacy"
+    ],
+    "readTimeSeconds": 46,
+    "featured": false,
+    "relatedFactIds": [
+      "the-great-seal-bug-no-battery",
+      "animal-spies-pigeon-cameras",
+      "acoustic-kitty-wouldnt-take-orders",
+      "one-time-pad-hard-distribution",
+      "peace-symbol-despair"
+    ],
+    "themes": [
+      "espionage-and-secrecy",
+      "energy-and-power",
+      "flight-and-aviation",
+      "war-and-conflict"
+    ],
+    "socialHook": "The US sat on this Soviet secret for 8 years, waiting for the perfect moment",
+    "contentType": "fact",
+    "addedAt": "2026-12-01T09:00:00Z"
+  },
+  {
+    "id": "animal-spies-pigeon-cameras",
+    "headline": "The CIA Strapped Tiny Cameras to Pigeons to Spy From Above",
+    "body": "During the Cold War, the CIA built a camera so small and light that a pigeon could carry it. A little harness strapped it to the bird's chest. The pigeon was released over a secret site in another country and snapped pictures on its way home. Spy planes like the U-2 took photos from tens of thousands of feet up. Pigeons flew just hundreds of feet up, giving a much closer look. Parts of the program are still classified.",
+    "summary": "Nobody looks twice at a pigeon, which made it the perfect flying camera.",
+    "categoryId": "spies-secret-operations",
+    "topic": "Animal Spies",
+    "tags": [
+      "cold-war",
+      "birds",
+      "espionage"
+    ],
+    "readTimeSeconds": 43,
+    "featured": false,
+    "relatedFactIds": [
+      "animal-spies-robot-dragonfly",
+      "animal-spies-dead-rat-drops",
+      "the-great-seal-bug-no-battery",
+      "one-time-pad-hard-distribution",
+      "area-51-real-base",
+      "archaeoraptor-two-new-species"
+    ],
+    "themes": [
+      "espionage-and-secrecy",
+      "flight-and-aviation",
+      "war-and-conflict"
+    ],
+    "socialHook": "That pigeon on the ledge might once have worked for the CIA",
+    "contentType": "fact",
+    "addedAt": "2026-12-01T09:00:00Z"
+  },
+  {
+    "id": "animal-spies-dead-rat-drops",
+    "headline": "The CIA Hid Secrets in Dead Rats, Until Stray Cats Kept Stealing Them",
+    "body": "Spies often swap items at a 'dead drop,' a hiding spot where one person leaves something for another to pick up later. During the Cold War, the CIA disguised some drops as dead rats, hollowed out to hold money, notes or film. Nobody wants to pick up a dead rat. Stray cats, however, loved them, and the rats kept vanishing during tests. Hot sauce and cayenne pepper didn't stop the cats. Wormwood oil finally did.",
+    "summary": "The disguise fooled people perfectly. It just didn't fool the neighborhood cats.",
+    "categoryId": "spies-secret-operations",
+    "topic": "Animal Spies",
+    "tags": [
+      "cold-war",
+      "espionage",
+      "rats"
+    ],
+    "readTimeSeconds": 41,
+    "featured": false,
+    "relatedFactIds": [
+      "animal-spies-robot-dragonfly",
+      "animal-spies-pigeon-cameras",
+      "the-great-seal-bug-no-battery",
+      "one-time-pad-hard-distribution",
+      "one-time-pad-spy-booklets"
+    ],
+    "themes": [
+      "espionage-and-secrecy",
+      "camouflage-and-mimicry",
+      "deception-and-hoax",
+      "money-trade-and-value"
+    ],
+    "socialHook": "The CIA's grossest hiding spot had one enemy it didn't see coming",
+    "contentType": "fact",
+    "addedAt": "2026-12-01T09:00:00Z"
+  },
+  {
+    "id": "animal-spies-robot-dragonfly",
+    "headline": "The CIA Built a Spy Dragonfly in the 1970s, but a Light Breeze Could Beat It",
+    "body": "In the 1970s, the CIA built 'Insectothopter,' a tiny flying listening device disguised as a dragonfly. It was the first unmanned aircraft of its kind at insect size. A small engine flapped its wings, and a laser beam guided it. It could fly 200 meters in 60 seconds. The team first tried a bumblebee, but bees fly too erratically and people swat them away. The dragonfly had its own weakness: any crosswind over five miles an hour blew it off course.",
+    "summary": "It could fly 200 meters in a minute, as long as the wind stayed calm.",
+    "categoryId": "spies-secret-operations",
+    "topic": "Animal Spies",
+    "tags": [
+      "cold-war",
+      "insects",
+      "technology"
+    ],
+    "readTimeSeconds": 45,
+    "featured": false,
+    "relatedFactIds": [
+      "animal-spies-pigeon-cameras",
+      "animal-spies-dead-rat-drops",
+      "the-great-seal-bug-no-battery",
+      "one-time-pad-hard-distribution",
+      "peace-symbol-despair",
+      "the-berlin-tunnel-hidden-dirt"
+    ],
+    "themes": [
+      "espionage-and-secrecy",
+      "flight-and-aviation",
+      "camouflage-and-mimicry",
+      "energy-and-power"
+    ],
+    "socialHook": "In the 1970s the CIA built a spy drone shaped like a bug. One thing kept beating it",
+    "contentType": "fact",
+    "addedAt": "2026-12-01T09:00:00Z"
+  },
+  {
+    "id": "agent-garbo-27-fake-agents",
+    "headline": "One Double Agent Ran a Spy Network of 27 People Who Didn't Exist",
+    "body": "During World War II, the Germans believed Juan Pujol, codenamed GARBO, ran a network of spies across Britain. In fact he worked for Britain, and his 27 'agents' were invented. With his MI5 handler, Tomas Harris, he gave each one a full life story, from a Venezuelan in Glasgow to a chatty US Army sergeant. The pair wrote 315 secret letters to the Germans, averaging 2,000 words each. Germany got so much fake intelligence that it stopped trying to sneak spies into Britain.",
+    "summary": "The spies had jobs, homes and life stories. Not one of them was real.",
+    "categoryId": "spies-secret-operations",
+    "topic": "Agent Garbo",
+    "tags": [
+      "world-war-ii",
+      "espionage",
+      "double-agents"
+    ],
+    "readTimeSeconds": 46,
+    "featured": false,
+    "relatedFactIds": [
+      "agent-garbo-rejected-three-times",
+      "agent-garbo-medals-both-sides",
+      "the-cambridge-five-philby-confession",
+      "steganography-lemon-juice",
+      "tongue-twisters-practice-tools",
+      "navajo-code-talkers-coded-vocabulary"
+    ],
+    "themes": [
+      "espionage-and-secrecy",
+      "war-and-conflict",
+      "deception-and-hoax",
+      "invention-and-breakthrough"
+    ],
+    "socialHook": "Germany trusted this man's 27 spies. There was just one problem",
+    "contentType": "fact",
+    "addedAt": "2026-12-01T09:00:00Z"
+  },
+  {
+    "id": "agent-garbo-rejected-three-times",
+    "headline": "Britain Turned Down the Spy Who Would Fool the Nazis Three Times",
+    "body": "In 1941, a Spaniard named Juan Pujol offered to spy for Britain three times, in Madrid and Lisbon. He was turned away every time. So he got the Germans to hire him instead, posing as a pro-Nazi official heading to London. He actually stayed in Lisbon. Using a guidebook to England, some reference books and a few library magazines, he sent the Germans reports that looked like they came from London. He had never even been to Britain.",
+    "summary": "His 'reports from London' were written in Lisbon by a man who'd never set foot in Britain.",
+    "categoryId": "spies-secret-operations",
+    "topic": "Agent Garbo",
+    "tags": [
+      "world-war-ii",
+      "espionage",
+      "double-agents"
+    ],
+    "readTimeSeconds": 43,
+    "featured": false,
+    "relatedFactIds": [
+      "agent-garbo-27-fake-agents",
+      "agent-garbo-medals-both-sides",
+      "the-cambridge-five-philby-confession",
+      "steganography-lemon-juice",
+      "one-time-pad-spy-booklets",
+      "bletchley-park-hms-pembroke"
+    ],
+    "themes": [
+      "espionage-and-secrecy",
+      "storytelling-and-narrative",
+      "war-and-conflict"
+    ],
+    "socialHook": "Britain kept saying no to this man. He found a very sneaky way around it",
+    "contentType": "fact",
+    "addedAt": "2026-12-01T09:00:00Z"
+  },
+  {
+    "id": "agent-garbo-medals-both-sides",
+    "headline": "The Spy Who Fooled the Nazis on D-Day Won Medals From Both Sides",
+    "body": "Three days after D-Day, double agent GARBO sent Germany an urgent message: Normandy was only a diversion, and the real invasion would hit the Pas de Calais. The Germans believed him. Through July and August they kept two armored divisions and 19 infantry divisions waiting there, giving the Allies precious time to dig in. In July 1944, Germany awarded GARBO the Iron Cross. That December, Britain gave him an MBE.",
+    "summary": "Hitler himself approved his medal for 'extraordinary services.' Those services were to Britain.",
+    "categoryId": "spies-secret-operations",
+    "topic": "Agent Garbo",
+    "tags": [
+      "world-war-ii",
+      "d-day",
+      "double-agents"
+    ],
+    "readTimeSeconds": 38,
+    "featured": false,
+    "relatedFactIds": [
+      "agent-garbo-27-fake-agents",
+      "agent-garbo-rejected-three-times",
+      "operation-mincemeat-wrong-islands",
+      "navajo-code-talkers-coded-vocabulary",
+      "the-cambridge-five-philby-confession"
+    ],
+    "themes": [
+      "espionage-and-secrecy",
+      "deception-and-hoax",
+      "war-and-conflict"
+    ],
+    "socialHook": "This WWII spy got a medal from Hitler and one from Britain. For the same job",
+    "contentType": "fact",
+    "addedAt": "2026-12-01T09:00:00Z"
   }
 ]
