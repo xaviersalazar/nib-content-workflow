@@ -1,16 +1,16 @@
 {
-  "contentVersion": 26,
+  "contentVersion": 27,
   "schemaVersion": 1,
   "files": [
     {
       "name": "facts",
       "url": "facts.json",
-      "sha256": "21fad7ceab333e7226727cb09923a0984fe43f2e82664f5c08aab00d14aa7928"
+      "sha256": "d816cca0a7017525b0508c62414d7885d464d283df0f7068de73a31e7cd19822"
     },
     {
       "name": "categories",
       "url": "categories.json",
-      "sha256": "0921d0f444c8f87e92df0e220be8a0903319b747e7823c6402a963785123f0b6"
+      "sha256": "f60d4d994a56362a07a8822e249ee8941081b47db490388ebd47b928c62581cb"
     },
     {
       "name": "collections",
@@ -20,7 +20,7 @@
     {
       "name": "sources",
       "url": "sources.json",
-      "sha256": "98296de0a20fb62393c2444bc5bd478a761e8c0df63f31de0dd0f45ac16efbd4"
+      "sha256": "704e5b825257df41523b8a353d927e80bb347279fa300c89f7745cdd3d046681"
     },
     {
       "name": "series",
