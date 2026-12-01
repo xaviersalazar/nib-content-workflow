@@ -355,5 +355,12 @@
     "icon": "binoculars",
     "description": "Double agents, decoys, and the secrets that got out.",
     "addedAt": "2026-12-01T09:00:00Z"
+  },
+  {
+    "id": "holidays-traditions",
+    "name": "Holidays & Traditions",
+    "icon": "gift",
+    "description": "The surprising stories behind the days we celebrate.",
+    "addedAt": "2026-12-15T09:00:00Z"
   }
 ]

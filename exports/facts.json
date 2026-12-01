@@ -420,7 +420,8 @@
       "moon-europa-ocean",
       "asteroids-less-mass-than-moon",
       "deep-sea-underwater-lakes",
-      "oceans-cover-most-earth"
+      "oceans-cover-most-earth",
+      "oceans-have-hidden-landscapes"
     ],
     "themes": [
       "hidden-underground",
@@ -1063,10 +1064,10 @@
     "relatedFactIds": [
       "milky-way-andromeda-collision",
       "stars-live-trillions-years",
-      "supernovae-create-elements",
+      "pulsars-sugar-cube-mountain",
       "solar-system-galactic-year",
       "spirit-photography-nine-ways-acquitted",
-      "pulsars-sugar-cube-mountain"
+      "supernovae-create-elements"
     ],
     "themes": [
       "stars-and-cosmos"
@@ -1277,7 +1278,7 @@
       "titanic-lifeboat-capacity-gap",
       "titanic-warning-never-reached-bridge",
       "french-revolution-bastille",
-      "industrial-revolution-child-labor"
+      "ancient-china-wu-zetian"
     ],
     "themes": [
       "legend-and-folklore"
@@ -1305,7 +1306,7 @@
       "ancient-china-gunpowder",
       "titanic-warning-never-reached-bridge",
       "french-revolution-bastille",
-      "american-revolution-paul-revere"
+      "ancient-china-wu-zetian"
     ],
     "themes": [
       "war-and-conflict",
@@ -1665,6 +1666,7 @@
     "relatedFactIds": [
       "ancient-egypt-3000-years",
       "acoustic-kitty-wouldnt-take-orders",
+      "prosthetics-more-than-limbs",
       "acoustic-kitty-remarkable-achievement",
       "acoustic-kitty-taxi-story-joke"
     ],
@@ -1693,9 +1695,10 @@
     "featured": false,
     "relatedFactIds": [
       "carthage-rome-burned-city",
+      "christmas-gift-wrap-tissue-paper",
       "cruise-control-set-speed",
-      "patents-right-to-exclude",
-      "windshield-wipers-snowy-trolley"
+      "windshield-wipers-snowy-trolley",
+      "patents-right-to-exclude"
     ],
     "themes": [
       "world-first",
@@ -2626,7 +2629,7 @@
       "deep-sea-underwater-lakes",
       "bioluminescence-most-deep-sea-animals-glow",
       "dragonflies-aquatic-nymphs",
-      "jellyfish-daily-commute",
+      "lunar-new-year-largest-migration",
       "bioluminescence-shrimp-spit-light"
     ],
     "themes": [
@@ -3207,9 +3210,9 @@
     "relatedFactIds": [
       "orcas-menopause",
       "whales-largest-animal-ever",
-      "sharks-older-than-dinosaurs",
+      "jellyfish-long-tentacles",
       "dolphins-signature-whistle",
-      "jellyfish-long-tentacles"
+      "sharks-older-than-dinosaurs"
     ],
     "themes": [
       "record-extremes",
@@ -4632,7 +4635,7 @@
       "machine-learning-pattern-learning",
       "generative-ai-new-content-prompts",
       "ai-ethics-biased-data",
-      "natural-language-processing-more-than-speech"
+      "reinforcement-learning-reward-signal"
     ],
     "themes": [
       "automation-robots-ai",
@@ -4660,8 +4663,8 @@
       "chatbots-eliza-first",
       "machine-learning-pattern-learning",
       "the-ghost-army-army-of-artists",
-      "the-cambridge-five-queens-pictures",
-      "ai-ethics-help-harm"
+      "ai-ethics-help-harm",
+      "ai-ethics-biased-data"
     ],
     "themes": [
       "automation-robots-ai",
@@ -4721,7 +4724,7 @@
       "chatbots-eliza-first",
       "machine-learning-pattern-learning",
       "generative-ai-new-content-prompts",
-      "natural-language-processing-more-than-speech"
+      "reinforcement-learning-reward-signal"
     ],
     "themes": [
       "automation-robots-ai",
@@ -4991,7 +4994,7 @@
       "easter-eggs-konami-code-testing",
       "pac-man-food-gameplay",
       "virtual-worlds-vr-term-1987",
-      "pokemon-more-than-game"
+      "mario-landlord-name"
     ],
     "themes": [
       "legend-and-folklore",
@@ -5656,10 +5659,10 @@
     "relatedFactIds": [
       "marathons-26-miles-385-yards",
       "track-and-field-many-events",
+      "birthdays-greek-candles-myth",
       "antikythera-predicted-eclipses",
-      "steganography-hidden-message",
       "soccer-worlds-most-popular-ball-game",
-      "laws-ancient-codes"
+      "steganography-hidden-message"
     ],
     "themes": [
       "origins-and-naming",
@@ -5689,7 +5692,7 @@
       "track-and-field-many-events",
       "formula-1-name-rules",
       "swimming-thousands-of-years",
-      "chess-indian-war-game"
+      "olympic-games-ancient-greek-festival"
     ],
     "themes": [
       "games-and-play",
@@ -5775,8 +5778,8 @@
     "relatedFactIds": [
       "marathons-26-miles-385-yards",
       "soccer-worlds-most-popular-ball-game",
-      "formula-1-name-rules",
       "olympic-games-ancient-greek-festival",
+      "formula-1-name-rules",
       "swimming-thousands-of-years"
     ],
     "themes": [
@@ -5867,8 +5870,8 @@
     "relatedFactIds": [
       "marathons-26-miles-385-yards",
       "golf-scotland-real-golf",
-      "the-turk-beat-napoleon",
       "reinforcement-learning-reward-signal",
+      "the-turk-beat-napoleon",
       "soccer-worlds-most-popular-ball-game",
       "cosmic-microwave-background-atoms-five-percent"
     ],
@@ -6240,7 +6243,7 @@
       "supersonic-flight-hypersonic-mach-five",
       "lasers-mirrors-build-beam",
       "concorde-mach-two-passengers",
-      "hot-air-balloons-animal-passengers"
+      "airplanes-four-forces"
     ],
     "themes": [
       "energy-and-power",
@@ -6450,8 +6453,8 @@
       "autopilot-straight-level-flight",
       "hot-air-balloons-animal-passengers",
       "dragonflies-flight-hunters",
-      "gliders-fly-without-engines",
-      "air-traffic-control-air-and-ground"
+      "air-traffic-control-air-and-ground",
+      "gliders-fly-without-engines"
     ],
     "themes": [
       "flight-and-aviation",
@@ -6481,7 +6484,7 @@
       "autopilot-complex-flight-plans",
       "autopilot-straight-level-flight",
       "hot-air-balloons-animal-passengers",
-      "gliders-fly-without-engines"
+      "air-traffic-control-air-and-ground"
     ],
     "themes": [
       "automation-robots-ai",
@@ -6544,7 +6547,7 @@
       "hot-air-balloons-animal-passengers",
       "autopilot-straight-level-flight",
       "gliders-fly-without-engines",
-      "jet-engines-compress-burn-expand"
+      "air-traffic-control-air-and-ground"
     ],
     "themes": [
       "flight-and-aviation",
@@ -6753,9 +6756,10 @@
     "relatedFactIds": [
       "windshield-wipers-snowy-trolley",
       "automobiles-thousands-of-parts",
+      "christmas-gift-wrap-tissue-paper",
       "patents-right-to-exclude",
-      "sumerians-cuneiform",
-      "seat-belts-prevent-ejection"
+      "seat-belts-prevent-ejection",
+      "sumerians-cuneiform"
     ],
     "themes": [
       "legend-and-folklore",
@@ -6817,8 +6821,9 @@
       "cruise-control-set-speed",
       "seat-belts-prevent-ejection",
       "patents-right-to-exclude",
-      "sumerians-cuneiform",
-      "automobiles-thousands-of-parts"
+      "christmas-gift-wrap-tissue-paper",
+      "automobiles-thousands-of-parts",
+      "sumerians-cuneiform"
     ],
     "themes": [
       "invention-and-breakthrough"
@@ -7629,7 +7634,7 @@
       "polymers-giant-monomer-chains",
       "acids-bases-ph-scale",
       "atmosphere-layered",
-      "surviving-without-food-gandhi-21-days",
+      "giraffes-spread-legs-drink",
       "metals-ores-and-free-state",
       "chemical-elements-cannot-break-down"
     ],
@@ -7658,8 +7663,8 @@
     "relatedFactIds": [
       "acids-bases-ph-scale",
       "chemical-elements-compounds-transform-properties",
-      "metals-ores-and-free-state",
       "atoms-atomic-number-identity",
+      "metals-ores-and-free-state",
       "catalysts-speed-without-consuming"
     ],
     "themes": [
@@ -8612,8 +8617,8 @@
       "patents-three-main-types",
       "patents-right-to-exclude",
       "trade-secrets-can-last-indefinitely",
-      "advertising-persuades-public",
-      "trade-secrets-valuable-because-secret"
+      "trade-secrets-valuable-because-secret",
+      "advertising-persuades-public"
     ],
     "themes": [
       "invention-and-breakthrough"
@@ -8638,7 +8643,7 @@
     "relatedFactIds": [
       "monopolies-competition-spectrum",
       "monopolies-entry-barriers",
-      "advertising-funds-media",
+      "patents-three-main-types",
       "the-ouija-board-makers-never-believed",
       "the-ouija-board-blue-ghost-cemetery-statue"
     ],
@@ -8780,7 +8785,7 @@
       "franchises-support-control-tradeoff",
       "branding-protected-by-trademarks",
       "trade-secrets-can-last-indefinitely",
-      "trade-secrets-valuable-because-secret"
+      "monopolies-one-seller-power"
     ],
     "themes": [
       "money-trade-and-value",
@@ -8887,9 +8892,9 @@
     "relatedFactIds": [
       "supply-demand-price-signal",
       "franchises-license-a-business",
+      "monopolies-one-seller-power",
       "advertising-modern-printing",
-      "trade-secrets-can-last-indefinitely",
-      "advertising-persuades-public"
+      "trade-secrets-can-last-indefinitely"
     ],
     "themes": [
       "money-trade-and-value",
@@ -8976,7 +8981,7 @@
       "patents-three-main-types",
       "entrepreneurship-risk-profit",
       "scarcity-raises-value",
-      "advertising-persuades-public"
+      "monopolies-one-seller-power"
     ],
     "themes": [
       "legend-and-folklore",
@@ -9297,8 +9302,8 @@
       "inflation-has-multiple-causes",
       "economic-bubbles-name-matters",
       "banking-deposits-become-loans",
-      "barter-gift-exchange-different",
-      "currency-more-than-cash"
+      "currency-more-than-cash",
+      "barter-gift-exchange-different"
     ],
     "themes": [
       "money-trade-and-value",
@@ -9383,8 +9388,8 @@
       "banking-deposits-become-loans",
       "currency-more-than-cash",
       "supply-chains-raw-to-retail",
-      "barter-gift-exchange-different",
-      "scarcity-raises-value"
+      "scarcity-raises-value",
+      "barter-gift-exchange-different"
     ],
     "themes": [
       "crime-and-forensics",
@@ -9764,7 +9769,7 @@
       "world-records-global-brand",
       "book-covers-before-dust-jackets",
       "printing-gutenberg-revolution",
-      "comics-sequential-art"
+      "epic-poems-gilgamesh-old"
     ],
     "themes": [
       "storytelling-and-narrative",
@@ -9792,7 +9797,7 @@
       "detective-fiction-hard-boiled",
       "norse-mythology-fragmentary-sources",
       "dragons-blood-tree-origin-legend",
-      "libraries-store-memory",
+      "pliny-younger-skipped-rescue",
       "pasta-vermicelli-little-worms"
     ],
     "themes": [
@@ -9821,9 +9826,9 @@
     "relatedFactIds": [
       "epic-poems-gilgamesh-old",
       "book-covers-before-dust-jackets",
+      "day-of-the-dead-calaveras-literarias",
       "pseudonyms-genre-expectations",
-      "pseudonyms-author-mask",
-      "comics-sequential-art"
+      "pseudonyms-author-mask"
     ],
     "themes": [
       "world-first",
@@ -10055,8 +10060,7 @@
       "comics-sequential-art",
       "fairy-tales-childlike-dark",
       "printing-gutenberg-revolution",
-      "the-devil-in-the-white-city-imagined-scenes",
-      "pseudonyms-genre-expectations"
+      "the-devil-in-the-white-city-imagined-scenes"
     ],
     "themes": [
       "storytelling-and-narrative"
@@ -10194,9 +10198,9 @@
     "relatedFactIds": [
       "emojis-unicode-shared-code",
       "serial-killer-term-1930s-berlin",
-      "sign-language-face-is-grammar",
+      "hieroglyphics-always-phonetic",
       "ai-hallucinations-real-world-harm",
-      "hieroglyphics-always-phonetic"
+      "sign-language-face-is-grammar"
     ],
     "themes": [
       "justice-and-punishment",
@@ -10482,7 +10486,7 @@
       "george-psalmanazar-invented-language",
       "nightmares-common-adults",
       "writing-systems-sound-or-meaning",
-      "calendars-not-one-system"
+      "caesar-cipher-julius-caesar"
     ],
     "themes": [
       "origins-and-naming",
@@ -10600,7 +10604,7 @@
       "ancient-temples-cella-inner-room",
       "skyscrapers-elevators-made-height-usable",
       "musical-instruments-human-universal",
-      "skyscrapers-technology-coincidence"
+      "stonehenge-solstice-alignment"
     ],
     "themes": [
       "record-extremes",
@@ -10631,7 +10635,7 @@
       "bridges-materials-changed-spans",
       "afterimages-retina-desensitized",
       "fly-geyser-art-landscape",
-      "white-newton-prism"
+      "aurora-other-planets"
     ],
     "themes": [
       "color-and-light"
@@ -11068,7 +11072,8 @@
       "pyramids-global-form",
       "skyscrapers-technology-coincidence",
       "ancient-egypt-3000-years",
-      "woolly-mammoths-late-islands"
+      "woolly-mammoths-late-islands",
+      "day-of-the-dead-calaveras-literarias"
     ],
     "themes": [
       "record-extremes",
@@ -11098,8 +11103,8 @@
       "pyramids-global-form",
       "gothic-architecture-pointed-up",
       "earthquake-engineering-strong-joints",
-      "elevators-otis-safety-brake",
-      "domes-arch-turned-space"
+      "new-years-ball-drop-fireworks-ban",
+      "elevators-otis-safety-brake"
     ],
     "themes": [
       "architecture-and-structures",
@@ -11824,8 +11829,8 @@
       "dragons-hero-test",
       "werewolves-medical-theories",
       "werewolves-trials-europe",
-      "sasquatch-patterson-film",
-      "kraken-may-reflect-squid"
+      "kraken-may-reflect-squid",
+      "sasquatch-patterson-film"
     ],
     "themes": [
       "money-trade-and-value",
@@ -11885,7 +11890,7 @@
       "kraken-may-reflect-squid",
       "phoenix-reborn-from-fire",
       "winchester-mystery-house-death-legend-newspaper-origin",
-      "horseshoes-st-dunstan",
+      "halloween-turnip-lanterns",
       "rabbits-foot-graveyard-rules"
     ],
     "themes": [
@@ -12209,7 +12214,7 @@
       "voynich-strange-illustrations",
       "holmes-as-jack-the-ripper-unproven",
       "fairies-not-always-sweet",
-      "loch-ness-home",
+      "mermaids-sailor-stories",
       "easter-island-remote-statues",
       "king-arthur-medieval-expansion"
     ],
@@ -12440,7 +12445,8 @@
       "easter-island-moai-not-just-heads",
       "antikythera-ancient-computer",
       "the-holmes-exhumation-scrap-wood-box",
-      "paris-catacombs-cemetery-crisis"
+      "paris-catacombs-cemetery-crisis",
+      "ancient-temples-sacred-design"
     ],
     "themes": [
       "tombs-and-burial",
@@ -12561,8 +12567,8 @@
       "amelia-earhart-final-flight",
       "nazca-lines-dry-preserved",
       "holmes-as-jack-the-ripper-unproven",
-      "oak-island-flooded-shaft",
-      "crop-circles-field-art"
+      "crop-circles-field-art",
+      "oak-island-flooded-shaft"
     ],
     "themes": [
       "mass-hysteria-and-panic",
@@ -13174,7 +13180,8 @@
       "x-rays-invisible-light",
       "honey-egyptian-mummies",
       "monotheism-one-god",
-      "transplant-surgery-donor-shortage"
+      "transplant-surgery-donor-shortage",
+      "ancient-egypt-cats"
     ],
     "themes": [
       "tombs-and-burial",
@@ -13616,7 +13623,7 @@
       "waterfalls-many-causes",
       "saturn-titan-lakes",
       "ants-social-colonies",
-      "oceans-have-hidden-landscapes"
+      "rivers-drainage-networks"
     ],
     "themes": [
       "record-extremes",
@@ -13699,8 +13706,8 @@
       "oceans-have-hidden-landscapes",
       "waterfalls-many-causes",
       "mountains-erode-while-rising",
-      "lake-hillier-pink-conditions",
       "deep-sea-underwater-lakes",
+      "lake-hillier-pink-conditions",
       "saturn-enceladus-ocean"
     ],
     "themes": [
@@ -13731,7 +13738,7 @@
       "waterfalls-many-causes",
       "valleys-climate-influence",
       "moon-europa-ocean",
-      "lakes-basins-hold-water"
+      "saturn-enceladus-ocean"
     ],
     "themes": [
       "unsolved-mysteries",
@@ -14504,7 +14511,7 @@
       "rainbows-viewer-position",
       "rainbows-full-circle",
       "blood-color-changes-with-oxygen",
-      "afterimages-retina-desensitized",
+      "ancient-temples-cella-inner-room",
       "rainforests-climate-regulators"
     ],
     "themes": [
@@ -14586,8 +14593,8 @@
       "climate-humidity-precipitation",
       "monsoons-winter-can-be-dry",
       "hail-different-from-sleet",
-      "snow-deposition",
-      "fog-radiation-cooling"
+      "fog-radiation-cooling",
+      "snow-deposition"
     ],
     "themes": [
       "money-trade-and-value",
@@ -14671,9 +14678,9 @@
     "relatedFactIds": [
       "snowflakes-aggregates",
       "atmosphere-layered",
-      "tornadoes-mesocyclone",
+      "aurora-other-planets",
       "crystals-unit-cells-repeat",
-      "aurora-other-planets"
+      "tornadoes-mesocyclone"
     ],
     "themes": [
       "parental-care",
@@ -14814,7 +14821,7 @@
     "relatedFactIds": [
       "lightning-heats-air",
       "clouds-cumulonimbus-storms",
-      "hurricanes-storm-surge",
+      "thunder-lightning-sound",
       "airplanes-four-forces",
       "electricity-electric-charges"
     ],
@@ -15360,7 +15367,7 @@
     "relatedFactIds": [
       "internet-packets",
       "internet-undersea-cables",
-      "telephone-needed-networks",
+      "ballpoint-pen-air-force",
       "internet-arpanet-first-connection",
       "internet-communities-closed-systems"
     ],
@@ -15786,8 +15793,8 @@
     "featured": false,
     "relatedFactIds": [
       "islam-hajj-pilgrimage",
-      "monotheism-one-god",
       "pilgrimage-many-destinations",
+      "monotheism-one-god",
       "iconography-religious-art",
       "religion-social-life"
     ],
@@ -15816,9 +15823,9 @@
     "relatedFactIds": [
       "monasteries-solitude-and-community",
       "buddhism-spread-across-asia",
+      "diwali-four-religions",
       "pilgrimage-many-destinations",
-      "sacred-texts-scripture-authority",
-      "christianity-rooted-in-jesus"
+      "sacred-texts-scripture-authority"
     ],
     "themes": [
       "holidays-and-traditions",
@@ -15846,7 +15853,7 @@
       "christianity-rooted-in-jesus",
       "ibn-battuta-pilgrimage-start",
       "monotheism-one-god",
-      "religion-social-life"
+      "buddhism-spread-across-asia"
     ],
     "themes": [
       "cults-and-belief-systems",
@@ -15962,7 +15969,7 @@
       "monasteries-solitude-and-community",
       "ibn-battuta-pilgrimage-start",
       "buddhism-spread-across-asia",
-      "iconography-religious-art"
+      "christianity-rooted-in-jesus"
     ],
     "themes": [
       "record-extremes",
@@ -15990,9 +15997,9 @@
     "relatedFactIds": [
       "islam-hajj-pilgrimage",
       "iconography-religious-art",
+      "diwali-four-religions",
       "monotheism-one-god",
-      "buddhism-spread-across-asia",
-      "christianity-rooted-in-jesus"
+      "buddhism-spread-across-asia"
     ],
     "themes": [
       "stars-and-cosmos",
@@ -16282,8 +16289,8 @@
       "dinosaur-extinction-sunlight-collapse",
       "velociraptor-asian-dromaeosaur",
       "tyrannosaurus-king-name",
-      "fossils-permineralization",
-      "fossils-careful-excavation"
+      "fossils-careful-excavation",
+      "fossils-permineralization"
     ],
     "themes": [
       "disaster-and-catastrophe",
@@ -18265,8 +18272,8 @@
       "great-molasses-flood-tank",
       "pompeii-earthquake-before-eruption",
       "pompeii-excavation-source",
-      "fukushima-hydrogen-explosions",
-      "hindenburg-thirty-four-seconds"
+      "radioactivity-particles-energy",
+      "fukushima-hydrogen-explosions"
     ],
     "themes": [
       "camouflage-and-mimicry",
@@ -18867,7 +18874,8 @@
       "mirrors-telescope-front-coating",
       "forks-single-point",
       "forks-replaced-table-knives",
-      "pencils-borrowdale-discovery"
+      "carnival-venice-ban",
+      "salar-de-uyuni-largest-salt-flat"
     ],
     "themes": [
       "poison-and-toxins"
@@ -18975,7 +18983,7 @@
       "forks-single-point",
       "keys-yale-modern-lock",
       "paper-clips-first-patent",
-      "shoelaces-areni-one"
+      "forks-replaced-table-knives"
     ],
     "themes": [
       "psychology-and-behavior"
@@ -19142,8 +19150,8 @@
       "keys-serrated-flat-key",
       "umbrellas-europe-return",
       "forks-single-point",
-      "paper-clips-first-patent",
-      "mirrors-telescope-front-coating"
+      "mirrors-telescope-front-coating",
+      "toothbrushes-hog-bristles"
     ],
     "themes": [],
     "socialHook": "One lock was advertised as completely 'unpickable' — until a locksmith finally cracked it open in 1851, in public.",
@@ -20028,8 +20036,8 @@
       "white-all-wavelengths",
       "indigo-air-oxidation",
       "red-longest-visible",
-      "pink-once-for-boys",
-      "white-newton-prism"
+      "white-newton-prism",
+      "pink-once-for-boys"
     ],
     "themes": [
       "poison-and-toxins",
@@ -20432,9 +20440,9 @@
     "relatedFactIds": [
       "hibernation-bears-misleading",
       "hibernation-slowed-body",
-      "snoring-common-risk",
-      "heatstroke-fan-useless-above-99",
+      "circadian-rhythm-melatonin",
       "vacuum-of-space-suffocate-not-freeze",
+      "heatstroke-fan-useless-above-99",
       "hypothermia-shivering-stops"
     ],
     "themes": [
@@ -20520,7 +20528,7 @@
       "lucid-dreaming-aware",
       "snoring-airway-vibration",
       "accents-not-same-as-dialects",
-      "snoring-common-risk"
+      "circadian-rhythm-melatonin"
     ],
     "themes": [
       "storytelling-and-narrative",
@@ -21335,7 +21343,7 @@
       "color-illusions-three-cones",
       "brands-shape-perception",
       "pink-not-always-girly",
-      "the-dress-blue-processing"
+      "depth-perception-motion-parallax"
     ],
     "themes": [
       "perception-and-brain",
@@ -21689,7 +21697,7 @@
       "book-cipher-coordinates",
       "navajo-code-talkers-indigenous-languages",
       "voynich-yale-library",
-      "pigpen-freemason-cipher"
+      "alphabet-name-alpha-beta"
     ],
     "themes": [
       "codes-and-cryptography",
@@ -21920,9 +21928,9 @@
     "relatedFactIds": [
       "steganography-hidden-message",
       "caesar-cipher-julius-caesar",
+      "caesar-cipher-letter-shift",
       "book-cipher-coordinates",
-      "one-time-pad-hard-distribution",
-      "caesar-cipher-letter-shift"
+      "one-time-pad-hard-distribution"
     ],
     "themes": [
       "tombs-and-burial",
@@ -21951,7 +21959,7 @@
       "navajo-code-talkers-indigenous-languages",
       "the-cambridge-five-not-a-ring",
       "the-great-seal-bug-no-battery",
-      "operation-mincemeat-wrong-islands"
+      "the-berlin-tunnel-soviets-knew"
     ],
     "themes": [
       "espionage-and-secrecy",
@@ -22038,8 +22046,8 @@
     "featured": false,
     "relatedFactIds": [
       "book-cipher-book-as-key",
-      "one-time-pad-spy-booklets",
       "caesar-cipher-letter-shift",
+      "one-time-pad-spy-booklets",
       "enigma-rotors-plugboard",
       "steganography-hidden-message"
     ],
@@ -22070,7 +22078,7 @@
       "navajo-code-talkers-largest-program",
       "enigma-rotors-plugboard",
       "bletchley-park-mostly-women",
-      "operation-mincemeat-fake-fiancee",
+      "new-years-ball-drop-wartime",
       "one-time-pad-spy-booklets"
     ],
     "themes": [
@@ -22129,8 +22137,7 @@
       "navajo-code-talkers-largest-program",
       "enigma-rotors-plugboard",
       "agent-garbo-27-fake-agents",
-      "operation-mincemeat-wrong-islands",
-      "agent-garbo-medals-both-sides"
+      "operation-mincemeat-wrong-islands"
     ],
     "themes": [
       "war-and-conflict",
@@ -22394,7 +22401,7 @@
       "rabbits-foot-graveyard-rules",
       "evil-eye-envy-glance",
       "winchester-mystery-house-death-legend-newspaper-origin",
-      "nightmares-common-adults",
+      "halloween-turnip-lanterns",
       "lucky-numbers-seven",
       "kraken-may-reflect-squid"
     ],
@@ -22997,8 +23004,8 @@
       "jacques-cousteau-aqualung",
       "amundsen-south-pole-first",
       "magellan-pacific-name",
-      "zheng-he-treasure-fleets",
-      "shackleton-nimrod-near-pole"
+      "shackleton-nimrod-near-pole",
+      "zheng-he-treasure-fleets"
     ],
     "themes": [
       "deep-sea-and-abyss",
@@ -24179,8 +24186,8 @@
     "relatedFactIds": [
       "bees-honey-from-nectar",
       "butterflies-conservation-decline",
-      "dragonflies-aquatic-nymphs",
       "dragonflies-nearly-360-vision",
+      "dragonflies-aquatic-nymphs",
       "beetles-eat-everything"
     ],
     "themes": [
@@ -24268,8 +24275,8 @@
     "featured": false,
     "relatedFactIds": [
       "butterflies-complete-metamorphosis",
-      "beetles-eat-everything",
       "bees-pollination",
+      "beetles-eat-everything",
       "gps-satellite-positioning",
       "apollo13-earth-horizon-navigation",
       "dragonflies-aquatic-nymphs"
@@ -24682,7 +24689,7 @@
       "beetles-help-and-harm",
       "butterflies-conservation-decline",
       "apollo13-earth-horizon-navigation",
-      "wilderness-survival-getting-lost-top-cause"
+      "new-years-time-ball-sailors"
     ],
     "themes": [
       "exploration-and-navigation",
@@ -24771,7 +24778,7 @@
       "paris-catacombs-cemetery-crisis",
       "paris-catacombs-public-visits",
       "paris-catacombs-night-transfers",
-      "pamukkale-thermal-spa"
+      "lake-hillier-pink-conditions"
     ],
     "themes": [
       "tombs-and-burial",
@@ -24798,8 +24805,8 @@
       "blood-falls-hidden-lake",
       "dead-sea-lowest-water",
       "mirrors-telescope-front-coating",
-      "lake-hillier-color-can-change",
-      "paris-catacombs-cemetery-crisis"
+      "mirrors-venice-glass",
+      "lake-hillier-color-can-change"
     ],
     "themes": [
       "record-extremes",
@@ -24976,7 +24983,7 @@
       "socotra-man-lives-in-cave",
       "fly-geyser-guided-access",
       "horseshoes-st-dunstan",
-      "winchester-mystery-house-death-legend-newspaper-origin",
+      "halloween-turnip-lanterns",
       "rabbits-foot-graveyard-rules"
     ],
     "themes": [
@@ -25385,8 +25392,8 @@
       "calendars-not-one-system",
       "calendars-reform",
       "timekeeping-escapement",
-      "timekeeping-atomic-clocks",
-      "laws-national-codification"
+      "lunar-new-year-spring-festival-rename",
+      "halloween-coligny-calendar"
     ],
     "themes": [
       "collective-behavior",
@@ -25413,8 +25420,8 @@
       "calendars-track-cycles",
       "calendars-reform",
       "timekeeping-escapement",
-      "nightmares-common-adults",
-      "alphabet-name-alpha-beta"
+      "lunar-new-year-spring-festival-rename",
+      "nightmares-common-adults"
     ],
     "themes": [
       "origins-and-naming",
@@ -25443,8 +25450,9 @@
       "calendars-track-cycles",
       "calendars-not-one-system",
       "timekeeping-escapement",
+      "lunar-new-year-spring-festival-rename",
       "french-revolution-bastille",
-      "timekeeping-atomic-clocks"
+      "halloween-coligny-calendar"
     ],
     "themes": [
       "timekeeping",
@@ -25675,8 +25683,8 @@
       "timekeeping-atomic-clocks",
       "calendars-reform",
       "calendars-track-cycles",
-      "irrigation-theory-debated",
-      "calendars-not-one-system"
+      "new-years-time-ball-sailors",
+      "irrigation-theory-debated"
     ],
     "themes": [
       "timekeeping",
@@ -25704,8 +25712,8 @@
       "timekeeping-escapement",
       "calendars-track-cycles",
       "calendars-reform",
-      "calendars-not-one-system",
-      "irrigation-theory-debated"
+      "new-years-time-ball-sailors",
+      "calendars-not-one-system"
     ],
     "themes": [
       "timekeeping",
@@ -28654,7 +28662,7 @@
       "the-war-of-the-worlds-broadcast-panic-headlines",
       "george-psalmanazar-invented-language",
       "george-psalmanazar-royal-society-impostor",
-      "the-great-moon-hoax-man-bats"
+      "the-spaghetti-harvest-teacher-taunt"
     ],
     "themes": [
       "language-and-writing",
@@ -29080,9 +29088,9 @@
     "relatedFactIds": [
       "operation-mincemeat-wrong-islands",
       "the-ghost-army-inflatable-tanks",
-      "the-ghost-army-rhine-crossing",
+      "the-ghost-army-army-of-artists",
       "steganography-lemon-juice",
-      "navajo-code-talkers-indigenous-languages"
+      "new-years-ball-drop-wartime"
     ],
     "themes": [
       "espionage-and-secrecy",
@@ -29112,7 +29120,7 @@
       "the-ghost-army-inflatable-tanks",
       "the-ghost-army-rhine-crossing",
       "steganography-lemon-juice",
-      "one-time-pad-spy-booklets",
+      "new-years-ball-drop-wartime",
       "navajo-code-talkers-coded-vocabulary"
     ],
     "themes": [
@@ -29143,7 +29151,7 @@
       "the-ghost-army-army-of-artists",
       "operation-mincemeat-fake-fiancee",
       "bridges-live-dead-loads",
-      "navajo-code-talkers-indigenous-languages",
+      "new-years-ball-drop-wartime",
       "operation-mincemeat-wrong-islands"
     ],
     "themes": [
@@ -29174,6 +29182,7 @@
       "the-ghost-army-rhine-crossing",
       "operation-mincemeat-wrong-islands",
       "black-absence-of-light",
+      "navajo-code-talkers-indigenous-languages",
       "generative-ai-new-content-prompts"
     ],
     "themes": [
@@ -29205,8 +29214,7 @@
       "the-ghost-army-army-of-artists",
       "operation-mincemeat-wrong-islands",
       "bridges-live-dead-loads",
-      "navajo-code-talkers-indigenous-languages",
-      "operation-mincemeat-fake-fiancee"
+      "new-years-ball-drop-wartime"
     ],
     "themes": [
       "war-and-conflict",
@@ -29331,7 +29339,7 @@
       "the-great-seal-bug-no-battery",
       "one-time-pad-hard-distribution",
       "black-absence-of-light",
-      "generative-ai-new-content-prompts"
+      "day-of-the-dead-la-catrina"
     ],
     "themes": [
       "espionage-and-secrecy",
@@ -29699,8 +29707,8 @@
     "featured": false,
     "relatedFactIds": [
       "the-great-seal-bug-un-reveal",
-      "acoustic-kitty-wouldnt-take-orders",
       "the-cambridge-five-queens-pictures",
+      "acoustic-kitty-wouldnt-take-orders",
       "one-time-pad-hard-distribution",
       "peace-symbol-despair",
       "steganography-lemon-juice"
@@ -29858,8 +29866,8 @@
       "agent-garbo-medals-both-sides",
       "the-cambridge-five-philby-confession",
       "steganography-lemon-juice",
-      "tongue-twisters-practice-tools",
-      "navajo-code-talkers-coded-vocabulary"
+      "new-years-ball-drop-wartime",
+      "tongue-twisters-practice-tools"
     ],
     "themes": [
       "espionage-and-secrecy",
@@ -29890,7 +29898,7 @@
       "agent-garbo-medals-both-sides",
       "the-cambridge-five-philby-confession",
       "steganography-lemon-juice",
-      "one-time-pad-spy-booklets",
+      "new-years-ball-drop-wartime",
       "bletchley-park-hms-pembroke"
     ],
     "themes": [
@@ -29920,7 +29928,7 @@
       "agent-garbo-27-fake-agents",
       "agent-garbo-rejected-three-times",
       "operation-mincemeat-wrong-islands",
-      "navajo-code-talkers-coded-vocabulary",
+      "new-years-ball-drop-wartime",
       "the-cambridge-five-philby-confession"
     ],
     "themes": [
@@ -29931,5 +29939,822 @@
     "socialHook": "This WWII spy got a medal from Hitler and one from Britain. For the same job",
     "contentType": "fact",
     "addedAt": "2026-12-01T09:00:00Z"
+  },
+  {
+    "id": "christmas-puritan-ban",
+    "headline": "Puritans Once Banned Christmas in England and Massachusetts",
+    "body": "Christmas hasn't always been welcome. In 1644, English Puritans banned the festival, which sparked rioting and helped stoke England's second civil war. Puritans in Massachusetts banned it too, in 1659, and the ban lasted until 1681. Even afterward, Americans didn't celebrate it with much gusto until the Civil War. Then, in 1870, Congress made Christmas the nation's very first federal holiday.",
+    "summary": "Outlawing the holiday helped spark riots. Two centuries later, America made it official.",
+    "categoryId": "holidays-traditions",
+    "topic": "Christmas",
+    "tags": [
+      "christmas",
+      "holidays",
+      "puritans"
+    ],
+    "readTimeSeconds": 34,
+    "featured": false,
+    "relatedFactIds": [
+      "christmas-department-store-santa",
+      "christmas-gift-wrap-tissue-paper",
+      "thanksgiving-date-law-1941",
+      "thanksgiving-sarah-josepha-hale",
+      "diwali-four-religions",
+      "hanukkah-minor-holiday-grew"
+    ],
+    "themes": [
+      "holidays-and-traditions",
+      "war-and-conflict"
+    ],
+    "socialHook": "Christmas was once illegal. Here's where, and what happened next",
+    "contentType": "fact",
+    "addedAt": "2026-12-15T09:00:00Z"
+  },
+  {
+    "id": "christmas-gift-wrap-tissue-paper",
+    "headline": "Modern Gift Wrap Was Born When a Shop Ran Out of Tissue Paper",
+    "body": "For a long time, Christmas presents were wrapped in plain brown paper. That changed in the 20th century, thanks to a shortage. Rollie B. Hall, whose brother had founded Hallmark Cards, ran out of tissue paper at his store. So he used fancy French envelope liners instead. Commercial gift wrap went on to replace brown paper. Hallmark also reshaped the Christmas card, turning small printed cards into a bigger, book-like format with room for a personal note.",
+    "summary": "The stand-in was a stack of fancy envelope liners from France.",
+    "categoryId": "holidays-traditions",
+    "topic": "Christmas",
+    "tags": [
+      "christmas",
+      "holidays",
+      "invention"
+    ],
+    "readTimeSeconds": 42,
+    "featured": false,
+    "relatedFactIds": [
+      "christmas-department-store-santa",
+      "christmas-puritan-ban",
+      "diwali-four-religions",
+      "cruise-control-set-speed",
+      "sumerians-cuneiform",
+      "windshield-wipers-snowy-trolley"
+    ],
+    "themes": [
+      "holidays-and-traditions",
+      "invention-and-breakthrough",
+      "storytelling-and-narrative"
+    ],
+    "socialHook": "Wrapping paper as we know it started with a store running out of something",
+    "contentType": "fact",
+    "addedAt": "2026-12-15T09:00:00Z"
+  },
+  {
+    "id": "christmas-department-store-santa",
+    "headline": "A Massachusetts Shopkeeper Started the Department Store Santa in 1890",
+    "body": "Santa Claus is based on St. Nicholas, a third-century Greek bishop linked to December gift-giving. He came to America with German and Dutch immigrants, and writers like Washington Irving and Clement Clarke Moore made him famous. Illustrator Thomas Nast helped give him his look. Then, in 1890, merchant James Edgar dressed up as Santa and greeted children in the aisles of his store in Brockton, Massachusetts. The idea took off, and store Santas have been around ever since.",
+    "summary": "One merchant put on the red suit himself, and a holiday job was born.",
+    "categoryId": "holidays-traditions",
+    "topic": "Christmas",
+    "tags": [
+      "christmas",
+      "holidays",
+      "santa-claus"
+    ],
+    "readTimeSeconds": 43,
+    "featured": false,
+    "relatedFactIds": [
+      "christmas-puritan-ban",
+      "christmas-gift-wrap-tissue-paper",
+      "thanksgiving-date-law-1941",
+      "diwali-four-religions",
+      "thanksgiving-sarah-josepha-hale",
+      "diwali-financial-new-year"
+    ],
+    "themes": [
+      "holidays-and-traditions"
+    ],
+    "socialHook": "Mall Santas have a surprising origin story, and it starts with one shop owner",
+    "contentType": "fact",
+    "addedAt": "2026-12-15T09:00:00Z"
+  },
+  {
+    "id": "diwali-four-religions",
+    "headline": "Four Religions Celebrate Diwali, Each With a Different Origin Story",
+    "body": "Diwali is a major festival for Hindus, but Jains, Sikhs and Buddhists observe it too, and each tells its own story. In northern India, Hindus mark Prince Rama's return home after 14 years of exile. Sikhs remember the release of Guru Hargobind after 12 years in prison. Jains honor the day their great teacher Mahavira reached nirvana. Buddhists mark the day Emperor Ashoka converted to Buddhism. All of the stories share one theme: good beating evil.",
+    "summary": "A prince coming home, a guru set free, a teacher reaching nirvana. It's all the same festival.",
+    "categoryId": "holidays-traditions",
+    "topic": "Diwali",
+    "tags": [
+      "diwali",
+      "holidays",
+      "religion"
+    ],
+    "readTimeSeconds": 42,
+    "featured": false,
+    "relatedFactIds": [
+      "diwali-financial-new-year",
+      "thanksgiving-sarah-josepha-hale",
+      "halloween-all-saints-day",
+      "religion-social-life",
+      "iconography-religious-art",
+      "christmas-puritan-ban"
+    ],
+    "themes": [
+      "holidays-and-traditions",
+      "storytelling-and-narrative"
+    ],
+    "socialHook": "Diwali means something different depending on who's celebrating",
+    "contentType": "fact",
+    "addedAt": "2026-12-15T09:00:00Z"
+  },
+  {
+    "id": "diwali-financial-new-year",
+    "headline": "For Many Indian Businesses, Diwali Is the Start of the Financial Year",
+    "body": "Diwali is also a celebration of Lakshmi, the Hindu goddess of wealth and good fortune. In India's early farming society, the festival fell around the last harvest before winter, a time to pray to Lakshmi for good luck. That link to money never faded. Today, Indian businesses still treat Diwali as the first day of the financial new year. For many celebrants, the festival's fourth day also marks the new year, with gifts and good wishes.",
+    "summary": "The festival of lights doubles as a fresh start for the account books.",
+    "categoryId": "holidays-traditions",
+    "topic": "Diwali",
+    "tags": [
+      "diwali",
+      "holidays",
+      "business"
+    ],
+    "readTimeSeconds": 42,
+    "featured": false,
+    "relatedFactIds": [
+      "diwali-four-religions",
+      "thanksgiving-sarah-josepha-hale",
+      "christmas-gift-wrap-tissue-paper",
+      "thanksgiving-date-law-1941",
+      "christmas-department-store-santa"
+    ],
+    "themes": [
+      "holidays-and-traditions",
+      "money-trade-and-value",
+      "luck-ritual-superstition",
+      "storytelling-and-narrative"
+    ],
+    "socialHook": "For many businesses in India, the new year doesn't start in January",
+    "contentType": "fact",
+    "addedAt": "2026-12-15T09:00:00Z"
+  },
+  {
+    "id": "lunar-new-year-largest-migration",
+    "headline": "Lunar New Year Sparks the World's Largest Human Migration",
+    "body": "Every year, Lunar New Year sets off a travel rush called chunyun, or spring migration. Over a 40-day stretch, hundreds of millions of people head back to their hometowns in China for family reunions. In past years, billions of travelers have hit the road during that period, clogging roads, trains and airports. The big moment is New Year's Eve, when families gather for a huge reunion dinner. It's considered the most important meal of the year.",
+    "summary": "Hundreds of millions of people go home at once, all for one dinner.",
+    "categoryId": "holidays-traditions",
+    "topic": "Lunar New Year",
+    "tags": [
+      "lunar-new-year",
+      "holidays",
+      "travel"
+    ],
+    "readTimeSeconds": 42,
+    "featured": false,
+    "relatedFactIds": [
+      "lunar-new-year-spring-festival-rename",
+      "lunar-new-year-nian-firecrackers",
+      "thanksgiving-date-law-1941",
+      "deep-sea-largest-daily-migration",
+      "christmas-department-store-santa"
+    ],
+    "themes": [
+      "holidays-and-traditions",
+      "record-extremes",
+      "collective-behavior",
+      "exploration-and-navigation"
+    ],
+    "socialHook": "Every year, one holiday sends more people traveling than anything else on Earth",
+    "contentType": "fact",
+    "addedAt": "2026-12-15T09:00:00Z"
+  },
+  {
+    "id": "lunar-new-year-spring-festival-rename",
+    "headline": "When China Switched Calendars in 1912, Lunar New Year Got a New Name",
+    "body": "China uses the same Gregorian calendar as most of the world. But its holidays still follow a traditional lunisolar calendar that may date back to the 21st century B.C. When the new Republic of China officially adopted the Gregorian calendar in 1912, its leaders rebranded the Lunar New Year as Spring Festival. That's still its name in China today. Each year is also named for one of 12 zodiac animals, from the rat to the pig.",
+    "summary": "The holiday survived a calendar switch, but it came out with a new name.",
+    "categoryId": "holidays-traditions",
+    "topic": "Lunar New Year",
+    "tags": [
+      "lunar-new-year",
+      "calendars",
+      "holidays"
+    ],
+    "readTimeSeconds": 42,
+    "featured": false,
+    "relatedFactIds": [
+      "lunar-new-year-largest-migration",
+      "lunar-new-year-nian-firecrackers",
+      "halloween-coligny-calendar",
+      "calendars-track-cycles",
+      "calendars-not-one-system",
+      "calendars-reform"
+    ],
+    "themes": [
+      "holidays-and-traditions",
+      "origins-and-naming",
+      "timekeeping"
+    ],
+    "socialHook": "In China, Lunar New Year isn't officially called Lunar New Year",
+    "contentType": "fact",
+    "addedAt": "2026-12-15T09:00:00Z"
+  },
+  {
+    "id": "lunar-new-year-nian-firecrackers",
+    "headline": "Firecrackers Meant to Scare Off a Lunar New Year Monster Are Fading Over Air Pollution",
+    "body": "In China, Lunar New Year has long been loud. People traditionally light firecrackers, which are said to chase away a fearsome monster called Nian. Red clothes and decorations are meant to bring prosperity, and people swap hongbao, red envelopes filled with lucky cash. But the firecracker custom has been fading in recent years. Air pollution restrictions have hit the fireworks industry hard, so a tradition meant to scare off a monster is being quieted by air-quality rules.",
+    "summary": "The noise was supposed to frighten a beast named Nian. Air-quality rules are quieting it down.",
+    "categoryId": "holidays-traditions",
+    "topic": "Lunar New Year",
+    "tags": [
+      "lunar-new-year",
+      "fireworks",
+      "holidays"
+    ],
+    "readTimeSeconds": 42,
+    "featured": false,
+    "relatedFactIds": [
+      "lunar-new-year-spring-festival-rename",
+      "lunar-new-year-largest-migration",
+      "thanksgiving-date-law-1941",
+      "christmas-department-store-santa",
+      "new-years-ball-drop-fireworks-ban"
+    ],
+    "themes": [
+      "holidays-and-traditions",
+      "legend-and-folklore",
+      "cryptids-and-strange-creatures"
+    ],
+    "socialHook": "This ancient New Year tradition was meant to scare a monster. Now it faces a modern enemy",
+    "contentType": "fact",
+    "addedAt": "2026-12-15T09:00:00Z"
+  },
+  {
+    "id": "day-of-the-dead-la-catrina",
+    "headline": "Day of the Dead's Famous Skeleton Lady Began as a Satire",
+    "body": "La Calavera Catrina, the elegant skeleton in a fancy hat, is now the face of Day of the Dead. She began as satire. In 1910, printmaker Jose Guadalupe Posada made a zinc etching of a female skeleton in a French dress, a fancy hat and lots of makeup. It mocked a woman covering up her Indigenous heritage to look whiter. His leaflet warned that people coated in makeup today would end up as skulls. Later, Diego Rivera put her at the center of a famous mural.",
+    "summary": "Her fancy hat and makeup were the punchline, aimed at people hiding where they came from.",
+    "categoryId": "holidays-traditions",
+    "topic": "Day of the Dead",
+    "tags": [
+      "day-of-the-dead",
+      "mexico",
+      "art"
+    ],
+    "readTimeSeconds": 47,
+    "featured": false,
+    "relatedFactIds": [
+      "day-of-the-dead-calaveras-literarias",
+      "day-of-the-dead-church-moved-dates",
+      "halloween-all-saints-day",
+      "the-cambridge-five-queens-pictures",
+      "carnival-venice-ban",
+      "birthdays-kinderfest-protection"
+    ],
+    "themes": [
+      "holidays-and-traditions"
+    ],
+    "socialHook": "Day of the Dead's most famous face started out as a put-down",
+    "contentType": "fact",
+    "addedAt": "2026-12-15T09:00:00Z"
+  },
+  {
+    "id": "day-of-the-dead-calaveras-literarias",
+    "headline": "Day of the Dead Has a Tradition of Funny Fake Epitaphs for Living Politicians",
+    "body": "Day of the Dead isn't only solemn. At home altars, families tell jokes and funny stories about the people they've lost. In the 1800s, that humor spilled into politics. Some people wrote calaveras literarias, or 'skull literature': short poems and mock epitaphs aimed at politicians who were still very much alive. They ran in the press as political criticism. All of it happened alongside the quieter family tradition of building altars for loved ones.",
+    "summary": "The poems pretend a politician has died, then roast them as if they're already gone.",
+    "categoryId": "holidays-traditions",
+    "topic": "Day of the Dead",
+    "tags": [
+      "day-of-the-dead",
+      "mexico",
+      "poetry"
+    ],
+    "readTimeSeconds": 41,
+    "featured": false,
+    "relatedFactIds": [
+      "day-of-the-dead-la-catrina",
+      "day-of-the-dead-church-moved-dates",
+      "thanksgiving-sarah-josepha-hale",
+      "poetry-compressed-language",
+      "pyramids-giza-fame"
+    ],
+    "themes": [
+      "holidays-and-traditions",
+      "deception-and-hoax",
+      "storytelling-and-narrative",
+      "architecture-and-structures"
+    ],
+    "socialHook": "Day of the Dead has a tradition that's bad news for living politicians",
+    "contentType": "fact",
+    "addedAt": "2026-12-15T09:00:00Z"
+  },
+  {
+    "id": "day-of-the-dead-church-moved-dates",
+    "headline": "Day of the Dead Lands on November 2 Because the Church Moved It There",
+    "body": "Day of the Dead traces its earliest roots to the Aztecs, who used skulls to honor the dead. After Spain conquered the Aztec empire in the 16th century, the Catholic Church moved Indigenous rituals for the dead, once held at different times of year, to All Saints' Day and All Souls' Day on November 1 and 2. The traditions blended. November 1 came to honor children who had died, and November 2 became Dia de los Muertos.",
+    "summary": "The skulls and marigolds are ancient. The date on the calendar came with the conquest.",
+    "categoryId": "holidays-traditions",
+    "topic": "Day of the Dead",
+    "tags": [
+      "day-of-the-dead",
+      "mexico",
+      "aztecs"
+    ],
+    "readTimeSeconds": 42,
+    "featured": false,
+    "relatedFactIds": [
+      "day-of-the-dead-la-catrina",
+      "day-of-the-dead-calaveras-literarias",
+      "halloween-all-saints-day",
+      "hanukkah-minor-holiday-grew",
+      "lunar-new-year-spring-festival-rename"
+    ],
+    "themes": [
+      "holidays-and-traditions",
+      "hidden-underground",
+      "plants-and-botany",
+      "timekeeping"
+    ],
+    "socialHook": "Day of the Dead's date wasn't chosen by the people who started it",
+    "contentType": "fact",
+    "addedAt": "2026-12-15T09:00:00Z"
+  },
+  {
+    "id": "hanukkah-minor-holiday-grew",
+    "headline": "Hanukkah Was a Fairly Minor Holiday Until Its Timing Made It a Big One",
+    "body": "Hanukkah is traditionally a fairly minor Jewish religious holiday. Its popularity surged in the 20th century, largely because it falls close to Christmas. The timing gave Jewish families a way to join in the season's gift-giving and merrymaking without giving up their own religious and cultural identity. Today it lasts eight nights. Each evening, one more candle is lit in the menorah, which has a spot for a ninth 'servant' candle called the shamash.",
+    "summary": "Its spot on the calendar, right next to Christmas, turned a small holiday into a season highlight.",
+    "categoryId": "holidays-traditions",
+    "topic": "Hanukkah",
+    "tags": [
+      "hanukkah",
+      "holidays",
+      "judaism"
+    ],
+    "readTimeSeconds": 41,
+    "featured": false,
+    "relatedFactIds": [
+      "hanukkah-the-hammer",
+      "lunar-new-year-spring-festival-rename",
+      "christmas-department-store-santa",
+      "thanksgiving-date-law-1941",
+      "christmas-puritan-ban",
+      "day-of-the-dead-church-moved-dates"
+    ],
+    "themes": [
+      "holidays-and-traditions",
+      "timekeeping"
+    ],
+    "socialHook": "Hanukkah's big rise in popularity came from an unexpected place: the calendar",
+    "contentType": "fact",
+    "addedAt": "2026-12-15T09:00:00Z"
+  },
+  {
+    "id": "hanukkah-the-hammer",
+    "headline": "Hanukkah Celebrates a Revolt Led by a Man Nicknamed 'the Hammer'",
+    "body": "In 175 B.C., the Seleucid king Antiochus IV tried to make the people of Judea give up their faith. His forces took the Temple of Jerusalem and set up an altar to the Greek god Zeus inside. A priest named Mattathias and his sons rebelled. His son Judah, called the Maccabee, or 'the Hammer,' won back Jerusalem in 164 B.C. and rededicated the Temple. Hanukkah means 'dedication.' According to the Talmud, one day's worth of oil burned for eight.",
+    "summary": "The holiday's name means 'dedication,' after a temple won back in 164 B.C.",
+    "categoryId": "holidays-traditions",
+    "topic": "Hanukkah",
+    "tags": [
+      "hanukkah",
+      "judaism",
+      "ancient-history"
+    ],
+    "readTimeSeconds": 44,
+    "featured": false,
+    "relatedFactIds": [
+      "hanukkah-minor-holiday-grew",
+      "lunar-new-year-spring-festival-rename",
+      "christmas-department-store-santa",
+      "halloween-all-saints-day",
+      "thanksgiving-date-law-1941"
+    ],
+    "themes": [
+      "holidays-and-traditions",
+      "origins-and-naming"
+    ],
+    "socialHook": "Hanukkah's story starts with a rebel leader called 'the Hammer'",
+    "contentType": "fact",
+    "addedAt": "2026-12-15T09:00:00Z"
+  },
+  {
+    "id": "thanksgiving-sarah-josepha-hale",
+    "headline": "A Magazine Editor Spent Decades Lobbying for a National Thanksgiving",
+    "body": "Thanksgiving was mostly a New England tradition until Sarah Josepha Hale took up its cause. As editor of Godey's Lady's Book, one of the most influential magazines of the 1800s, she wrote editorials and lobbied state and federal officials for a national day of thanks. She believed it could ease growing tensions between North and South. By 1854, more than 30 states and territories had Thanksgiving celebrations. In 1863, President Abraham Lincoln made it a national holiday.",
+    "summary": "She wrote editorials and pressed presidents for years before Lincoln finally said yes.",
+    "categoryId": "holidays-traditions",
+    "topic": "Thanksgiving",
+    "tags": [
+      "thanksgiving",
+      "holidays",
+      "women-in-history"
+    ],
+    "readTimeSeconds": 42,
+    "featured": false,
+    "relatedFactIds": [
+      "thanksgiving-date-law-1941",
+      "diwali-four-religions",
+      "christmas-gift-wrap-tissue-paper",
+      "christmas-department-store-santa",
+      "diwali-financial-new-year",
+      "christmas-puritan-ban"
+    ],
+    "themes": [
+      "holidays-and-traditions",
+      "storytelling-and-narrative"
+    ],
+    "socialHook": "Thanksgiving became a national holiday thanks to one very persistent editor",
+    "contentType": "fact",
+    "addedAt": "2026-12-15T09:00:00Z"
+  },
+  {
+    "id": "thanksgiving-date-law-1941",
+    "headline": "Thanksgiving's Date Wasn't Set by Law Until 1941",
+    "body": "After Lincoln's 1863 proclamation, Sarah Josepha Hale, the editor who had campaigned for a national Thanksgiving, still wasn't done. In 1871, she launched a new crusade. She wanted the holiday set by an act of Congress, not just proclaimed by the president. She didn't live to see it. Decades after her death, Congress passed a bill fixing Thanksgiving on the fourth Thursday of November. President Franklin D. Roosevelt signed it into law on November 26, 1941.",
+    "summary": "It took 78 years after Lincoln's proclamation for Congress to lock in the fourth Thursday.",
+    "categoryId": "holidays-traditions",
+    "topic": "Thanksgiving",
+    "tags": [
+      "thanksgiving",
+      "holidays",
+      "us-history"
+    ],
+    "readTimeSeconds": 42,
+    "featured": false,
+    "relatedFactIds": [
+      "thanksgiving-sarah-josepha-hale",
+      "birthdays-guests-blew-candles",
+      "christmas-department-store-santa",
+      "christmas-puritan-ban",
+      "diwali-four-religions",
+      "diwali-financial-new-year"
+    ],
+    "themes": [
+      "holidays-and-traditions"
+    ],
+    "socialHook": "Thanksgiving's date wasn't official law until surprisingly recently",
+    "contentType": "fact",
+    "addedAt": "2026-12-15T09:00:00Z"
+  },
+  {
+    "id": "new-years-ball-drop-fireworks-ban",
+    "headline": "The Times Square Ball Drop Exists Because New York Banned Fireworks",
+    "body": "For three years, New York Times publisher Adolph Ochs rang in the new year with midnight fireworks from the roof of his newspaper's headquarters. About 200,000 people packed the square below. But hot ash rained down on them, and city officials banned the fireworks for 1908. Ochs needed a new show. On December 31, 1907, workers lowered a 700-pound ball of wood and iron, lit by 100 bulbs, down the building's flagpole. When it reached the bottom, '1908' lit up.",
+    "summary": "The old fireworks show was raining hot ash on 200,000 people.",
+    "categoryId": "holidays-traditions",
+    "topic": "New Year's",
+    "tags": [
+      "new-years",
+      "holidays",
+      "new-york"
+    ],
+    "readTimeSeconds": 44,
+    "featured": false,
+    "relatedFactIds": [
+      "new-years-ball-drop-wartime",
+      "new-years-time-ball-sailors",
+      "thanksgiving-date-law-1941",
+      "skyscrapers-technology-coincidence",
+      "christmas-department-store-santa",
+      "lunar-new-year-nian-firecrackers"
+    ],
+    "themes": [
+      "holidays-and-traditions",
+      "architecture-and-structures"
+    ],
+    "socialHook": "Times Square's ball drop only exists because of a ban",
+    "contentType": "fact",
+    "addedAt": "2026-12-15T09:00:00Z"
+  },
+  {
+    "id": "new-years-time-ball-sailors",
+    "headline": "The New Year's Ball Drop Copies a Device Sailors Used to Set Their Clocks",
+    "body": "Long before Times Square, 'time balls' helped ships keep accurate time, which was vital for navigation at sea. The first ones went up in Portsmouth, England, in 1829 and at the Royal Observatory in Greenwich in 1833. A brightly colored ball was hoisted up a pole and dropped at an exact moment, usually noon, so captains could reset their chronometers. The Times Square ball flipped the idea. Old time balls marked the time when they started falling. It marks midnight when it lands.",
+    "summary": "Ships in port watched for a falling ball to know exactly what time it was.",
+    "categoryId": "holidays-traditions",
+    "topic": "New Year's",
+    "tags": [
+      "new-years",
+      "timekeeping",
+      "navigation"
+    ],
+    "readTimeSeconds": 46,
+    "featured": false,
+    "relatedFactIds": [
+      "new-years-ball-drop-wartime",
+      "new-years-ball-drop-fireworks-ban",
+      "hanukkah-minor-holiday-grew",
+      "timekeeping-atomic-clocks",
+      "apollo13-earth-horizon-navigation",
+      "beetles-eat-everything"
+    ],
+    "themes": [
+      "timekeeping",
+      "holidays-and-traditions",
+      "color-and-light",
+      "exploration-and-navigation"
+    ],
+    "socialHook": "The New Year's ball drop is secretly a piece of navigation gear",
+    "contentType": "fact",
+    "addedAt": "2026-12-15T09:00:00Z"
+  },
+  {
+    "id": "new-years-ball-drop-wartime",
+    "headline": "The Times Square Ball Drop Has Only Been Skipped Twice, During World War II",
+    "body": "The Times Square ball has marked nearly every New Year's Eve since its first drop in 1907. The only breaks came in 1942 and 1943, when New York City was under wartime dim-out rules because German submarines were lurking in the Atlantic. Instead, organizers rang bells from sound trucks parked in the square. The ball itself has been rebuilt many times. It was once dressed up as an apple, and today it's a six-ton sphere timed to an atomic clock.",
+    "summary": "The city's lights were dimmed because German submarines were lurking offshore.",
+    "categoryId": "holidays-traditions",
+    "topic": "New Year's",
+    "tags": [
+      "new-years",
+      "world-war-ii",
+      "new-york"
+    ],
+    "readTimeSeconds": 44,
+    "featured": false,
+    "relatedFactIds": [
+      "new-years-ball-drop-fireworks-ban",
+      "new-years-time-ball-sailors",
+      "hanukkah-minor-holiday-grew",
+      "navajo-code-talkers-indigenous-languages",
+      "operation-mincemeat-wrong-islands",
+      "operation-mincemeat-fake-fiancee"
+    ],
+    "themes": [
+      "holidays-and-traditions",
+      "timekeeping",
+      "music-and-sound",
+      "war-and-conflict"
+    ],
+    "socialHook": "The Times Square ball has only missed New Year's twice. Here's why",
+    "contentType": "fact",
+    "addedAt": "2026-12-15T09:00:00Z"
+  },
+  {
+    "id": "carnival-moretta-mask",
+    "headline": "One Venetian Carnival Mask Was Held On by Biting a Button",
+    "body": "In 18th-century Venice, Carnival meant masks. They let rich and poor mingle with a temporary feeling of equality. The popular bauta covered the whole face and even changed the wearer's voice. Venetian women loved another mask, the French moretta. It was covered in dark velvet and stayed in place thanks to a small button the wearer held between her teeth. That meant she couldn't say a word while wearing it.",
+    "summary": "The mask stayed put only as long as you kept quiet.",
+    "categoryId": "holidays-traditions",
+    "topic": "Carnival",
+    "tags": [
+      "carnival",
+      "venice",
+      "masks"
+    ],
+    "readTimeSeconds": 38,
+    "featured": false,
+    "relatedFactIds": [
+      "carnival-venice-ban",
+      "carnival-steel-pan",
+      "day-of-the-dead-la-catrina",
+      "birthdays-guests-blew-candles",
+      "christmas-department-store-santa"
+    ],
+    "themes": [
+      "holidays-and-traditions",
+      "human-body-quirks",
+      "counterintuitive-scale"
+    ],
+    "socialHook": "This Venetian mask came with one strange rule: no talking",
+    "contentType": "fact",
+    "addedAt": "2026-12-15T09:00:00Z"
+  },
+  {
+    "id": "carnival-venice-ban",
+    "headline": "Venice's Carnival Was Banned in 1797 and Didn't Fully Return Until the 1970s",
+    "body": "By the 18th century, Venice was the center of Italian Carnival. Then in 1797, the city came under Austrian rule, and the Austrians banned both Carnival and mask-wearing. The tradition hung on thanks to artists on the nearby islands of Burano and Murano. Almost 150 years later, Mussolini's Fascist regime kept the ban in place. Only a revival in the 1970s brought back the celebrations that fill Venice today.",
+    "summary": "Two very different rulers, about 150 years apart, both kept the masks off the streets.",
+    "categoryId": "holidays-traditions",
+    "topic": "Carnival",
+    "tags": [
+      "carnival",
+      "venice",
+      "history"
+    ],
+    "readTimeSeconds": 38,
+    "featured": false,
+    "relatedFactIds": [
+      "carnival-moretta-mask",
+      "carnival-steel-pan",
+      "halloween-all-saints-day",
+      "mirrors-venice-glass",
+      "birthdays-guests-blew-candles",
+      "day-of-the-dead-la-catrina"
+    ],
+    "themes": [
+      "holidays-and-traditions"
+    ],
+    "socialHook": "The world's most famous carnival vanished for generations. Here's why",
+    "contentType": "fact",
+    "addedAt": "2026-12-15T09:00:00Z"
+  },
+  {
+    "id": "carnival-steel-pan",
+    "headline": "Trinidad's Steel Drums Grew Out of a Carnival Crackdown",
+    "body": "Early Carnival in Trinidad and Tobago included Cannes Brulees, a ceremonial burning of sugar cane by enslaved Africans that became a form of resistance to slavery. It also featured song, dance and stick-fighting. When a British royal commission tried to outlaw the cane burning in 1881, it sparked the Canboulay riots. Facing new restrictions, the islands' free Black residents adapted. They swapped stick-fighting for improvised bamboo instruments, and later for steel pan drums.",
+    "summary": "When the old celebrations were restricted, people invented new instruments instead.",
+    "categoryId": "holidays-traditions",
+    "topic": "Carnival",
+    "tags": [
+      "carnival",
+      "music",
+      "caribbean"
+    ],
+    "readTimeSeconds": 40,
+    "featured": false,
+    "relatedFactIds": [
+      "carnival-venice-ban",
+      "carnival-moretta-mask",
+      "birthdays-kinderfest-protection",
+      "christmas-gift-wrap-tissue-paper",
+      "birthdays-guests-blew-candles"
+    ],
+    "themes": [
+      "music-and-sound",
+      "holidays-and-traditions",
+      "invention-and-breakthrough",
+      "food-and-cuisine"
+    ],
+    "socialHook": "Trinidad's famous steel drums were born from a ban",
+    "contentType": "fact",
+    "addedAt": "2026-12-15T09:00:00Z"
+  },
+  {
+    "id": "halloween-turnip-lanterns",
+    "headline": "The First Jack-o'-Lanterns Were Carved From Turnips",
+    "body": "Pumpkins are newcomers to Halloween. During Samhain, the Celtic festival that grew into Halloween, people were said to carry lanterns made from hollowed-out turnips, potatoes and beets, lit by candles to scare off harmful spirits. A turnip lantern from early 20th-century Ireland survives at the Museum of Country Life. Pumpkins only took over after Irish immigrants in America found the gourds more plentiful and started carving them instead.",
+    "summary": "Irish immigrants switched to pumpkins in America because there were so many of them.",
+    "categoryId": "holidays-traditions",
+    "topic": "Halloween",
+    "tags": [
+      "halloween",
+      "ireland",
+      "folklore"
+    ],
+    "readTimeSeconds": 37,
+    "featured": false,
+    "relatedFactIds": [
+      "halloween-all-saints-day",
+      "halloween-coligny-calendar",
+      "birthdays-guests-blew-candles",
+      "horseshoes-st-dunstan",
+      "nightmares-common-adults",
+      "werewolves-medical-theories"
+    ],
+    "themes": [
+      "holidays-and-traditions",
+      "legend-and-folklore",
+      "myth-vs-reality"
+    ],
+    "socialHook": "The original jack-o'-lantern wasn't a pumpkin at all",
+    "contentType": "fact",
+    "addedAt": "2026-12-15T09:00:00Z"
+  },
+  {
+    "id": "halloween-coligny-calendar",
+    "headline": "The Oldest Record of Halloween's Ancestor Is Carved on a 2,000-Year-Old Bronze Calendar",
+    "body": "Samhain, pronounced 'sow-in,' was the Celtic New Year's Eve and the original Halloween. It marked the end of the harvest and the start of the dark half of the year. Its first known written record is engraved on a bronze calendar from the 1st century B.C., found in Coligny, France. Beyond that, there's no historical evidence of what actually happened at the earliest celebrations. Many of the famous stories about Samhain are legends.",
+    "summary": "Its name is on an ancient bronze calendar. What people actually did that night went unrecorded.",
+    "categoryId": "holidays-traditions",
+    "topic": "Halloween",
+    "tags": [
+      "halloween",
+      "celts",
+      "calendars"
+    ],
+    "readTimeSeconds": 40,
+    "featured": false,
+    "relatedFactIds": [
+      "halloween-all-saints-day",
+      "halloween-turnip-lanterns",
+      "lunar-new-year-spring-festival-rename",
+      "calendars-reform",
+      "calendars-track-cycles"
+    ],
+    "themes": [
+      "holidays-and-traditions",
+      "legend-and-folklore",
+      "record-extremes",
+      "timekeeping"
+    ],
+    "socialHook": "Halloween's oldest written trace is over 2,000 years old, and it leaves a big mystery",
+    "contentType": "fact",
+    "addedAt": "2026-12-15T09:00:00Z"
+  },
+  {
+    "id": "halloween-all-saints-day",
+    "headline": "The Church Created All Saints' Day in 835 to Take the Pagan Out of Samhain",
+    "body": "In 835 C.E., the Roman Catholic Church tried to de-paganize Samhain by turning November 1 into All Saints' Day, a holiday honoring saints. Later it added All Souls' Day on November 2 to honor the dead. Samhain didn't disappear. English rule pushed paganism underground in Ireland, but Samhain bonfires are still lit there today. When immigrants carried their customs to America, they mixed with other traditions to create modern Halloween.",
+    "summary": "The church gave November 1 to the saints. The night before kept its old spirit anyway.",
+    "categoryId": "holidays-traditions",
+    "topic": "Halloween",
+    "tags": [
+      "halloween",
+      "religion",
+      "celts"
+    ],
+    "readTimeSeconds": 38,
+    "featured": false,
+    "relatedFactIds": [
+      "halloween-coligny-calendar",
+      "halloween-turnip-lanterns",
+      "diwali-four-religions",
+      "thanksgiving-date-law-1941",
+      "carnival-venice-ban",
+      "day-of-the-dead-la-catrina"
+    ],
+    "themes": [
+      "holidays-and-traditions"
+    ],
+    "socialHook": "The Church tried to replace an ancient festival. It survived as Halloween",
+    "contentType": "fact",
+    "addedAt": "2026-12-15T09:00:00Z"
+  },
+  {
+    "id": "birthdays-greek-candles-myth",
+    "headline": "There's No Record That Ancient Greeks Put Candles on Birthday Cakes",
+    "body": "It's often said that birthday candles began in ancient Greece, but there's no direct historical record of candles placed on cakes to honor the gods. The idea may trace back to rituals for Artemis, the Greek goddess of the moon. Digs at her temple in Ephesus have turned up round cakes used as offerings, and worshippers may have lit flames to mimic moonlight. The first full description of the candle ritual didn't appear until 1881, among the Swiss middle class.",
+    "summary": "The famous Greek origin story has round cakes and moonlight, but no candles on record.",
+    "categoryId": "holidays-traditions",
+    "topic": "Birthdays",
+    "tags": [
+      "birthdays",
+      "ancient-greece",
+      "traditions"
+    ],
+    "readTimeSeconds": 44,
+    "featured": false,
+    "relatedFactIds": [
+      "birthdays-kinderfest-protection",
+      "birthdays-guests-blew-candles",
+      "christmas-department-store-santa",
+      "olympic-games-ancient-greek-festival",
+      "halloween-all-saints-day"
+    ],
+    "themes": [
+      "cults-and-belief-systems",
+      "holidays-and-traditions",
+      "camouflage-and-mimicry",
+      "stars-and-cosmos"
+    ],
+    "socialHook": "You've probably heard where birthday candles come from. The evidence says otherwise",
+    "contentType": "fact",
+    "addedAt": "2026-12-15T09:00:00Z"
+  },
+  {
+    "id": "birthdays-kinderfest-protection",
+    "headline": "German Birthday Candles Once Burned All Day to Protect Children From Evil Spirits",
+    "body": "The modern birthday cake with candles is often traced to the German Kinderfest, a festival for children. People back then believed children were especially vulnerable to evil spirits on their birthdays, and lit candles may have served as protection. The candles burned all day until the evening meal, and their smoke was believed to carry the child's wishes to heaven. The writer Goethe even described a cake with about 50 flaming candles for his 52nd birthday.",
+    "summary": "Blowing them out came later. At first, the candles stayed lit until dinner.",
+    "categoryId": "holidays-traditions",
+    "topic": "Birthdays",
+    "tags": [
+      "birthdays",
+      "germany",
+      "traditions"
+    ],
+    "readTimeSeconds": 42,
+    "featured": false,
+    "relatedFactIds": [
+      "birthdays-guests-blew-candles",
+      "birthdays-greek-candles-myth",
+      "halloween-all-saints-day",
+      "christmas-department-store-santa",
+      "day-of-the-dead-la-catrina",
+      "carnival-steel-pan"
+    ],
+    "themes": [
+      "holidays-and-traditions",
+      "food-and-cuisine"
+    ],
+    "socialHook": "Birthday candles weren't always for wishes. They were for protection",
+    "contentType": "fact",
+    "addedAt": "2026-12-15T09:00:00Z"
+  },
+  {
+    "id": "birthdays-guests-blew-candles",
+    "headline": "In Early 1800s America, Guests Blew Out the Birthday Candles",
+    "body": "Birthday candles haven't always worked the way they do now. In the early 1800s in America, a variation took hold where the guests, not the birthday person, blew out the candles, and what that meant differed from state to state. By 1909, the job was back with the person celebrating. A new belief came with it: the wish only came true if they blew out every candle in one breath. By the 1920s, stores like Sears sold age-specific candles.",
+    "summary": "The one-breath rule for making a wish came later, around 1909.",
+    "categoryId": "holidays-traditions",
+    "topic": "Birthdays",
+    "tags": [
+      "birthdays",
+      "traditions",
+      "us-history"
+    ],
+    "readTimeSeconds": 43,
+    "featured": false,
+    "relatedFactIds": [
+      "birthdays-kinderfest-protection",
+      "birthdays-greek-candles-myth",
+      "thanksgiving-date-law-1941",
+      "christmas-department-store-santa",
+      "carnival-venice-ban",
+      "halloween-turnip-lanterns"
+    ],
+    "themes": [
+      "holidays-and-traditions"
+    ],
+    "socialHook": "For a while, blowing out the birthday candles wasn't the birthday person's job",
+    "contentType": "fact",
+    "addedAt": "2026-12-15T09:00:00Z"
   }
 ]

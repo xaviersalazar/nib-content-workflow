@@ -145,7 +145,7 @@ const THEMES: ThemeDef[] = [
     "con (man|artist)", "\\bfakes?\\b", "bogus", "impost[eo]r", "\\bpranks?\\b",
     "fabricat", "confess(ed|ion)", "debunk" ] },
   { id: "hidden-underground", min: 1, patterns: [
-    "underground", "beneath the (surface|ground|city)", "buried", "\\broots?\\b",
+    "(?<!(pushed|driven) (\\w+ )?)underground", "beneath the (surface|ground|city)", "buried", "\\broots?\\b",
     "tunnel", "\\bcave\\b", "subterranean", "under the (ground|sea|city)" ] },
   { id: "extreme-temperature", min: 1, patterns: [
     "melt(s|ing)? (lead|metal|steel|rock)", "hot enough to", "molten", "lava",
@@ -251,7 +251,7 @@ const THEMES: ThemeDef[] = [
     "bioluminescen", "glow(s|ing)?", "\\bluminous", "emit(s)? light", "light up",
     "phosphoresc" ] },
   { id: "lost-and-rediscovered", min: 1, patterns: [
-    "\\blost\\b", "vanished", "disappeared", "rediscover", "long.lost",
+    "(?<!(they've|we've|you've) )\\blost\\b", "vanished", "disappeared", "rediscover", "long.lost",
     "found .{0,15}(centuries|years) later", "\\bmissing\\b" ] },
   { id: "invention-and-breakthrough", min: 1, patterns: [
     "invent", "\\bpatent", "prototype", "breakthrough", "revolutioniz",
@@ -308,7 +308,7 @@ const THEMES: ThemeDef[] = [
     "\\bwheel", "\\baxle" ] },
   { id: "motion-and-force", min: 1, patterns: [
     "\\binertia", "\\bmomentum", "\\bfriction", "\\bvelocity", "acceleration",
-    "\\bforces?\\b", "(?<!isaac )\\bnewton", "\\bthrust", "\\bdrag\\b", "\\btorque", "\\bfeedback",
+    "(?<!(his|her|their|its|armed|military|allied|enemy|naval) )\\bforces?\\b", "(?<!isaac )\\bnewton", "\\bthrust", "\\bdrag\\b", "\\btorque", "\\bfeedback",
     "\\bspeed", "\\bbrak(e|ing)" ] },
 ];
 

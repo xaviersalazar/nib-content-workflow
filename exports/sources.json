@@ -2504,5 +2504,47 @@
       "institution": "MI5",
       "url": "https://www.mi5.gov.uk/agent-garbo"
     }
+  },
+  "holidays-traditions": {
+    "Christmas": {
+      "institution": "National Geographic",
+      "url": "https://www.nationalgeographic.com/history/article/how-christmas-has-evolved-over-centuries"
+    },
+    "Diwali": {
+      "institution": "National Geographic",
+      "url": "https://www.nationalgeographic.com/history/article/diwali-history-customs-indian-festival-of-lights"
+    },
+    "Lunar New Year": {
+      "institution": "National Geographic",
+      "url": "https://www.nationalgeographic.com/history/article/lunar-new-year"
+    },
+    "Day of the Dead": {
+      "institution": "HISTORY",
+      "url": "https://www.history.com/articles/day-dead-dia-de-muertos-origins"
+    },
+    "Hanukkah": {
+      "institution": "National Geographic",
+      "url": "https://www.nationalgeographic.com/history/article/history-of-hanukkah"
+    },
+    "Thanksgiving": {
+      "institution": "National Women's History Museum",
+      "url": "https://www.womenshistory.org/articles/thanksgiving-holiday-one-womans-crusade"
+    },
+    "New Year's": {
+      "institution": "HISTORY",
+      "url": "https://www.history.com/articles/how-times-square-became-the-home-of-new-years-eve"
+    },
+    "Carnival": {
+      "institution": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/a-brief-history-of-how-carnival-is-celebrated-around-the-world-180983771/"
+    },
+    "Halloween": {
+      "institution": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/ancient-origins-halloween-180960944/"
+    },
+    "Birthdays": {
+      "institution": "National Geographic",
+      "url": "https://www.nationalgeographic.com/history/article/history-of-birthday-candles"
+    }
   }
 }

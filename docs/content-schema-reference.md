@@ -152,6 +152,7 @@ An array of `Category` objects. Categories are the top-level taxonomy. Every fac
 | `ghosts-haunted-things`  | Ghosts & Haunted Things | `theatermasks`                  | Legends, hoaxes, and the true stories behind the spooky. |
 | `hoaxes-frauds`          | Hoaxes & Frauds         | `eye.slash`                     | The fakes that fooled the world, and how they got caught. |
 | `spies-secret-operations` | Spies & Secret Operations | `binoculars`                  | Double agents, decoys, and the secrets that got out. |
+| `holidays-traditions`    | Holidays & Traditions   | `gift`                          | The surprising stories behind the days we celebrate. |
 
 > [!IMPORTANT]
 > When generating new facts, every `categoryId` value **must** match one of the `id` values in this table (or a new category you add to `categories.json` simultaneously). A missing category will cause a decode failure.
